@@ -10,9 +10,32 @@ services:
       SPARK_DRIVER_MEMORY: ${SPARK_DRIVER_MEMORY:-4g}   # use 2g on an 8 GB laptop
       KAGGLE_USERNAME: ${KAGGLE_USERNAME:-}             # only needed if Kaggle asks for an account
       KAGGLE_KEY: ${KAGGLE_KEY:-}
+      GTFS_RT_API_KEY: ${GTFS_RT_API_KEY:-}             # Part 2: live API key (in .env, never in Git)
+      KAFKA_BOOTSTRAP: kafka:9092                       # Part 2: Kafka address inside Docker
     ports:
       - "4040:4040"   # Spark UI while a job runs: http://localhost:4040
     command: ["bash", "run_pipeline.sh"]
+
+  # Part 2: Kafka (one broker, KRaft mode, no Zookeeper)
+  # Start:  docker compose up -d kafka
+  kafka:
+    image: apache/kafka:3.9.0
+    ports:
+      - "9094:9094"   # Kafka from the laptop (outside Docker): localhost:9094
+    environment:
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093,EXTERNAL://:9094
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092,EXTERNAL://localhost:9094
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: CONTROLLER:PLAINTEXT,PLAINTEXT:PLAINTEXT,EXTERNAL:PLAINTEXT
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_INTER_BROKER_LISTENER_NAME: PLAINTEXT
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+      KAFKA_NUM_PARTITIONS: 3
 
   # Notebooks for exploring:  docker compose up jupyter  ->  http://localhost:8888
   jupyter:
