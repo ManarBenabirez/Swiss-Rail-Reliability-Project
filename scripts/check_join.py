@@ -1,12 +1,14 @@
 import pandas as pd
 
 r = pd.read_parquet("output/stream/results")
-b = pd.read_parquet("data/parquet/baseline_station_hour")
+from pathlib import Path
+b = pd.read_parquet("part1_tables/baseline_station_hour.parquet" if Path("part1_tables/baseline_station_hour.parquet").exists()
+                    else "data/parquet/baseline_station_hour")
 ws = pd.to_datetime(r["window_start"])
 if ws.dt.tz is None:
     ws = ws.dt.tz_localize("UTC")
 loc = ws.dt.tz_convert("Europe/Zurich")
-r["weekday"] = (loc.dt.weekday + 1) % 7 + 1          # Spark dayofweek: 1 = Sunday
+r["weekday"] = (loc.dt.day_of_week + 1) % 7 + 1          # Spark dayofweek: 1 = Sunday
 r["hour"] = loc.dt.hour
 r["window_local"] = loc.dt.strftime("%H:%M")
 m = r.merge(b[["station_id", "weekday", "hour", "measured"]], on=["station_id", "weekday", "hour"], how="left")

@@ -26,12 +26,13 @@ from pathlib import Path
 from pyspark.sql import SparkSession, functions as F, types as T
 
 ROOT = Path(__file__).resolve().parents[1]
-PARQUET = ROOT / "data" / "parquet"
+# Part 1 tables: the small copies in part1_tables/ (in Git), or the full Part 1 output if present
+PART1 = ROOT / "part1_tables"
 OUT = ROOT / "output" / "stream"
 KAFKA_PACKAGE = "org.apache.spark:spark-sql-kafka-0-10_2.13:4.0.1"   # same version as PySpark
 
 # ---- design parameters (explained in the report) ---------------------------------------
-WATERMARK = "3 minutes"       # measured gap source - event: 99.9% < 160 s, max 166 s
+WATERMARK = "3 minutes"       # default; measured gap source - event: 99.9% < 160 s, max 166 s
 MIN_BASELINE_N = 5           # baseline cells with fewer observations are not used
 MIN_EVENTS = 2                # arrivals needed in a window to judge a station
 MIN_EXCESS_MIN = 2.0          # abnormal: window mean at least 2 min above the usual mean ...
@@ -57,6 +58,11 @@ SCHEMA = T.StructType([
     T.StructField("delay_sec", T.IntegerType()),
     T.StructField("_corrupt_record", T.StringType()),   # filled by from_json when the text is not valid JSON
 ])
+
+
+def part1(name):
+    small = PART1 / f"{name}.parquet"
+    return str(small if small.exists() else ROOT / "data" / "parquet" / name)
 
 
 def get_spark(args):
@@ -86,7 +92,7 @@ def read_raw(spark, args):
 
 def parse_and_tag(spark, args):
     """Parse the JSON and give every message a cleaning status."""
-    stations = (spark.read.parquet(str(PARQUET / "stations_clean"))
+    stations = (spark.read.parquet(part1("stations_clean"))
                 .select("station_id", "station_name", "canton").dropDuplicates(["station_id"])
                 .withColumn("known_station", F.lit(True)))
     raw = read_raw(spark, args)
@@ -139,7 +145,7 @@ def start_main(spark, df, args):
 
     # watermark first, then deduplication: the state of already seen keys is dropped once the
     # watermark has passed them, so it does not grow forever
-    clean = (clean.withWatermark("event_ts", WATERMARK)
+    clean = (clean.withWatermark("event_ts", args.watermark)
              .dropDuplicatesWithinWatermark(["service_date", "trip_id", "stop_sequence"]))
 
     win = (clean.groupBy(F.window("event_ts", args.window), "station_id")
@@ -151,13 +157,13 @@ def start_main(spark, df, args):
            .withColumn("weekday", weekday_of(F.col("window.start"))).withColumn("hour", F.hour("window.start"))
            .drop("window"))
 
-    baseline = (spark.read.parquet(str(PARQUET / "baseline_station_hour"))
+    baseline = (spark.read.parquet(part1("baseline_station_hour"))
                 .filter(F.col("measured") >= MIN_BASELINE_N)
                 .select("station_id", "weekday", "hour",
                         F.col("mean_delay_min").alias("usual_mean_min"),
                         F.col("std_delay_min").alias("usual_std_min"),
                         F.col("measured").alias("usual_n")))
-    names = (spark.read.parquet(str(PARQUET / "stations_clean"))
+    names = (spark.read.parquet(part1("stations_clean"))
              .select("station_id", "station_name", "canton").dropDuplicates(["station_id"]))
 
     res = win.join(F.broadcast(baseline), ["station_id", "weekday", "hour"], "left")
@@ -195,6 +201,8 @@ def summary(spark, dropped):
         print(f"\nWindows written: {r.count():,}  | events in them: {r.agg(F.sum('n_events')).first()[0]:,}"
               f"  | with a baseline: {r.filter('usual_mean_min is not null').count():,}"
               f"  | abnormal: {r.filter('abnormal').count():,}")
+        twice = r.groupBy("station_id", "window_start").count().filter("count > 1").count()
+        print(f"Windows written more than once: {twice}")
     except Exception as e:
         print("No results yet (a window is written only after the watermark passes its end).")
     print(f"Rows dropped by the watermark (late data), this run: {dropped}")
@@ -206,6 +214,7 @@ def main():
     a.add_argument("--topic", default="train-stops")
     a.add_argument("--window", default="30 minutes", help="event-time window, e.g. '15 minutes'")
     a.add_argument("--trigger", default="10 seconds")
+    a.add_argument("--watermark", default=WATERMARK, help="how late an event may be, e.g. '30 minutes'")
     a.add_argument("--run-seconds", type=int, default=0, help="stop after N seconds (0 = until Ctrl+C)")
     a.add_argument("--reset", action="store_true", help="delete output and checkpoints first (fresh run)")
     a.add_argument("--input-dir", help="test without Kafka: folder of text files with one JSON per line")
@@ -220,7 +229,7 @@ def main():
     spark = get_spark(args)
     df = parse_and_tag(spark, args)
     q_quality, q_main = start_quality(df, args), start_main(spark, df, args)
-    print(f"Running (window {args.window}, watermark {WATERMARK}, trigger {args.trigger}). Ctrl+C to stop.")
+    print(f"Running (window {args.window}, watermark {args.watermark}, trigger {args.trigger}). Ctrl+C to stop.")
 
     dropped, seen, t0 = 0, set(), time.time()
     try:
