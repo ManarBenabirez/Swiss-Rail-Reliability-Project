@@ -1,0 +1,21 @@
+import pandas as pd
+
+r = pd.read_parquet("output/stream/results")
+b = pd.read_parquet("data/parquet/baseline_station_hour")
+ws = pd.to_datetime(r["window_start"])
+if ws.dt.tz is None:
+    ws = ws.dt.tz_localize("UTC")
+loc = ws.dt.tz_convert("Europe/Zurich")
+r["weekday"] = (loc.dt.weekday + 1) % 7 + 1          # Spark dayofweek: 1 = Sunday
+r["hour"] = loc.dt.hour
+r["window_local"] = loc.dt.strftime("%H:%M")
+m = r.merge(b[["station_id", "weekday", "hour", "measured"]], on=["station_id", "weekday", "hour"], how="left")
+
+print(f"windows: {len(m):,} | events per window: median {m.n_events.median():.0f}, "
+      f"windows with 1 event: {(m.n_events == 1).mean():.0%}")
+print(f"cell absent from the baseline: {m.measured.isna().mean():.1%}")
+for k in (1, 3, 5, 10):
+    print(f"  baseline cell with at least {k:>2} observations: {(m.measured >= k).mean():.1%} of windows")
+print("observations per cell (quantiles):", m.measured.quantile([.1, .25, .5, .75, .9]).round(0).to_dict())
+a = r[r.abnormal == True].sort_values("z", ascending=False)
+print(a[["window_local", "station_name", "n_events", "mean_delay_min", "usual_mean_min", "excess_min", "z"]].head(10).to_string())

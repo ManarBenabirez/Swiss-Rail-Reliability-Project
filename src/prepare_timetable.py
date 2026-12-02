@@ -110,8 +110,8 @@ def main():
              .join(F.broadcast(trips_all), "trip_id")
              .withColumn("station_sloid", F.when(sloid_num != "", F.concat(F.lit("ch:1:sloid:"), sloid_num)))
              .withColumn("station_id",
-                         F.when((sloid_num != "") & (sloid_num.cast("int") < 100000),
-                                F.lit(8500000) + sloid_num.cast("int"))
+                         F.when(sloid_num.try_cast("int") < 100000,
+                                    F.lit(8500000) + sloid_num.try_cast("int"))
                           .otherwise(F.regexp_extract("stop_id", r"^(85\d{5})", 1).try_cast("int"))))
 
     stops.write.mode("overwrite").partitionBy("service_date").parquet(str(OUT))
