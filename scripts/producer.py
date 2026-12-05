@@ -1,25 +1,14 @@
 """
-Part 2 - producer: train arrivals -> Kafka topic train-stops.
+Part 2 - producer: sends train arrivals to the Kafka topic train-stops.
 
-Two modes, same messages:
+live    calls the GTFS-Realtime API every 30 s, computes when each train arrived
+        (planned time + delay) and sends the new arrivals. Also saves them in
+        stream_sample/ so they can be replayed.
+replay  resends a saved file in the same order, at a chosen speed (--speed 60 = 1 hour per minute).
+        Can add late, duplicated or broken messages for the experiments.
 
-  live    calls the GTFS-Realtime API every 30 s (rate limit: 5 calls/min), keeps the
-          train stops, computes when each train arrives:
-              event time = planned time (timetable) + delay (live API)
-          and sends the stops where the train arrived since the previous call (once per
-          trip and stop). Every message is also recorded in stream_sample/live_*.jsonl.gz,
-          the sample that the replay mode can resend.
-  replay  resends a recorded file in the same order and at a chosen speed
-          (--speed 60 = one hour of data per minute). The original times are kept.
-
-Message (JSON), one per train arrival:
-  event_time    when the train arrived (from the source: planned + delay)
-  source_time   when the API published this information (header.timestamp)
-  station_id    Part 1 station ID (e.g. 8507000 = Bern), plus stop_id, trip_id,
-                service_date, stop_sequence, line, operator, planned_time, delay_sec
-
-Experiments (replay mode): --late-fraction, --late-minutes, --duplicate-fraction,
---malformed-fraction inject late, duplicated and broken messages.
+One JSON message per arrival: event_time (when the train arrived), source_time (when the API
+published it), station_id (same ID as Part 1), plus trip, stop, line and delay.
 
   docker compose run --rm pipeline python scripts/producer.py --mode live --minutes 90
   docker compose run --rm pipeline python scripts/producer.py --mode replay --speed 60
@@ -43,6 +32,7 @@ import requests
 ROOT = Path(__file__).resolve().parents[1]
 TIMETABLE = ROOT / "data" / "gtfs" / "rail_stop_times"
 SAMPLE_DIR = ROOT / "stream_sample"
+DEFAULT_SAMPLE = SAMPLE_DIR / "live_2026-12-02_1025.jsonl.gz"   # the 92-minute sample used in the report
 RAW_DIR = ROOT / "data" / "stream_raw"
 API_URL = os.environ.get("GTFS_RT_URL", "https://api.opentransportdata.swiss/la/gtfs-rt")
 TOPIC = "train-stops"
@@ -54,7 +44,7 @@ def iso(epoch):
     return datetime.fromtimestamp(int(epoch), tz=ZURICH).isoformat()
 
 
-# ---------------------------------------------------------------- Kafka
+# ----------------------- Kafka
 def make_sender(dry_run):
     if dry_run:
         return (lambda key, value: print("  ", value.decode()[:250])), (lambda: None)
@@ -72,7 +62,7 @@ def make_sender(dry_run):
     return send, (lambda: p.flush(30))
 
 
-# ---------------------------------------------------------------- live mode
+# ------------------------------------------ live mode
 def load_timetable(days):
     if not TIMETABLE.exists():
         sys.exit("No timetable: run src/prepare_timetable.py first.")
@@ -205,9 +195,10 @@ def run_live(args, send, flush):
     print(f"Done: {polls} calls, {total:,} train arrivals sent and recorded in {record.relative_to(ROOT)}")
 
 
-# ---------------------------------------------------------------- replay mode
+# ------------------------------------------------- replay mode
 def run_replay(args, send, flush):
-    path = args.file or next(iter(sorted(SAMPLE_DIR.glob("live_*.jsonl.gz"), reverse=True)), None)
+    path = args.file or (DEFAULT_SAMPLE if DEFAULT_SAMPLE.exists()
+                         else next(iter(sorted(SAMPLE_DIR.glob("live_*.jsonl.gz"), reverse=True)), None))
     if not path or not Path(path).exists():
         sys.exit("No recorded sample in stream_sample/: record one with --mode live first.")
     with gzip.open(path, "rt", encoding="utf-8") as f:
@@ -260,7 +251,7 @@ def main():
     a.add_argument("--minutes", type=float, help="live: stop after N minutes (default: until Ctrl+C)")
     a.add_argument("--interval", type=int, default=30, help="live: seconds between API calls (min 15)")
     a.add_argument("--save-raw", action="store_true", help="live: also keep the raw API answers (big)")
-    a.add_argument("--file", type=Path, help="replay: recorded file (default: the newest in stream_sample/)")
+    a.add_argument("--file", type=Path, help="replay: recorded file (default: stream_sample/live_2026-12-02_1025.jsonl.gz)")
     a.add_argument("--speed", type=float, default=60, help="replay: seconds of data per real second")
     a.add_argument("--late-fraction", type=float, default=0.0)
     a.add_argument("--late-minutes", type=float, default=20)
