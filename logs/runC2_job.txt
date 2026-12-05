@@ -1,0 +1,24 @@
+Running (window 30 minutes, watermark 3 minutes, trigger 10 seconds). Ctrl+C to stop.
+  batch   5:    205 rows in, 0 dropped by watermark, watermark=2026-12-02T09:50:36.000Z
+  batch   6:   4553 rows in, 0 dropped by watermark, watermark=2026-12-02T09:52:06.000Z
+  batch   7:    395 rows in, 0 dropped by watermark, watermark=2026-12-02T10:30:30.000Z
+  batch   8:    172 rows in, 0 dropped by watermark, watermark=2026-12-02T10:33:36.000Z
+  batch   9:    201 rows in, 0 dropped by watermark, watermark=2026-12-02T10:35:06.000Z
+  batch  10:    380 rows in, 0 dropped by watermark, watermark=2026-12-02T10:36:42.000Z
+  batch  11:    429 rows in, 0 dropped by watermark, watermark=2026-12-02T10:39:42.000Z
+  batch  12:    142 rows in, 0 dropped by watermark, watermark=2026-12-02T10:43:06.000Z
+  batch  13:    337 rows in, 0 dropped by watermark, watermark=2026-12-02T10:44:36.000Z
+  batch  14:    270 rows in, 0 dropped by watermark, watermark=2026-12-02T10:47:12.000Z
+  batch  15:     63 rows in, 0 dropped by watermark, watermark=2026-12-02T10:49:06.000Z
+  batch  16:    387 rows in, 0 dropped by watermark, watermark=2026-12-02T10:49:36.000Z
+  batch  17:    175 rows in, 0 dropped by watermark, watermark=2026-12-02T10:52:24.000Z
+
+================ SUMMARY ================
+Cleaning (all messages read in this checkpoint's lifetime):
+  ok                  11,031   98.4%
+  no_station             182    1.6%
+  TOTAL               11,213
+
+Windows written: 3,256  | events in them: 7,703  | with a baseline: 2,412  | abnormal: 32
+Windows written more than once: 0
+Rows dropped by the watermark (late data), this run: 0

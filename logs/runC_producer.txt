@@ -1,0 +1,7 @@
+Replaying 11,213 messages from live_2026-12-02_1025.jsonl.gz: 2026-12-02 10:25:10+01:00 -> 2026-12-02 11:56:56+01:00 (92 min of data) at speed x10, about 9.2 min
+  2,000 sent, data time now 10:41:47
+  4,000 sent, data time now 10:58:16
+  6,000 sent, data time now 11:14:42
+  8,000 sent, data time now 11:31:46
+  10,000 sent, data time now 11:48:45
+Done in 9.2 min: {'sent': 11213, 'late': 0, 'duplicate': 0, 'malformed': 0}
