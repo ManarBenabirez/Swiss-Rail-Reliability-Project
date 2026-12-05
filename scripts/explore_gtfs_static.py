@@ -40,7 +40,7 @@ def latest_gtfs_url():
     zips = []
     for x in r.json()["result"]["resources"]:
         url = x.get("url", "")
-        m = re.search(r"(\d{8})\.zip$", url.lower())      # gtfs_fp2026_YYYYMMDD.zip
+        m = re.search(r"(\d{8})\.zip$", url.lower())      
         if m:
             zips.append((m.group(1), url))
     if not zips:
@@ -50,11 +50,22 @@ def latest_gtfs_url():
 
 
 def download():
-    if GTFS_ZIP.exists() and GTFS_ZIP.stat().st_size > 0:
-        print(f"Timetable already downloaded: {GTFS_ZIP.relative_to(ROOT)}")
+    """Download the newest timetable version, unless we already have it.
+    Trip IDs are renumbered in each version, so the timetable must match the live feed."""
+    version_file = GTFS_DIR / "gtfs_static.version"
+    have = version_file.read_text().strip() if version_file.exists() and GTFS_ZIP.exists() else None
+    try:
+        url = latest_gtfs_url()
+    except Exception as e:
+        if GTFS_ZIP.exists():
+            print(f"Catalogue not reachable ({e}): keeping {GTFS_ZIP.relative_to(ROOT)} (version {have or 'unknown'})")
+            return
+        raise
+    latest = re.search(r"(\d{8})\.zip$", url.lower()).group(1)
+    if have == latest:
+        print(f"Timetable already downloaded: {GTFS_ZIP.relative_to(ROOT)} (version {latest}, the newest)")
         return
-    url = latest_gtfs_url()
-    print(f"Downloading {url}")
+    print(f"Downloading version {latest} (you had: {have or 'none or unknown'}): {url}")
     GTFS_DIR.mkdir(parents=True, exist_ok=True)
     tmp = GTFS_ZIP.with_suffix(".part")
     with requests.get(url, headers=HEADERS, stream=True, timeout=120) as r:
@@ -66,7 +77,8 @@ def download():
                 done += len(chunk)
                 print(f"\r  {done/1e6:,.0f} MB", end="", flush=True)
     print()
-    tmp.rename(GTFS_ZIP)
+    tmp.replace(GTFS_ZIP)
+    version_file.write_text(latest)
 
 
 def rows(z, name):
