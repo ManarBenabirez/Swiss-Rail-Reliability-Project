@@ -259,6 +259,6 @@ For B, start the job first and the producer when the job prints `Running`: if al
 ├── stream_sample/           recorded live stream (1 h 32 min) for the replay mode
 ├── logs/                    output of the Part 2 experiments (runs A, B, B2, C, D)
 ├── notebooks/               Jupyter notebook to explore the results
-└── docs/                    
-figures
+└── 
+└── docs/figures/            figure of the Part 2 analysis
 ```
