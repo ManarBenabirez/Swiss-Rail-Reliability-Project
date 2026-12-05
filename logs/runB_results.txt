@@ -1,0 +1,19 @@
+windows: 3,187 | events in them: 7,319 | with a baseline: 2,372 | abnormal: 31 | written more than once: 0
+events per window: median 2, windows with 1 event: 42%
+cell absent from the baseline: 4.6%
+  baseline cell with at least  1 observations: 95.4% of windows
+  baseline cell with at least  3 observations: 92.1% of windows
+  baseline cell with at least  5 observations: 74.4% of windows
+  baseline cell with at least 10 observations: 34.0% of windows
+observations per cell (quantiles): {0.1: 4.0, 0.25: 6.0, 0.5: 8.0, 0.75: 13.0, 0.9: 18.0}
+     window_local      station_name  n_events  mean_delay_min  usual_mean_min  excess_min      z
+1095        11:00              Agno         3            6.00       -0.144048        6.14  21.27
+2099        11:00           Serocca         2            6.95       -0.241667        7.19  20.34
+1838        10:00             Spiez         2           18.10        0.925833       17.17  16.04
+2106        11:00       Ponte Tresa         4            4.15        0.188889        3.96  15.70
+2391        10:30       Ponte Tresa         4            3.60        0.053333        3.55  14.20
+1125        11:00    Magliaso Paese         3            6.60        0.646429        5.95  14.15
+2030        11:00  Cappella-Agnuzzo         2            4.95       -0.879762        5.83  13.70
+1193        10:00       Ponte Tresa         2            4.25        0.053333        4.20  11.88
+2295        10:30           Serocca         2            6.45        0.252564        6.20  11.82
+2623        10:30         Poschiavo         2           13.30        0.135417       13.16  11.21

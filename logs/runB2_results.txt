@@ -1,0 +1,19 @@
+windows: 1,873 | events in them: 4,199 | with a baseline: 1,402 | abnormal: 17 | written more than once: 0
+events per window: median 2, windows with 1 event: 44%
+cell absent from the baseline: 4.4%
+  baseline cell with at least  1 observations: 95.6% of windows
+  baseline cell with at least  3 observations: 92.0% of windows
+  baseline cell with at least  5 observations: 74.9% of windows
+  baseline cell with at least 10 observations: 34.3% of windows
+observations per cell (quantiles): {0.1: 4.0, 0.25: 6.0, 0.5: 8.0, 0.75: 16.0, 0.9: 20.0}
+     window_local          station_name  n_events  mean_delay_min  usual_mean_min  excess_min      z
+1012        10:00                 Spiez         2           18.10        0.925833       17.17  16.04
+1271        10:30           Ponte Tresa         4            3.60        0.053333        3.55  14.20
+512         10:00           Ponte Tresa         2            4.25        0.053333        4.20  11.88
+1218        10:30               Serocca         2            6.45        0.252564        6.20  11.82
+1558        10:30             Poschiavo         2           13.30        0.135417       13.16  11.21
+247         10:30               Caslano         2            5.15        0.756944        4.39  10.43
+1414        10:00               Serocca         2            5.00        0.252564        4.75   9.06
+909         10:30  Zürich Tiefenbrunnen         3            2.97        0.371875        2.60   9.01
+312         10:30              Zollikon         3            3.47        0.918750        2.55   8.83
+522         10:00               Allaman         2            8.80        0.491667        8.31   8.78
