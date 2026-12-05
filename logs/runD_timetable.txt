@@ -1,0 +1,13 @@
+  unzipping routes.txt
+  unzipping trips.txt
+  unzipping calendar.txt
+  unzipping calendar_dates.txt
+  unzipping stop_times.txt
+Train trips running on 2026-12-03, 2026-12-04, 2026-12-05: 56,780
+
+service_date   trips    stops   % with a Part 1 station ID
+2026-12-03  19,583   208,114   78.6%
+2026-12-04  19,754   210,030   78.8%
+2026-12-05  17,443   187,604   84.0%
+
+Written: /app/data/gtfs/rail_stop_times

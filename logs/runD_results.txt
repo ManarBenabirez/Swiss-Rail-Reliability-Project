@@ -1,0 +1,13 @@
+windows: 1,035 | events in them: 1,661 | with a baseline: 795 | abnormal: 4 | written more than once: 0
+events per window: median 1, windows with 1 event: 67%
+cell absent from the baseline: 3.6%
+  baseline cell with at least  1 observations: 96.4% of windows
+  baseline cell with at least  3 observations: 92.8% of windows
+  baseline cell with at least  5 observations: 76.8% of windows
+  baseline cell with at least 10 observations: 34.5% of windows
+observations per cell (quantiles): {0.1: 4.0, 0.25: 6.0, 0.5: 8.0, 0.75: 15.0, 0.9: 18.0}
+    window_local       station_name  n_events  mean_delay_min  usual_mean_min  excess_min      z
+470        20:30      Grenchen Nord         2            4.60        0.141667        4.46  10.18
+795        20:30  La Chaux-de-Fonds         4            1.48       -0.651282        2.13   7.43
+261        20:30       Grenchen Süd         3            3.30        0.815278        2.48   4.78
+682        20:30           Staad SG         3            3.00        1.004167        2.00   3.76

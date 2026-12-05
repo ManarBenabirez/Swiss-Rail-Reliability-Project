@@ -1,0 +1,43 @@
+Timetable: 418,144 train stops, 22,140 trips (2026-12-03 and 2026-12-04)
+Recording the messages in stream_sample/live_2026-12-04_2030.jsonl.gz; one call every 30 s
+  2026-12-04T20:30:43+01:00  train stop updates: 20,453  arrived and sent: 51  cancelled trips: 2  total: 51
+  2026-12-04T20:31:15+01:00  train stop updates: 20,357  arrived and sent: 52  cancelled trips: 2  total: 103
+  2026-12-04T20:31:36+01:00  train stop updates: 20,247  arrived and sent: 43  cancelled trips: 2  total: 146
+  2026-12-04T20:32:09+01:00  train stop updates: 20,124  arrived and sent: 73  cancelled trips: 2  total: 219
+  2026-12-04T20:32:37+01:00  train stop updates: 19,963  arrived and sent: 63  cancelled trips: 2  total: 282
+  2026-12-04T20:33:07+01:00  train stop updates: 20,142  arrived and sent: 50  cancelled trips: 2  total: 332
+  2026-12-04T20:33:44+01:00  train stop updates: 20,106  arrived and sent: 67  cancelled trips: 2  total: 399
+  2026-12-04T20:34:06+01:00  train stop updates: 20,056  arrived and sent: 49  cancelled trips: 2  total: 448
+  2026-12-04T20:34:06+01:00 same feed as before, skipped
+  2026-12-04T20:35:14+01:00  train stop updates: 20,252  arrived and sent: 134  cancelled trips: 2  total: 582
+  2026-12-04T20:35:14+01:00 same feed as before, skipped
+  2026-12-04T20:36:12+01:00  train stop updates: 20,187  arrived and sent: 125  cancelled trips: 2  total: 707
+  2026-12-04T20:36:40+01:00  train stop updates: 20,180  arrived and sent: 51  cancelled trips: 2  total: 758
+  2026-12-04T20:37:12+01:00  train stop updates: 20,117  arrived and sent: 79  cancelled trips: 2  total: 837
+  2026-12-04T20:37:44+01:00  train stop updates: 20,077  arrived and sent: 27  cancelled trips: 2  total: 864
+  2026-12-04T20:37:44+01:00 same feed as before, skipped
+  2026-12-04T20:38:36+01:00  train stop updates: 19,957  arrived and sent: 114  cancelled trips: 2  total: 978
+  2026-12-04T20:38:36+01:00 same feed as before, skipped
+  2026-12-04T20:39:44+01:00  train stop updates: 19,920  arrived and sent: 126  cancelled trips: 2  total: 1,104
+  2026-12-04T20:40:05+01:00  train stop updates: 19,896  arrived and sent: 38  cancelled trips: 2  total: 1,142
+  2026-12-04T20:40:42+01:00  train stop updates: 19,770  arrived and sent: 55  cancelled trips: 2  total: 1,197
+  2026-12-04T20:40:42+01:00 same feed as before, skipped
+  2026-12-04T20:41:40+01:00  train stop updates: 19,757  arrived and sent: 119  cancelled trips: 2  total: 1,316
+  2026-12-04T20:41:40+01:00 same feed as before, skipped
+  2026-12-04T20:42:44+01:00  train stop updates: 19,678  arrived and sent: 128  cancelled trips: 2  total: 1,444
+  2026-12-04T20:43:05+01:00  train stop updates: 19,671  arrived and sent: 39  cancelled trips: 2  total: 1,483
+  2026-12-04T20:43:35+01:00  train stop updates: 19,607  arrived and sent: 50  cancelled trips: 2  total: 1,533
+  2026-12-04T20:44:11+01:00  train stop updates: 19,611  arrived and sent: 62  cancelled trips: 2  total: 1,595
+  2026-12-04T20:44:11+01:00 same feed as before, skipped
+  2026-12-04T20:45:03+01:00  train stop updates: 19,493  arrived and sent: 124  cancelled trips: 3  total: 1,719
+  2026-12-04T20:45:36+01:00  train stop updates: 19,444  arrived and sent: 63  cancelled trips: 3  total: 1,782
+  2026-12-04T20:45:36+01:00 same feed as before, skipped
+  2026-12-04T20:46:42+01:00  train stop updates: 19,360  arrived and sent: 113  cancelled trips: 3  total: 1,895
+  2026-12-04T20:47:08+01:00  train stop updates: 19,256  arrived and sent: 52  cancelled trips: 3  total: 1,947
+  2026-12-04T20:47:41+01:00  train stop updates: 19,382  arrived and sent: 49  cancelled trips: 3  total: 1,996
+  2026-12-04T20:48:03+01:00  train stop updates: 19,600  arrived and sent: 49  cancelled trips: 3  total: 2,045
+  2026-12-04T20:48:03+01:00 same feed as before, skipped
+  2026-12-04T20:49:09+01:00  train stop updates: 19,731  arrived and sent: 132  cancelled trips: 3  total: 2,177
+  2026-12-04T20:49:35+01:00  train stop updates: 20,048  arrived and sent: 43  cancelled trips: 3  total: 2,220
+  2026-12-04T20:50:07+01:00  train stop updates: 20,084  arrived and sent: 65  cancelled trips: 3  total: 2,285
+Done: 40 calls, 2,285 train arrivals sent and recorded in stream_sample/live_2026-12-04_2030.jsonl.gz

@@ -1,0 +1,42 @@
+Deleted /app/output/stream
+Running (window 15 minutes, watermark 3 minutes, trigger 10 seconds). Ctrl+C to stop.
+  batch   0:    103 rows in, 0 dropped by watermark, watermark=1970-01-01T00:00:00.000Z
+  batch   1:     43 rows in, 0 dropped by watermark, watermark=2026-12-04T19:28:12.000Z
+  batch   3:     73 rows in, 0 dropped by watermark, watermark=2026-12-04T19:28:36.000Z
+  batch   5:     63 rows in, 0 dropped by watermark, watermark=2026-12-04T19:29:06.000Z
+  batch   7:     50 rows in, 0 dropped by watermark, watermark=2026-12-04T19:29:36.000Z
+  batch   9:     67 rows in, 0 dropped by watermark, watermark=2026-12-04T19:30:06.000Z
+  batch  11:     49 rows in, 0 dropped by watermark, watermark=2026-12-04T19:30:42.000Z
+  batch  13:    134 rows in, 0 dropped by watermark, watermark=2026-12-04T19:31:06.000Z
+  batch  15:    125 rows in, 0 dropped by watermark, watermark=2026-12-04T19:32:12.000Z
+  batch  17:     51 rows in, 0 dropped by watermark, watermark=2026-12-04T19:33:12.000Z
+  batch  19:     79 rows in, 0 dropped by watermark, watermark=2026-12-04T19:33:36.000Z
+  batch  21:     27 rows in, 0 dropped by watermark, watermark=2026-12-04T19:34:12.000Z
+  batch  23:    114 rows in, 0 dropped by watermark, watermark=2026-12-04T19:34:42.000Z
+  batch  25:    126 rows in, 0 dropped by watermark, watermark=2026-12-04T19:35:36.000Z
+  batch  27:     38 rows in, 0 dropped by watermark, watermark=2026-12-04T19:36:42.000Z
+  batch  29:     55 rows in, 0 dropped by watermark, watermark=2026-12-04T19:37:00.000Z
+  batch  31:    119 rows in, 0 dropped by watermark, watermark=2026-12-04T19:37:42.000Z
+  batch  33:    128 rows in, 0 dropped by watermark, watermark=2026-12-04T19:38:36.000Z
+  batch  35:     39 rows in, 0 dropped by watermark, watermark=2026-12-04T19:39:42.000Z
+  batch  37:     50 rows in, 0 dropped by watermark, watermark=2026-12-04T19:40:00.000Z
+  batch  39:     62 rows in, 0 dropped by watermark, watermark=2026-12-04T19:40:30.000Z
+  batch  41:    124 rows in, 0 dropped by watermark, watermark=2026-12-04T19:41:06.000Z
+  batch  43:     63 rows in, 0 dropped by watermark, watermark=2026-12-04T19:42:00.000Z
+  batch  45:    113 rows in, 0 dropped by watermark, watermark=2026-12-04T19:42:36.000Z
+  batch  47:     52 rows in, 0 dropped by watermark, watermark=2026-12-04T19:43:42.000Z
+  batch  49:     49 rows in, 0 dropped by watermark, watermark=2026-12-04T19:44:06.000Z
+  batch  51:     49 rows in, 0 dropped by watermark, watermark=2026-12-04T19:44:36.000Z
+  batch  53:    132 rows in, 0 dropped by watermark, watermark=2026-12-04T19:45:00.000Z
+  batch  55:     43 rows in, 0 dropped by watermark, watermark=2026-12-04T19:46:06.000Z
+  batch  57:     65 rows in, 0 dropped by watermark, watermark=2026-12-04T19:46:30.000Z
+
+================ SUMMARY ================
+Cleaning (all messages read in this checkpoint's lifetime):
+  ok                   2,230   97.6%
+  no_station              55    2.4%
+  TOTAL                2,285
+
+Windows written: 1,035  | events in them: 1,661  | with a baseline: 795  | abnormal: 4
+Windows written more than once: 0
+Rows dropped by the watermark (late data), this run: 0
