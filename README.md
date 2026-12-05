@@ -164,6 +164,11 @@ One Kafka message (JSON) per train arrival:
 ## How to run Part 2
 
 Same Docker image as Part 1 (run `docker compose build` once). Use two terminals in the project folder.
+
+**Before you start**
+- Spark and Kafka together need about **6 GB of memory in Docker** (Docker Desktop → Settings → Resources). With less, create a file `.env` in the project folder containing `SPARK_DRIVER_MEMORY=2g`.
+- The first start of the streaming job downloads the Spark–Kafka connector (about 1 min, internet needed). It is kept in `.ivy2/` for the next runs.
+
 **The Part 1 data is not needed:** the two Part 1 tables used by the stream are in `part1_tables/` (made by `src/export_part1_tables.py`).
 
 **1. Start Kafka** (empty)
@@ -259,6 +264,5 @@ For B, start the job first and the producer when the job prints `Running`: if al
 ├── stream_sample/           recorded live stream (1 h 32 min) for the replay mode
 ├── logs/                    output of the Part 2 experiments (runs A, B, B2, C, D)
 ├── notebooks/               Jupyter notebook to explore the results
-└── 
 └── docs/figures/            figure of the Part 2 analysis
 ```

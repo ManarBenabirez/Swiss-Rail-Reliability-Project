@@ -173,7 +173,8 @@ def main():
               frameon=False, handlelength=1.2, columnspacing=1.0)
     args.figure.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(args.figure, bbox_inches="tight")
-    print(f"\nFigure saved: {args.figure.relative_to(ROOT)}")
+    shown = args.figure.relative_to(ROOT) if args.figure.resolve().is_relative_to(ROOT) else args.figure
+    print(f"\nFigure saved: {shown}")
 
 
 if __name__ == "__main__":
