@@ -19,3 +19,4 @@ venv/
 
 .ivy2/
 .env
+output/stream/
