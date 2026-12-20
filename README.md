@@ -8,6 +8,7 @@ Team: BENABIREZ Manar, MALKI Nada, MEFLAH Yousra
 - **Overarching question:** which stations are both important for the Swiss rail network and often delayed, and can we see a disruption starting there in real time?
 - **Part 1 (Volume):** which stations have the most delay, weighted by their importance, and how does punctuality change by hour, day of the week and canton?
 - **Part 2 (Velocity):** which stations have abnormal delays right now, compared with their usual delay for the same weekday and hour (the Part 1 baseline)?
+- **Part 3 (Variety, graphs):** which stations hold the train network together, and do delays spread along its connections? Are the Part 1 weak points and the Part 2 abnormal stations at the centre of the network or at its edges?
 
 In Part 1, the importance of a station is measured with three numbers:
 - **trains per day** (different trains that stop there),
@@ -20,7 +21,7 @@ A train is **on time** if it arrives less than 3 minutes late (SBB definition).
 
 | Dataset | What it contains | Size used | Link |
 |---|---|---|---|
-| **Ist-Daten v2** | one row per vehicle at one stop: planned and real arrival/departure times | 15 daily CSV files, 28 Sep – 12 Oct 2026, **9.32 GB**, 36,412,778 rows | https://opendata.swiss/en/dataset/ist-daten-v2 |
+| **Ist-Daten v2** | one row per vehicle at one stop: planned and real arrival/departure times | 14 daily CSV files, 28 Sep – 11 Oct 2026, **9.32 GB**, 36,412,778 rows | https://opendata.swiss/en/dataset/ist-daten-v2 |
 | **Service Points v2** | official station list: ID, name, canton, coordinates | 157,737 rows (73,089 stations) | https://opendata.swiss/en/dataset/service-point-v2 |
 
 - **Join:** on the station ID (`BPUIC` in Ist-Daten = `number` in Service Points).
@@ -110,7 +111,7 @@ docker compose run --rm pipeline python src/02_clean.py
 
 **Which stations have abnormal delays right now, compared with their usual delay for the same weekday and hour?**
 
-The stream gives the delay of every train when it arrives. Spark averages it per station every 30 minutes and compares it with the **Part 1 baseline** (`baseline_station_hour`: the usual delay per station, weekday and hour over the 15 days of Part 1, 28 Sep – 12 Oct 2026). A station is **abnormal** in a window when:
+The stream gives the delay of every train when it arrives. Spark averages it per station every 30 minutes and compares it with the **Part 1 baseline** (`baseline_station_hour`: the usual delay per station, weekday and hour over the 14 days of Part 1, 28 Sep – 11 Oct 2026). A station is **abnormal** in a window when:
 - at least 2 trains arrived in the window,
 - their average delay is at least **2 min above** the usual one,
 - and the difference is at least **3 standard errors** (z ≥ 3): `z = (mean now − usual mean) / (usual std / √trains)`.
@@ -251,16 +252,134 @@ For B, start the job first and the producer when the job prints `Running`: if al
 | `scripts/check_join.py` | results of a run: totals, baseline coverage, most abnormal stations |
 | `scripts/analyze_stream.py` | abnormal stations over time and by line (uses the line of every train in the recording), figure for the report |
 
+# Part 3 (Variety): the station graph
+
+## Question
+
+- **Overarching question (unchanged):** which stations are both important for the Swiss rail network and often delayed, and can we see a disruption starting there in real time?
+- **Part 3 sub-question:** which stations hold the train network together, and do delays spread along its connections? Are the Part 1 weak points and the Part 2 abnormal stations at the centre of the network or at its edges?
+
+Only a graph can answer this: centrality, communities, "which station cuts the network" and "is a station late when the stations before it are late" all depend on **how stations are connected**, not only on their own numbers.
+
+## Graph model
+
+| Element | What it is | Where it comes from |
+|---|---|---|
+| **Vertex** | one Swiss train station, `id` = 7-digit station ID (same IDs as Part 1 and Part 2) | stations in `data/parquet/stops_clean` (Part 1) |
+| vertex attributes | `name`, `canton`, `lon`, `lat` | `stations_clean` (Part 1, Service Points); name from Ist-Daten if missing |
+| | `trains_per_day`, `lines`, `measured`, `avg_delay_min`, `punctual_pct`, `total_delay_min_per_day`, `part1_ranked`, `part1_delay_rank` | the Part 1 station query (`Q_STATIONS` in `03_analyze.py`), reused as is |
+| **Edge** A → B | a train stops at A and its **next** stop is B. All the trains from A to B in the 14 days = **one** edge | train runs rebuilt from `stops_typed` (Part 1), ordered by planned time |
+| edge attributes | `n_trains`, `trains_per_day` (= weight), `n_lines`, `lines`, `travel_min` (median planned time), `distance_km`, `speed_kmh` | the train runs + vertex coordinates |
+| | `dst_delay_mean`, `delay_added_mean` (arrival delay at B − departure delay at A, same train), `n_src_late`, `n_late_after_late`, `p_late_after_late` | measured delays only (`REAL`), same limits as Part 1 (−10 to 180 min) |
+
+- **Directed** (trains run in one direction; the delay added from A to B is not the same as from B to A), **weighted** by trains per day.
+- **Time period:** the 14 days of Part 1 (28 Sep – 11 Oct 2026).
+- **One kind of vertex and one kind of edge**, so no label column is needed.
+- Why the edges are built from `stops_typed` and not `stops_clean`: `stops_clean` has no foreign stops, so a train Basel → (Germany) → Schaffhausen would create a false edge Basel → Schaffhausen. We keep the foreign stops to build the runs, then remove the edges that touch them (dangling edges).
+
+## Pipeline
+
+```
+Part 1 tables (data/parquet)            04_graph_build.py                                  05_graph_analyze.py
+ stops_typed ──> train runs ──> stop pairs ──> structural cleaning ──> GraphFrame ──> degrees, motifs, components,
+ stops_clean ──> stations + Part 1 numbers ──> quality rules R1-R3      (part3_graph/)   PageRank, label propagation,
+ stations_clean ─┘                                                                       delay spreading, sensitivity
+                                                         Part 2 abnormal windows ─────> link with Part 2
+                                                         (part2_tables/abnormal_windows.csv)
+```
+
+## How to run Part 3
+
+GraphFrames is installed in the Docker image: the Python package `graphframes-py` (in `requirements.txt`) and the JVM package `io.graphframes:graphframes-spark4_2.13:0.10.1`, which Spark downloads from Maven Central the first time (into `.ivy2/`, about 1 MB, then reused). Version 0.10.1 is the one built for Spark 4.0 (0.11 needs Spark 4.1).
+
+**Memory:** give Docker at least **6 GB** (Docker Desktop → Settings → Resources, or on Windows with WSL 2 a file `%USERPROFILE%\.wslconfig` with `[wsl2]` and `memory=6GB`, then `wsl --shutdown`). The weighted PageRank uses one edge per train (about 2 million edges): with 4 GB and one CPU core it can take more than an hour.
+
+1. Rebuild the image once, because `requirements.txt` changed:
+   ```
+   docker compose build
+   ```
+2. Run Part 1 first if `data/parquet/` is empty (see "How to run" above), then:
+   ```
+   docker compose run --rm pipeline bash run_graph.sh
+   ```
+   This builds the graph from the Part 1 tables (`04_graph_build.py`) and analyses it (`05_graph_analyze.py`); the build takes a few minutes, the analysis about 15–20 minutes (about 5 with `--no-sensitivity`).
+   Add `--no-sensitivity` at the end to skip the sensitivity analysis (faster).
+3. **Without the Part 1 data:** the built graph is saved in `part3_graph/` (small, in Git), so `bash run_graph.sh` runs the analysis directly on it.
+
+The link with Part 2 uses `part2_tables/abnormal_windows.csv` (the 32 abnormal windows of the replay, made by `scripts/export_part2_results.py`), or `output/stream/results` if a Part 2 replay was just run.
+
+If you cannot download from Maven (no internet), put the GraphFrames JAR in Spark's classpath yourself and run with `GRAPHFRAMES_PACKAGE=` (empty) to skip the download.
+
+## Steps and choices
+
+**Structural cleaning** (`output/graph/graph_build_report.csv`, every step counted):
+
+| Step | Problem | Choice |
+|---|---|---|
+| 1 | self-loops: next stop = same station (a 9-digit platform ID that is the same station once normalised) | removed: no movement in the network |
+| 2 | dangling edges: source or destination is not a vertex (foreign stations) | removed |
+| 3 | negative travel time (stops in the wrong order) | removed |
+| 3b | no travel time: A has no planned departure (the run ends at A) or B no planned arrival (a run starts at B), so two runs share a trip ID and no train goes from A to B | removed |
+| 4 | parallel records: many trains between the same two stations | aggregated into one edge, weight = trains per day |
+| 6 | weak edges: fewer than **1 train a day** on average (diversions, special and empty runs) | removed; effect shown in the sensitivity analysis |
+| 7 | isolated vertices (no edge left) | removed |
+| 8 | small components (< 10 stations) | kept and reported: they are real separate networks (a line with its own station IDs) |
+
+**Data quality rules** (graph entity dependencies; violations found with motif queries, repaired with the repair model; `output/graph/quality_rules.csv`):
+
+| Rule | Pattern and condition ⇒ consequence | Repair |
+|---|---|---|
+| R1 same place = same station | `(a)-[e]->(b)`, distance(a, b) < 50 m, a.id ≠ b.id ⇒ a.id = b.id | **merge vertices** (the one with fewer stops into the other), then rebuild the edges |
+| R2 canton from neighbours | `(a)-[e]->(b)` or `(b)-[e]->(a)`, a.canton missing, b.canton known ⇒ a.canton = b.canton | **change the property value** when all the neighbours agree; otherwise left missing (border between cantons) |
+| R3 coordinates fit the travel time | `(a)-[e]->(b)`, distance(a, b) / travel time > 250 km/h ⇒ violation | **change the property value**: coordinates set to NULL when *all* the edges of the station are impossible |
+
+**Algorithms and parameters** (`05_graph_analyze.py`):
+
+| What | How | Why |
+|---|---|---|
+| Degrees | `inDegrees`, `outDegrees`, distinct neighbours, `triangleCount` | junctions (≥ 3 neighbours) vs stations on a line (2) |
+| Motifs | reciprocal `(a)-[e1]->(b); (b)-[e2]->(a)`, one-way `(a)-[e]->(b); !(b)-[]->(a)`, express `(a)-[e1]->(b); (b)-[e2]->(c); (a)-[e3]->(c)`, kept only if b is on the way (a → b → c at most 20 % longer than a → c) and a → c is not slower | lines run both ways; express trains skip stations (without the two conditions, two different routes would also match) |
+| Components | `connectedComponents` (direction ignored); then **every** station of the main component is removed in turn (search in Python, a fraction of a second each) and the 10 largest cuts are checked again with GraphFrames `connectedComponents` | separate networks; stations whose stop would cut others off (one GraphFrames job per station would take hours) |
+| PageRank, weighted | built-in `pageRank` on **one parallel edge per train** | GraphFrames' PageRank ignores edge weights but counts parallel edges, so a walker leaves A by A → B with probability trains(A→B) / trains(A→*) |
+| PageRank, unweighted | built-in `pageRank` on one edge per pair | structure only; compared with the weighted one |
+| Reset probability | 1 / mean number of moves of a train run (stops − 1, from the data) | the random walker behaves like a passenger on a train: it rides one train run on average, then jumps to a random station |
+| Communities | `labelPropagation`, 10 iterations | groups of stations that mostly exchange trains; compared with cantons (LPA ignores weights: the weak edges are already removed) |
+| Delay spreading | `aggregateMessages`: mean delay of the stations just before each station, weighted by trains; Spearman with its own delay (and with the stations just after), compared with two null models of 999 shuffles: delays shuffled between all stations, and only within each canton | if the correlation is above both, delays follow the connections, and not only the region (some cantons are late everywhere) |
+| | per edge: P(late at B ∣ the train left A late) vs P(late at B ∣ it left A on time), same edges and trains | the same train carries its delay to the next station |
+
+**Sensitivity** (`output/graph/17_sensitivity_threshold.csv`): weak-edge threshold 0, 1 and 5 trains a day (vertices, edges, components, top-10 PageRank), and weighted vs unweighted PageRank.
+
+**Size and scale:** a few thousand vertices and edges fit easily on one machine; the graph itself does not need a distributed engine. Spark is useful **before** the graph: rebuilding the train runs reads millions of stops (scale-out), and the same code would run on a cluster for a longer period or for all of public transport.
+
+## Part 3 files
+
+| File | What it does |
+|---|---|
+| `run_graph.sh` | runs steps 4 and 5 |
+| `src/graph_common.py` | Spark session with GraphFrames, paths, distance function |
+| `src/04_graph_build.py` | builds vertices and edges from the Part 1 tables, structural cleaning, quality rules R1–R3 |
+| `src/05_graph_analyze.py` | degrees, motifs, components, PageRank, communities, delay spreading, links with Parts 1 and 2, sensitivity, figures |
+| `scripts/export_part2_results.py` | copies the abnormal windows of the last Part 2 run into `part2_tables/` |
+| `part3_graph/` | the built graph: `vertices.parquet`, `edges.parquet` (final), `vertices_all`, `edges_all` (before steps 6–7, for the sensitivity analysis), `graph_meta.json` |
+| `output/graph/*.csv` | result tables (size, motifs, components, PageRank, cut stations, communities, delay spreading, links, sensitivity) |
+| `output/figures/fig6_graph_map.png`, `fig7_degree_distribution.png`, `fig8_pagerank_vs_delay.png` | figures for the report |
+
+
 ## Project structure
 
 ```
 ├── Dockerfile, docker-compose.yml, requirements.txt
-├── run_pipeline.sh          runs steps 1 to 6
+├── run_pipeline.sh          runs steps 1 to 6 (Part 1)
+├── run_graph.sh             runs steps 4 and 5 of Part 3 (graph)
 ├── scripts/                 Part 1: download, first look, show a table
 │                            Part 2: explore the API, producer, checks
+│                            Part 3: export_part2_results
 ├── src/                     Part 1: the pipeline (one script per step)
 │                            Part 2: prepare_timetable, stream_job, export_part1_tables
+│                            Part 3: graph_common, 04_graph_build, 05_graph_analyze
 ├── part1_tables/            Part 1 baseline and stations, used by the stream (small)
+├── part2_tables/            Part 2 abnormal windows, used by the graph analysis (small)
+├── part3_graph/             the built station graph (vertices and edges, small)
 ├── stream_sample/           recorded live stream (1 h 32 min) for the replay mode
 ├── logs/                    output of the Part 2 experiments (runs A, B, B2, C, D)
 ├── notebooks/               Jupyter notebook to explore the results
