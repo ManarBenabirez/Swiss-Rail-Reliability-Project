@@ -518,7 +518,7 @@ def main():
     main_ids = v.loc[v["in_main_component"], "id"].tolist()
     cut = cut_stations_exact(g, main_ids)
     v = v.merge(cut, on="id", how="left")
-    v.loc[v["in_main_component"] & v["stations_cut_off"].isna(), "stations_cut_off"] = 0   =
+    v.loc[v["in_main_component"] & v["stations_cut_off"].isna(), "stations_cut_off"] = 0
     n_cut = int((v["stations_cut_off"] > 0).sum())
     print(f"\n  {len(cut)} stations of the main component tested: {n_cut} cut at least one station off")
     big = v[v["stations_cut_off"] > 0].nlargest(CUT_CHECK, "stations_cut_off")
