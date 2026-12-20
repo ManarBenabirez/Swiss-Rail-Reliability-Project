@@ -270,7 +270,7 @@ Only a graph can answer this: centrality, communities, "which station cuts the n
 | | `trains_per_day`, `lines`, `measured`, `avg_delay_min`, `punctual_pct`, `total_delay_min_per_day`, `part1_ranked`, `part1_delay_rank` | the Part 1 station query (`Q_STATIONS` in `03_analyze.py`), reused as is |
 | **Edge** A → B | a train stops at A and its **next** stop is B. All the trains from A to B in the 14 days = **one** edge | train runs rebuilt from `stops_typed` (Part 1), ordered by planned time |
 | edge attributes | `n_trains`, `trains_per_day` (= weight), `n_lines`, `lines`, `travel_min` (median planned time), `distance_km`, `speed_kmh` | the train runs + vertex coordinates |
-| | `dst_delay_mean`, `delay_added_mean` (arrival delay at B − departure delay at A, same train), `n_src_late`, `n_late_after_late`, `p_late_after_late` | measured delays only (`REAL`), same limits as Part 1 (−10 to 180 min) |
+| | `dst_delay_mean`, `delay_added_mean` (arrival delay at B − departure delay at A, same train), `n_src_late`, `n_late_after_late`, `p_late_after_late`, and the same for trains that left A on time (`n_src_on_time`, `p_late_after_on_time`) | measured delays only (`REAL`), same limits as Part 1 (−10 to 180 min) |
 
 - **Directed** (trains run in one direction; the delay added from A to B is not the same as from B to A), **weighted** by trains per day.
 - **Time period:** the 14 days of Part 1 (28 Sep – 11 Oct 2026).
@@ -290,23 +290,41 @@ Part 1 tables (data/parquet)            04_graph_build.py                       
 
 ## How to run Part 3
 
-GraphFrames is installed in the Docker image: the Python package `graphframes-py` (in `requirements.txt`) and the JVM package `io.graphframes:graphframes-spark4_2.13:0.10.1`, which Spark downloads from Maven Central the first time (into `.ivy2/`, about 1 MB, then reused). Version 0.10.1 is the one built for Spark 4.0 (0.11 needs Spark 4.1).
+Everything runs in Docker; GraphFrames is installed in the image (Python package `graphframes-py` and JVM package `io.graphframes:graphframes-spark4_2.13:0.10.1`, the build for Spark 4.0, downloaded from Maven Central into `.ivy2/` the first time, about 1 MB).
 
-**Memory:** give Docker at least **6 GB** (Docker Desktop → Settings → Resources, or on Windows with WSL 2 a file `%USERPROFILE%\.wslconfig` with `[wsl2]` and `memory=6GB`, then `wsl --shutdown`). The weighted PageRank uses one edge per train (about 2 million edges): with 4 GB and one CPU core it can take more than an hour.
+**Before you start**
+- If you already built the image for Part 1 or 2, build it again once: `requirements.txt` changed.
+  ```
+  docker compose build
+  ```
+- **Memory:** give Docker at least **6 GB** (Docker Desktop → Settings → Resources; on Windows with WSL 2, a file `%USERPROFILE%\.wslconfig` with `[wsl2]` and `memory=6GB`, then `wsl --shutdown`), and do not set `SPARK_DRIVER_MEMORY=2g` in `.env` for Part 3. The weighted PageRank uses one edge per train (about 2 million edges): with less memory it still works but can take more than an hour.
 
-1. Rebuild the image once, because `requirements.txt` changed:
-   ```
-   docker compose build
-   ```
-2. Run Part 1 first if `data/parquet/` is empty (see "How to run" above), then:
-   ```
-   docker compose run --rm pipeline bash run_graph.sh
-   ```
-   This builds the graph from the Part 1 tables (`04_graph_build.py`) and analyses it (`05_graph_analyze.py`); the build takes a few minutes, the analysis about 15–20 minutes (about 5 with `--no-sensitivity`).
-   Add `--no-sensitivity` at the end to skip the sensitivity analysis (faster).
-3. **Without the Part 1 data:** the built graph is saved in `part3_graph/` (small, in Git), so `bash run_graph.sh` runs the analysis directly on it.
+**Option A: quick test, without the Part 1 data (recommended)**
 
-The link with Part 2 uses `part2_tables/abnormal_windows.csv` (the 32 abnormal windows of the replay, made by `scripts/export_part2_results.py`), or `output/stream/results` if a Part 2 replay was just run.
+The graph built from the Part 1 tables is saved in `part3_graph/` (in Git), so the analysis runs directly on it:
+```
+docker compose run --rm pipeline bash run_graph.sh
+```
+The first line says `=== 1/2 No Part 1 tables in data/parquet: using the graph saved in part3_graph/ ===`.
+About 15–20 minutes; add `--no-sensitivity` at the end to skip the sensitivity analysis (about 5 minutes):
+```
+docker compose run --rm pipeline bash run_graph.sh --no-sensitivity
+```
+
+**Option B: full pipeline, from the Part 1 tables**
+
+Run Part 1 first (`docker compose run --rm pipeline`, see "How to run" above), then the same command:
+```
+docker compose run --rm pipeline bash run_graph.sh
+```
+The first line says `=== 1/2 Build the graph from the Part 1 tables ===`: `04_graph_build.py` rebuilds `part3_graph/` (a few minutes), then `05_graph_analyze.py` analyses it.
+
+**What you should see**
+- At the start: `Graph: 1,614 stations, 4,138 directed edges, 14 days`; at the end: `Done. Results are in output/graph/ and output/figures/`.
+- The result tables in `output/graph/` (e.g. `graph_size.csv`, `07_pagerank.csv`, `10_delay_spreading.csv`) and the charts `output/figures/fig6_graph_map.png`, `fig7_degree_distribution.png`, `fig8_pagerank_vs_delay.png`. They replace the versions in the repository, with the same numbers.
+- A step can print nothing for several minutes (PageRank, sensitivity): it is still running.
+
+The link with Part 2 uses `part2_tables/abnormal_windows.csv` (the 32 abnormal windows of the replay, made by `scripts/export_part2_results.py`). If `output/stream/results` exists because a Part 2 run was just made, that run is used instead: run the normal replay (Run A) to get the same 32 windows.
 
 If you cannot download from Maven (no internet), put the GraphFrames JAR in Spark's classpath yourself and run with `GRAPHFRAMES_PACKAGE=` (empty) to skip the download.
 
