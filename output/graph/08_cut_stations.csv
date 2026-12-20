@@ -1,0 +1,345 @@
+name,canton,rank_w,neighbours,stations_cut_off
+Aigle,VD,16,9,48.0
+Bellinzona,TI,43,7,30.0
+Aigle-Place-du-Marché,VD,250,3,25.0
+Ollon VD,VD,1157,2,21.0
+Morges,VD,40,10,20.0
+Les Arnoux,VD,952,2,20.0
+Villy,VD,810,2,19.0
+La Gottaz,VD,1404,2,19.0
+Nyon,VD,109,5,18.0
+St-Triphon-Gare,VD,752,2,18.0
+Prélionne,VD,1178,2,18.0
+La Chaux-de-Fonds,NE,30,6,18.0
+Martigny,VS,25,11,18.0
+Pontresina,GR,137,8,17.0
+Chigny,VD,940,2,17.0
+Les Plantaz,VD,1128,2,17.0
+Pont du Rhône,VS,679,2,17.0
+Vufflens-le-Château,VD,795,2,16.0
+Corbier,VS,682,2,16.0
+La Vuarpillière,VD,891,2,16.0
+Aigle-Château,VD,1378,2,15.0
+L'Asse,VD,743,2,15.0
+Le Marais,VD,656,2,15.0
+Collombey-Village,VS,664,2,15.0
+Suhr,AG,106,5,15.0
+Aigle-Parc Aventure,VD,1152,2,14.0
+Trélex dépôt,VD,601,2,14.0
+Monthey-En Place,VS,87,3,14.0
+Gränichen Töndler,AG,435,2,14.0
+Bussy-Chardonney,VD,576,2,14.0
+Ziegelbrücke,SG,34,9,14.0
+Verschiez,VD,936,2,13.0
+Aarau,AG,14,12,13.0
+Trélex,VD,477,2,13.0
+Gränichen,AG,448,2,13.0
+Cadenazzo,TI,89,5,13.0
+Yens,VD,490,2,13.0
+Näfels-Mollis,GL,599,3,12.0
+St. Gallen,SG,7,13,12.0
+Plambuit,VD,804,2,12.0
+Chardonney-Château,VD,418,2,12.0
+Gränichen Oberdorf,AG,433,2,12.0
+Genève,GE,27,9,12.0
+Aarau Binzenhof,AG,672,2,12.0
+Givrins,VD,372,2,12.0
+Monthey-Hôpital,VS,1064,2,12.0
+Worblaufen,BE,28,6,11.0
+Chemex,VS,867,2,11.0
+Genolier,VD,596,2,11.0
+Bleien Liebegg,AG,537,2,11.0
+Aarau Distelberg,AG,637,2,11.0
+St. Gallen Marktplatz,SG,1111,2,11.0
+Reverolle,VD,328,2,11.0
+Exergillod,VD,723,3,11.0
+Netstal,GL,499,2,11.0
+Glovelier,JU,155,3,10.0
+Genolier Sus-Châtel,VD,865,2,10.0
+Teufenthal AG,AG,647,2,10.0
+Croix-du-Nant,VS,744,2,10.0
+Alp Grüm,GR,204,5,10.0
+Apples,VD,124,4,10.0
+St. Gallen Spisertor,SG,903,2,10.0
+Unterentfelden Post,AG,602,2,10.0
+La Chaux-de-Fonds-Grenier,NE,1332,2,10.0
+Glarus,GL,404,2,10.0
+Le Day,VD,114,4,10.0
+Le Reymond,NE,1071,2,9.0
+St. Gallen Schülerhaus,SG,774,2,9.0
+St-Ursanne,JU,298,2,9.0
+Les Planches (Aigle),VD,545,3,9.0
+Le Pont,VD,1273,2,9.0
+Lugano,TI,58,7,9.0
+Ennenda,GL,308,2,9.0
+Yverdon-les-Bains,VD,18,10,9.0
+Les Neys,VS,655,2,9.0
+Interlaken Ost,BE,79,6,9.0
+Bern Europaplatz,BE,33,4,9.0
+Genolier clinique/campus,VD,696,2,9.0
+Unterkulm Nord,AG,612,2,9.0
+Unterentfelden Oberdorf,AG,584,2,9.0
+Oberentfelden Uerkenbrücke,AG,561,3,8.0
+Aigle-Dépôt,VD,1176,2,8.0
+St. Gallen Birnbäumen,SG,685,2,8.0
+Les Echenards,VD,594,2,8.0
+Liebefeld,BE,1359,2,8.0
+Schaffhausen,SH,38,6,8.0
+Le Muids,VD,510,2,8.0
+Papiermühle,BE,252,2,8.0
+Courgenay,JU,302,2,8.0
+Les Charbonnières,VD,1027,2,8.0
+Les Fumeaux,VS,1368,2,8.0
+Unterkulm,AG,574,2,8.0
+St-Maurice,VS,64,5,8.0
+Mitlödi,GL,225,2,8.0
+Blonay,VD,209,4,8.0
+La Corbatière,NE,839,2,8.0
+Route de Morgins,VS,585,2,8.0
+Matten b. Interlaken,BE,107,2,8.0
+Gais,AR,142,5,8.0
+Sur-le-Buis,VD,566,2,7.0
+St. Gallen Notkersegg,SG,631,2,7.0
+Wilderswil,BE,102,3,7.0
+Vernayaz MC,VS,1130,2,7.0
+Troistorrents,VS,592,2,7.0
+Köniz,BE,1115,2,7.0
+Wolhusen,LU,115,5,7.0
+Oberkulm,AG,554,2,7.0
+Hebrig,AR,1463,2,7.0
+Fontanney,VD,947,2,7.0
+Le Noirmont,JU,74,3,7.0
+Massongex,VS,608,2,7.0
+Langenthal Gaswerk,BE,145,3,7.0
+Le Séchey,VD,832,2,7.0
+Schwanden GL,GL,467,2,7.0
+Poschiavo,GR,163,6,7.0
+Ittigen bei Bern,BE,243,2,7.0
+Prélaz-sur-Blonay,VD,911,2,7.0
+La Sagne-Eglise,NE,692,2,7.0
+Quartino,TI,1571,2,7.0
+Chur,GR,21,10,7.0
+Bassins,VD,389,2,7.0
+Porrentruy,JU,126,3,7.0
+Filisur,GR,76,6,7.0
+Zweisimmen,BE,72,5,6.0
+Nidfurn-Haslen,GL,1012,2,6.0
+Pont-de-Drapel,VD,771,2,6.0
+Chur Altstadt,GR,1424,2,6.0
+Pont de Fayot,VS,567,2,6.0
+Moos,BE,868,2,6.0
+La Chaux-de-Fonds Les Forges,NE,132,2,6.0
+Gontenschwil,AG,522,2,6.0
+Le Lieu,VD,716,2,6.0
+Salvan,VS,896,2,6.0
+Magadino-Vira,TI,1364,2,6.0
+Monthey,VS,915,2,6.0
+Meiringen,BE,141,4,6.0
+Arzier,VD,253,2,6.0
+Bolligen,BE,385,3,6.0
+La Sagne,NE,707,2,6.0
+Rorschach,SG,39,6,6.0
+Schwarzer Bären,SG,578,2,6.0
+Langenthal Industrie Nord,BE,1038,2,6.0
+Les Aviolats,VD,532,2,6.0
+Schachen (Gais),AR,1236,2,6.0
+Oberglatt ZH,ZH,188,5,6.0
+Tusinge,VD,560,2,6.0
+Les Breuleux-Eglise,JU,150,2,6.0
+Les Marécottes,VS,757,2,5.0
+Blankenburg,BE,414,2,5.0
+Rietli,AR,975,2,5.0
+S. Nazzaro,TI,1109,2,5.0
+Menznau,LU,256,3,5.0
+Collombey,VS,1235,2,5.0
+Pampigny-Sévery,VD,750,4,5.0
+Muhen,AG,516,3,5.0
+Le Crêt-du-Locle,NE,100,2,5.0
+Zetzwil,AG,495,2,5.0
+Seebleiche,SG,1534,2,5.0
+La Chèvrerie-Monterêt,VD,182,2,5.0
+Rennaz (Leysin),VD,648,2,5.0
+Les Nicolets,VD,514,2,5.0
+Vernier,GE,1268,3,5.0
+Travers,NE,654,3,5.0
+Neuhausen Bad Bf,SH,1186,2,5.0
+Les Chevalleyres,VD,618,2,5.0
+Lüen-Castiel,GR,1218,2,5.0
+Meiringen Alpbach,BE,635,2,5.0
+Niederhasli,ZH,1270,2,5.0
+Leuggelbach,GL,817,2,5.0
+Les Coeudres-Est,NE,741,2,5.0
+Kaltenherberg,BE,746,2,5.0
+Gasel,BE,736,2,5.0
+Fayot,VS,547,2,5.0
+Vögelinsegg,AR,559,2,5.0
+Les Esserts-de-Rive,VD,613,2,5.0
+Les Breuleux,JU,803,2,5.0
+Schützengarten,AR,512,2,4.0
+Mittelmuhen,AG,482,2,4.0
+Le Locle,NE,172,3,4.0
+Appenzell,AI,131,3,4.0
+Lancy-Pont-Rouge,GE,239,3,4.0
+Roggwil Schmitten,BE,481,2,4.0
+La Chaux-des-Breuleux,JU,1581,2,4.0
+Les Coeudres,NE,575,2,4.0
+La Médettaz,VS,615,2,4.0
+Stöckli,BE,410,2,4.0
+Le Rocheray,VD,521,2,4.0
+Beringerfeld,SH,898,2,4.0
+Gerra (Gambarogno),TI,924,2,4.0
+Val-d'Illiez,VS,507,2,4.0
+Meyrin,GE,962,2,4.0
+La Presta Mines d'asphalte,NE,658,2,4.0
+Sembrancher,VS,110,7,4.0
+Sandbüchel,SG,1307,2,4.0
+Luchsingen-Hätzingen,GL,673,2,4.0
+Davos Wiesen,GR,671,2,4.0
+Aareschlucht West,BE,520,2,4.0
+Bois-de-Chexbres,VD,760,2,4.0
+Leimbach AG,AG,441,3,4.0
+Vionnaz,VS,933,2,4.0
+Stoss AR,AR,759,2,4.0
+St-Cergue,VD,376,2,4.0
+Dielsdorf,ZH,959,2,4.0
+Lavin,GR,260,3,4.0
+Willisau,LU,324,2,4.0
+La Roulaz,VD,531,2,4.0
+Plan Morier,VD,466,2,4.0
+St. Peter-Molinis,GR,938,2,4.0
+Basel SBB,BS,17,9,4.0
+Niederscherli,BE,589,2,4.0
+Brig,VS,61,5,3.0
+Guarda,GR,242,2,3.0
+Vers-l'Eglise,VD,424,2,3.0
+Fayaux,VD,556,2,3.0
+Aareschlucht Ost (Bahn),BE,431,2,3.0
+Mittelhäusern,BE,496,2,3.0
+Diesbach-Betschwanden,GL,581,2,3.0
+Courchavon,JU,423,2,3.0
+Bulle,FR,86,4,3.0
+St-Cergue Les Cheseaux,VD,1053,2,3.0
+Le Solliat-La Golisse,VD,452,2,3.0
+Kreuzstrasse,SG,588,2,3.0
+Steinmaur,ZH,704,2,3.0
+En Charnet,VS,476,2,3.0
+Wattwil,SG,105,6,3.0
+St. Stephan,BE,399,2,3.0
+Obermuhen,AG,429,2,3.0
+Ranzo-S. Abbondio,TI,870,2,3.0
+Couvet,NE,591,2,3.0
+Beringen Bad Bf,SH,683,2,3.0
+Vuiteboeuf,VD,430,3,3.0
+Le Pied-d'Or,BE,1399,2,3.0
+Speicher,AR,425,2,3.0
+Gettnau,LU,402,2,3.0
+Leysin-Village,VD,450,2,3.0
+Davos Monstein,GR,534,2,3.0
+Petit-Martel-Est,NE,478,2,3.0
+Lancy-Bachet,GE,274,2,3.0
+Wartensee,SG,980,2,3.0
+Zimeysa,GE,720,2,3.0
+Vouvry,VS,703,2,3.0
+Roggwil Dorf,BE,306,3,3.0
+Le Trétien,VS,528,2,3.0
+Flamatt,FR,127,6,3.0
+Steinegg,AI,997,2,3.0
+Peist,GR,751,2,3.0
+Oensingen,SO,57,6,3.0
+Les Reussilles,BE,1076,2,2.0
+Flamatt Dorf,FR,1110,2,2.0
+Ballens-Froideville,VD,246,2,2.0
+Alle,JU,715,2,2.0
+Baulmes,VD,364,2,2.0
+Ondallaz-L'Alliaz,VD,401,2,2.0
+Warmesberg,SG,426,2,2.0
+Les Pralies,VD,730,2,2.0
+Ebnat-Kappel,SG,1471,2,2.0
+Tenero,TI,171,4,2.0
+Le Locle Le Chalet,NE,1345,2,2.0
+Ramsei,BE,191,3,2.0
+La Cour,VS,406,2,2.0
+Courtemaîche,JU,368,2,2.0
+Montricher,VD,354,3,2.0
+Busswil BE,BE,173,3,2.0
+Hirschthal,AG,375,2,2.0
+Môtiers NE,NE,501,2,2.0
+Les Evouettes,VS,460,2,2.0
+Zell LU,LU,281,3,2.0
+Neunkirch,SH,483,2,2.0
+Innertkirchen Unterwasser,BE,343,2,2.0
+Schöfflisdorf-Oberweningen,ZH,463,2,2.0
+Finhaut,VS,473,2,2.0
+Basel Bad Bf,BS,1092,2,2.0
+Davos Glaris,GR,407,2,2.0
+La Tour-de-Trême,FR,698,2,2.0
+Satigny,GE,630,3,2.0
+Rheineck,SG,181,3,2.0
+Iselle di Trasquera,VS,1508,2,2.0
+Pino-Tronzano,TI,882,2,2.0
+Genève-Champel,GE,267,2,2.0
+Versmont,VD,362,2,2.0
+Wienacht-Tobel,AR,676,2,2.0
+Weissbad,AI,701,2,2.0
+Le Sentier-L'Orient,VD,380,2,2.0
+Ardez,GR,207,3,2.0
+Langwies GR,GR,479,2,2.0
+Rüti GL,GL,485,2,2.0
+Neuchâtel,NE,12,10,2.0
+Bendlehn,AR,333,2,2.0
+Les Bovets,VD,360,2,2.0
+Matten i.S.,BE,337,2,2.0
+Petit-Martel,NE,365,2,2.0
+Schwarzwasserbrücke,BE,393,2,2.0
+Klus,SO,1305,2,2.0
+Chez-le-Maître-Ecoles,VD,296,2,1.0
+Mendrisio,TI,84,7,1.0
+Leysin-Feydey,VD,309,2,1.0
+Alter Zoll,SG,325,2,1.0
+Thalbrücke,SO,930,2,1.0
+Champéry-Village,VS,348,2,1.0
+Le Châtelard VS,VS,310,2,1.0
+Boden,BE,275,2,1.0
+Schmitten GR Landwasserviadukt,GR,1257,2,1.0
+Stein-Säckingen,AG,129,5,1.0
+Zweilütschinen,BE,119,3,1.0
+Riehen Niederholz,BS,1219,2,1.0
+Reinach AG,AG,273,3,1.0
+Le Stand,NE,272,2,1.0
+Genève-Eaux-Vives,GE,240,2,1.0
+Six-Fontaines,VD,278,2,1.0
+Lally,VD,367,2,1.0
+Dotzigen,BE,1367,2,1.0
+La Givrine,VD,468,2,1.0
+Gfeld,AR,277,2,1.0
+Wetzikon ZH,ZH,63,5,1.0
+Villars-Bozon,VD,285,2,1.0
+Krummenau,SG,1262,2,1.0
+Broc-Village,FR,436,2,1.0
+Biberbrugg,SZ,68,6,1.0
+Les Frêtes,NE,982,2,1.0
+Vendlincourt,JU,451,2,1.0
+Varzo,,1330,2,1.0
+Herblingen,SH,313,2,1.0
+Schwendi bei Heiden,AR,434,2,1.0
+Davos Frauenkirch,GR,315,2,1.0
+Grünenmatt,BE,391,2,1.0
+Innertkirchen Grimseltor,BE,331,2,1.0
+Ruderbach,SG,1412,2,1.0
+Litzirüti,GR,321,2,1.0
+Ballens,VD,224,2,1.0
+Fleurier,NE,294,2,1.0
+Niederweningen Dorf,ZH,312,2,1.0
+Steinibach,BE,1213,2,1.0
+Tramelan-Chalet,BE,726,2,1.0
+Lanzenhäusern,BE,305,2,1.0
+Wilchingen-Hallau,SH,356,2,1.0
+Maccagno,TI,945,2,1.0
+La Faverge,VD,289,2,1.0
+Buix,JU,286,2,1.0
+Neuenegg,BE,778,2,1.0
+Bouveret,VS,320,2,1.0
+Linthal Braunwaldbahn,GL,379,2,1.0
+Schwende,AI,444,2,1.0
+Schöftland Nordweg,AG,301,2,1.0
+Les Deurres,NE,835,2,1.0

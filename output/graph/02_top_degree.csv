@@ -1,0 +1,1615 @@
+id,name,canton,trains_per_day,inDegree,outDegree,neighbours,triangles
+8503000,Zürich HB,ZH,1986.7,23,21,25,23
+8507000,Bern,BE,1518.6,20,19,21,12
+8500218,Olten,SO,839.8,18,18,19,14
+8506000,Winterthur,ZH,995.7,15,14,16,7
+8505000,Luzern,LU,825.6,14,16,16,7
+8506302,St. Gallen,SG,656.9,13,12,13,5
+8505004,Arth-Goldau,SZ,272.2,12,13,13,7
+8502113,Aarau,AG,740.1,11,11,12,9
+8503209,Pfäffikon SZ,SZ,446.1,12,12,12,6
+8501120,Lausanne,VD,683.2,12,12,12,5
+8502204,Zug,ZG,507.5,11,11,11,6
+8504300,Biel/Bienne,BE,634.4,11,11,11,1
+8501500,Martigny,VS,304.5,11,10,11,6
+8503006,Zürich Oerlikon,ZH,909.9,11,11,11,5
+8501037,Morges,VD,303.1,10,10,10,5
+8504221,Neuchâtel,NE,482.8,10,10,10,2
+8504200,Yverdon-les-Bains,VD,364.3,10,10,10,2
+8501300,Montreux,VD,308.6,10,10,10,4
+8509000,Chur,GR,449.0,9,9,10,6
+8501400,Aigle,VD,366.4,8,9,9,6
+8501008,Genève,GE,552.0,9,8,9,4
+8500207,Solothurn,SO,516.7,9,9,9,2
+8503225,Ziegelbrücke,SG,245.1,9,8,9,3
+8501118,Renens VD,VD,524.4,9,9,9,7
+8503202,Thalwil,ZH,293.6,9,8,9,8
+8503508,Dietikon,ZH,398.8,8,8,9,2
+8500010,Basel SBB,BS,823.2,9,9,9,2
+8502119,Lenzburg,AG,440.9,8,9,9,5
+8509255,Pontresina,GR,75.1,8,7,8,3
+8504014,Palézieux,VD,292.3,8,8,8,5
+8501200,Vevey,VD,420.7,8,7,8,2
+8509183,Reichenau-Tamins,GR,136.6,8,7,8,6
+8506105,Weinfelden,TG,435.9,8,8,8,2
+8501605,Visp,VS,299.9,8,8,8,2
+8508202,Konolfingen,BE,223.6,7,8,8,2
+8504100,Fribourg/Freiburg,FR,475.4,8,7,8,4
+8504400,Kerzers,FR,292.1,6,7,7,2
+8503400,Bülach,ZH,242.9,7,7,7,2
+8503001,Zürich Altstetten,ZH,435.8,7,6,7,3
+8509251,Samedan,GR,112.2,7,7,7,4
+8506290,Herisau,AR,257.7,7,7,7,4
+8501576,Sembrancher,VS,107.9,7,7,7,4
+8502007,Sursee,LU,237.0,6,7,7,3
+8503206,Wädenswil,ZH,311.0,7,7,7,4
+8505300,Lugano,TI,307.4,7,7,7,4
+8509411,Sargans,SG,343.2,7,7,7,2
+8505494,Intragna,TI,51.0,6,6,7,6
+8507483,Spiez,BE,270.8,7,7,7,1
+8505305,Mendrisio,TI,319.2,7,6,7,4
+8502001,Zofingen,AG,266.3,7,7,7,3
+8504483,Ins,BE,239.1,7,7,7,2
+8504414,Lyss,BE,242.6,6,7,7,2
+8507100,Thun,BE,413.1,7,7,7,2
+8505213,Bellinzona,TI,283.8,6,7,7,5
+8503003,Zürich Stadelhofen,ZH,706.4,7,7,7,4
+8502202,Rotkreuz,ZG,261.7,7,7,7,4
+8500309,Brugg AG,AG,392.6,7,7,7,2
+8506206,Wil SG,SG,475.1,6,6,6,0
+8503424,Schaffhausen,SH,575.3,6,6,6,0
+8508059,Jegenstorf,BE,269.4,6,6,6,3
+8509361,Poschiavo,GR,40.6,5,6,6,4
+8504410,Zollikofen,BE,308.6,5,6,6,1
+8504103,Flamatt,FR,171.0,5,5,6,3
+8502206,Baar,ZG,251.4,5,6,6,5
+8509195,Filisur,GR,88.0,6,6,6,2
+8500212,Oensingen,SO,314.0,6,6,6,2
+8500023,Liestal,BL,257.1,6,6,6,4
+8503284,Biberbrugg,SZ,219.6,6,6,6,3
+8508005,Burgdorf,BE,286.0,6,6,6,1
+8504314,La Chaux-de-Fonds,NE,309.1,6,6,6,0
+8506314,St. Margrethen SG,SG,285.2,5,6,6,3
+8507492,Interlaken Ost,BE,300.0,6,5,6,3
+8506200,Wattwil,SG,192.6,6,6,6,2
+8509002,Landquart,GR,357.4,6,6,6,0
+8509189,Thusis,GR,98.3,6,5,6,2
+8508054,Worblaufen,BE,466.1,6,6,6,1
+8508318,Hergiswil NW,NW,175.8,6,5,6,4
+8504023,Romont FR,FR,201.6,6,6,6,3
+8509181,Domat/Ems,GR,127.8,6,6,6,6
+8506311,Rorschach,SG,329.7,6,6,6,1
+8501506,Sion,VS,158.6,6,6,6,1
+8506121,Romanshorn,TG,300.9,6,6,6,0
+8503110,Rapperswil SG,SG,510.6,6,6,6,1
+8501030,Nyon,VD,263.8,5,5,5,2
+8503010,Zürich Enge,ZH,232.5,5,5,5,4
+8501609,Brig,VS,257.9,5,5,5,1
+8509064,Küblis,GR,69.0,5,5,5,3
+8503504,Baden,AG,434.5,5,5,5,2
+8502021,Emmenbrücke,LU,203.4,4,5,5,4
+8502103,Suhr,AG,217.3,4,5,5,2
+8508312,Giswil,OW,116.1,5,4,5,2
+8503312,Oberglatt ZH,ZH,166.1,5,5,5,2
+8516161,Bern Wankdorf,BE,354.7,4,5,5,2
+8503123,Wetzikon ZH,ZH,309.6,5,5,5,1
+8507290,Zweisimmen,BE,144.2,5,5,5,1
+8500301,Rheinfelden,AG,162.1,4,5,5,2
+8500211,Niederbipp,BE,217.2,5,5,5,1
+8508314,Sarnen,OW,121.7,5,4,5,3
+8501115,Cossonay-Penthalaz,VD,175.1,5,5,5,2
+8501403,St-Maurice,VS,194.1,5,5,5,3
+8503104,Meilen,ZH,161.3,5,5,5,2
+8506217,Sulgen,TG,145.4,5,5,5,2
+8509357,Alp Grüm,GR,37.1,5,5,5,4
+8503286,Samstagern,ZH,153.5,5,5,5,2
+8504070,Montbovon,FR,99.1,5,5,5,0
+8505214,Giubiasco,TI,273.1,5,5,5,3
+8504128,Murten/Morat,FR,202.8,5,5,5,2
+8509060,Schiers,GR,122.1,5,5,5,2
+8508215,Wolhusen,LU,235.1,5,5,5,1
+8505499,Camedo,TI,37.6,5,5,5,4
+8508305,Brienz,BE,69.5,5,5,5,2
+8501509,Sierre/Siders,VS,144.1,5,5,5,3
+8506210,Gossau SG,SG,302.6,5,5,5,1
+8505165,Andermatt,UR,135.3,5,5,5,0
+8508316,Alpnach Dorf,OW,85.7,4,4,5,4
+8506378,Gais,AR,107.7,4,5,5,2
+8516154,Bern Brünnen Westside,BE,117.6,5,5,5,3
+8503116,Uznach,SG,154.5,5,5,5,1
+8519370,Bernina Diavolezza,GR,31.1,4,5,5,4
+8504101,Düdingen,FR,137.1,4,4,5,4
+8502105,Othmarsingen,AG,167.6,5,5,5,1
+8500021,Pratteln,BL,226.3,5,4,5,2
+8503101,Küsnacht ZH,ZH,160.1,4,5,5,2
+8509068,Klosters Platz,GR,128.9,5,5,5,3
+8504012,Puidoux,VD,187.8,5,5,5,2
+8500320,Stein-Säckingen,AG,163.6,5,5,5,2
+8505404,Cadenazzo,TI,195.6,5,5,5,1
+8506100,Frauenfeld,TG,238.9,5,5,5,0
+8503305,Effretikon,ZH,359.6,5,5,5,2
+8505112,Flüelen,UR,77.9,5,5,5,4
+8500026,Sissach,BL,197.3,4,5,5,3
+8505002,Küssnacht am Rigi,SZ,77.2,4,4,4,1
+8501104,Le Day,VD,159.3,4,4,4,1
+8502012,Emmenbrücke Kapf,LU,84.1,4,2,4,4
+8504307,Courtelary,BE,70.1,4,4,4,0
+8503147,Stettbach,ZH,311.4,4,4,4,2
+8503125,Uster,ZH,309.8,4,4,4,1
+8509366,Brusio,GR,26.0,4,4,4,2
+8501303,Villeneuve VD,VD,150.7,4,4,4,2
+8504304,Sonceboz-Sombeval,BE,108.1,4,4,4,0
+8504086,Bulle,FR,157.6,4,4,4,0
+8509168,Versam-Safien,GR,36.0,4,4,4,3
+8509169,Valendas-Sagogn,GR,38.9,4,4,4,3
+8502115,Wildegg,AG,119.7,4,4,4,2
+8504310,St-Imier,BE,70.1,4,4,4,0
+8508218,Malters,LU,86.2,4,4,4,1
+8502277,Rudolfstetten,AG,148.1,3,3,4,1
+8505303,Maroggia-Melano,TI,120.9,3,3,4,2
+8508303,Oberried am Brienzersee,BE,41.4,4,4,4,2
+8505492,Verscio,TI,35.0,3,3,4,3
+8506303,St. Gallen St. Fiden,SG,211.6,4,4,4,1
+8503423,Neuhausen,SH,189.6,4,4,4,0
+8502009,Sempach-Neuenkirch,LU,123.1,3,4,4,2
+8502020,Rothenburg Station,LU,122.1,4,4,4,4
+8500027,Gelterkinden,BL,153.0,4,4,4,3
+8507298,Wimmis,BE,55.4,4,4,4,1
+8503221,Siebnen-Wangen,SZ,157.9,4,4,4,2
+8501094,Apples,VD,89.0,4,4,4,1
+8501374,Fontanivent,VD,67.8,3,4,4,1
+8509404,Buchs SG,SG,111.3,4,4,4,1
+8506292,Degersheim,SG,80.1,4,4,4,2
+8501097,Pampigny-Sévery,VD,32.7,4,4,4,1
+8501124,Cully,VD,163.1,4,4,4,1
+8503282,Rothenthurm,SZ,69.2,4,4,4,1
+8506317,Heerbrugg,SG,151.8,4,4,4,2
+8506131,Kreuzlingen,TG,269.3,4,4,4,0
+8505401,Tenero,TI,175.9,4,4,4,1
+8505491,Tegna,TI,34.0,3,3,4,2
+8503306,Dietlikon,ZH,204.4,4,3,4,2
+8503016,Zürich Flughafen,ZH,477.6,4,4,4,2
+8502215,Muri AG,AG,132.3,4,4,4,1
+8509356,Ospizio Bernina,GR,30.1,3,3,4,4
+8509167,Trin,GR,38.1,4,4,4,3
+8503402,Eglisau,ZH,114.2,4,4,4,1
+8509369,Tirano,GR,36.0,4,3,4,2
+8506109,Amriswil,TG,143.0,4,4,4,1
+8502213,Wohlen AG,AG,213.1,4,4,4,1
+8509062,Jenaz,GR,40.4,4,4,4,3
+8501023,Coppet,VD,247.9,3,4,4,2
+8501399,Gstaad,BE,51.6,4,4,4,1
+8509171,Ilanz,GR,89.6,3,4,4,1
+8502276,Berikon-Widen,AG,149.1,3,3,4,1
+8503505,Wettingen,AG,206.8,4,4,4,1
+8504481,Marin-Epagnier,NE,118.9,4,4,4,2
+8508308,Meiringen,BE,129.9,4,4,4,1
+8515296,Brig Bahnhofplatz,VS,85.1,4,4,4,0
+8505301,Paradiso,TI,183.1,3,4,4,3
+8508064,Bätterkinden,BE,197.7,4,4,4,1
+8500202,Grenchen Süd,SO,124.6,4,4,4,1
+8509179,Disentis/Mustér,GR,76.9,4,4,4,0
+8508207,Langnau i.E.,BE,192.5,4,4,4,0
+8507478,Frutigen,BE,52.0,4,4,4,1
+8508061,Fraubrunnen,BE,164.9,4,4,4,2
+8509253,St. Moritz,GR,109.4,4,4,4,1
+8501281,Blonay,VD,95.0,3,3,4,1
+8501601,Leuk,VS,111.0,4,4,4,2
+8500300,Kaiseraugst,AG,87.1,4,4,4,3
+8501022,Versoix,GE,161.6,3,3,4,1
+8501394,Château-d'Oex,VD,45.9,4,4,4,0
+8504134,Payerne,VD,167.6,4,4,4,0
+8505597,Trontano,,18.6,4,4,4,1
+8506375,Teufen AR,AR,102.3,4,4,4,1
+8502028,Emmenbrücke Gersag,LU,168.1,4,4,4,4
+8506319,Altstätten SG,SG,151.5,4,4,4,1
+8505496,Verdasio,TI,30.6,4,4,4,4
+8509250,Bever,GR,54.2,4,4,4,3
+8506047,Andelfingen,ZH,111.9,4,4,4,0
+8505113,Altdorf UR,UR,93.9,4,4,4,3
+8506373,Niederteufen,AR,102.3,4,4,4,0
+8508255,Oberdiessbach,BE,105.1,4,4,4,2
+8509262,Zernez,GR,60.0,4,4,4,2
+8507292,Boltigen,BE,55.5,4,4,4,0
+8503097,Langnau-Gattikon,ZH,145.0,4,4,4,2
+8501048,Lonay-Préverenges,VD,81.8,4,4,4,3
+8501376,Chamby,VD,53.4,3,3,4,1
+8502203,Cham,ZG,139.6,4,4,4,2
+8507006,Münsingen,BE,109.5,4,4,4,1
+8508265,Hasle-Rüegsau,BE,156.4,4,4,4,0
+8504108,Bern Europaplatz,BE,350.3,4,4,4,0
+8506377,Bühler,AR,82.3,4,4,4,2
+8509198,Preda,GR,30.9,4,4,4,3
+8503204,Horgen,ZH,151.3,4,4,4,3
+8508100,Langenthal,BE,363.3,4,4,4,0
+8505470,Locarno FART,TI,51.0,2,4,4,2
+8509263,Susch,GR,45.1,4,4,4,3
+8509364,Le Prese,GR,35.0,4,4,4,2
+8519685,Aarau Torfeld,AG,146.4,3,2,3,2
+8516155,Lancy-Pont-Rouge,GE,223.4,2,3,3,1
+8508253,Heimberg,BE,105.1,3,3,3,1
+8506014,Elgg,ZH,81.2,2,3,3,0
+8502003,Reiden,LU,84.2,3,3,3,1
+8508168,Roggwil Buchägerten,BE,71.4,3,2,3,2
+8508008,Herzogenbuchsee,BE,81.6,3,3,3,1
+8503310,Glattbrugg,ZH,163.3,3,3,3,1
+8502102,Oberentfelden,AG,73.7,3,3,3,1
+8501229,Monthey-En Place,VS,67.1,3,3,3,0
+8501110,Ependes VD,VD,51.4,3,3,3,2
+8504105,Niederwangen,BE,153.0,3,3,3,0
+8502194,Oberentfelden Engelplatz,AG,146.6,2,3,3,2
+8507003,Gümligen,BE,155.6,3,3,3,0
+8505209,Biasca,TI,113.9,3,2,3,1
+8504021,Vauderens,FR,41.9,3,3,3,3
+8507271,Schönried,BE,50.7,3,3,3,1
+8502218,Sins,AG,77.0,3,3,3,0
+8502168,Reinach AG,AG,131.6,3,2,3,1
+8501575,Bovernier,VS,38.1,2,3,3,1
+8501098,Montricher,VD,32.7,3,3,3,0
+8504121,Lucens,VD,73.9,3,3,3,1
+8503128,Dübendorf,ZH,157.9,3,3,3,0
+8509269,Sagliains,GR,62.3,3,3,3,2
+8505226,Grindelwald Terminal,BE,78.0,3,3,3,1
+8507388,Wilderswil,BE,142.7,3,3,3,0
+8503106,Männedorf,ZH,87.1,3,3,3,1
+8502273,Bremgarten,AG,152.9,2,3,3,0
+8500109,Delémont,JU,168.9,3,3,3,0
+8500025,Itingen,BL,89.4,3,3,3,2
+8507076,Belp,BE,153.1,3,3,3,0
+8509266,Ardez,GR,63.1,3,3,3,1
+8509180,Felsberg,GR,67.4,2,3,3,3
+8509173,Rueun,GR,33.7,2,3,3,1
+8502230,Zug Chollermüli,ZG,134.7,3,3,3,1
+8509065,Saas im Prättigau,GR,43.3,3,3,3,2
+8509059,Grüsch,GR,69.6,3,3,3,1
+8509184,Bonaduz,GR,96.6,3,3,3,1
+8508211,Schüpfheim,LU,76.6,3,3,3,1
+8506313,Rheineck,SG,163.7,3,3,3,0
+8502181,Oberentfelden Uerkenbrücke,AG,146.6,2,3,3,1
+8594466,Martigny-Expo,VS,56.6,3,3,3,2
+8503099,Sihlau,ZH,132.7,3,3,3,2
+8505585,Druogno,,18.6,3,3,3,0
+8508309,Brünig-Hasliberg,BE,38.1,2,3,3,0
+8505018,Meggen Zentrum,LU,77.2,3,3,3,0
+8506305,Goldach,SG,116.5,3,3,3,1
+8503503,Turgi,AG,320.6,3,3,3,1
+8504010,La Conversion,VD,81.4,3,3,3,1
+8505584,Malesco,,18.6,3,3,3,0
+8501003,Satigny,GE,89.6,2,3,3,1
+8500105,Moutier,JU,111.8,3,3,3,0
+8509006,Chur Wiesental,GR,62.9,2,3,3,1
+8504487,Rosshäusern,BE,77.6,3,3,3,1
+8502123,Buchs AG,AG,146.4,2,3,3,2
+8503527,Buchs-Dällikon,ZH,79.6,3,3,3,1
+8508297,Menznau,LU,86.1,3,3,3,1
+8507272,Saanenmöser,BE,50.7,3,3,3,1
+8502114,Rupperswil,AG,129.4,3,3,3,2
+8500113,Laufen,BL,157.7,3,3,3,0
+8508302,Niederried,BE,38.4,2,3,3,2
+8502212,Dottikon-Dintikon,AG,131.3,3,3,3,1
+8502017,Waldibrücke,LU,80.3,3,3,3,1
+8502167,Reinach AG Nord,AG,131.6,2,3,3,2
+8502008,Nottwil,LU,84.6,3,2,3,2
+8506286,Appenzell,AI,149.0,3,3,3,0
+8504316,Le Locle,NE,112.6,3,3,3,0
+8506201,Lichtensteig,SG,153.9,3,3,3,0
+8509416,Unterterzen,SG,80.9,3,3,3,0
+8504115,Thörishaus Dorf,BE,153.0,3,3,3,0
+8503220,Lachen SZ,SZ,110.2,3,3,3,2
+8502211,Hendschiken,AG,137.8,3,3,3,2
+8508313,Sachseln,OW,117.7,3,3,3,2
+8502006,Wauwil,LU,83.6,3,3,3,1
+8501111,Essert-Pittet,VD,50.3,3,3,3,2
+8509368,Campocologno,GR,18.0,3,3,3,2
+8504122,Granges-Marnand,VD,73.9,3,3,3,1
+8505497,Palagnedra,TI,21.0,3,2,3,3
+8505307,Chiasso,TI,225.9,3,3,3,2
+8509050,Chur West,GR,69.8,3,3,3,3
+8508213,Entlebuch,LU,76.6,3,3,3,1
+8501380,Montreux-Collège,VD,43.2,3,2,3,1
+8500206,Solothurn West,SO,141.1,3,3,3,0
+8516219,Mellingen Heitersberg,AG,78.6,3,2,3,1
+8509067,Klosters Dorf,GR,43.3,3,3,3,2
+8503227,Näfels-Mollis,GL,71.6,3,3,3,1
+8500305,Frick,AG,120.3,3,3,3,1
+8500174,Le Noirmont,JU,92.6,3,3,3,0
+8501035,Allaman,VD,161.4,3,3,3,0
+8501510,Châteauneuf-Conthey,VS,69.6,3,3,3,0
+8506276,Strahlholz,AR,79.4,3,2,3,2
+8501122,Lutry,VD,162.2,3,3,3,1
+8509057,Malans GR,GR,69.6,3,3,3,1
+8500216,Wangen bei Olten,SO,78.0,3,2,3,1
+8509192,Tiefencastel,GR,34.7,3,3,3,2
+8504219,Auvernier,NE,93.2,3,3,3,0
+8504412,Schüpfen,BE,85.9,3,3,3,2
+8507002,Ostermundigen,BE,154.9,3,2,3,1
+8501473,Les Planches (Aigle),VD,36.0,3,2,3,1
+8506001,Winterthur Grüze,ZH,195.6,3,3,3,0
+8504411,Münchenbuchsee,BE,120.4,3,2,3,1
+8507381,Schwendi bei Grindelwald,BE,65.0,3,2,3,1
+8503207,Richterswil,ZH,152.3,3,3,3,1
+8502201,Gisikon-Root,LU,84.0,3,3,3,0
+8501112,Chavornay,VD,92.0,3,3,3,1
+8508267,Ramsei,BE,111.5,3,3,3,0
+8507296,Erlenbach im Simmental,BE,55.8,3,3,3,0
+8503223,Reichenburg,SZ,29.6,2,3,3,1
+8502000,Aarburg-Oftringen,AG,166.9,3,3,3,1
+8501503,Riddes,VS,68.9,3,3,3,0
+8509258,Zuoz,GR,66.1,3,3,3,0
+8509413,Flums,SG,80.9,3,3,3,1
+8503129,Wallisellen,ZH,201.5,3,3,3,0
+8501554,Aigle-Place-du-Marché,VD,83.4,3,3,3,0
+8500126,Porrentruy,JU,144.4,3,3,3,0
+8504215,Travers,NE,61.1,3,3,3,0
+8516351,Kriens Mattenhof,LU,173.4,3,2,3,1
+8515996,Hünenberg Zythus,ZG,134.7,3,3,3,2
+8502180,Muhen Nord,AG,146.6,3,2,3,2
+8505472,Solduno,TI,32.4,3,2,3,1
+8501117,Bussigny,VD,168.2,3,3,3,2
+8504126,Avenches,VD,91.7,3,3,3,1
+8509199,Spinas,GR,17.0,3,3,3,3
+8508163,St. Urban,BE,71.4,2,3,3,2
+8500123,Glovelier,JU,114.1,3,3,3,0
+8500117,Aesch BL,BL,86.4,3,3,3,1
+8504294,Vuiteboeuf,VD,57.1,3,3,3,0
+8508151,Langenthal Gaswerk,BE,140.3,3,3,3,0
+8501007,Vernier,GE,92.4,3,2,3,1
+8503004,Zürich Tiefenbrunnen,ZH,157.9,3,2,3,1
+8502104,Hunzenschwil,AG,73.7,3,3,3,1
+8500302,Möhlin,AG,162.1,3,3,3,1
+8503307,Bassersdorf,ZH,158.9,3,3,3,0
+8500115,Grellingen,BL,86.4,3,3,3,1
+8508003,Hindelbank,BE,78.9,3,3,3,0
+8504140,Muntelier-Löwenberg,FR,121.6,3,3,3,1
+8504020,Oron,VD,42.7,3,3,3,3
+8501472,Exergillod,VD,36.0,2,3,3,1
+8509264,Lavin,GR,63.1,3,3,3,1
+8509053,Untervaz-Trimmis,GR,62.9,3,2,3,1
+8505581,S. Maria Maggiore,,18.6,3,3,3,0
+8501402,Bex,VD,151.3,3,3,3,3
+8506025,Etzwilen,TG,151.4,3,3,3,0
+8509197,Bergün/Bravuogn,GR,34.9,3,3,3,0
+8509358,Cavaglia,GR,27.1,3,3,3,2
+8507297,Oey-Diemtigen,BE,55.7,3,3,3,1
+8505580,Re,TI,18.6,3,3,3,1
+8502200,Ebikon,LU,84.1,3,3,3,0
+8502208,Horgen Oberdorf,ZH,78.5,2,3,3,2
+8508200,Worb SBB,BE,78.1,3,2,3,1
+8509175,Tavanasa-Breil/Brigels,GR,33.7,3,2,3,1
+8508262,Walkringen,BE,75.7,3,3,3,0
+8503526,Regensdorf-Watt,ZH,91.8,3,3,3,1
+8503020,Zürich Hardbrücke,ZH,716.4,3,3,3,2
+8507068,Bolligen,BE,189.0,3,3,3,0
+8505007,Brunnen,SZ,119.1,3,3,3,1
+8501106,Croy-Romainmôtier,VD,94.0,3,3,3,1
+8501031,Gland,VD,95.9,3,3,3,1
+8503096,Adliswil,ZH,144.9,3,3,3,1
+8502195,Muhen,AG,146.6,3,2,3,1
+8504188,Sugiez,FR,82.0,3,3,3,1
+8503528,Otelfingen,ZH,79.6,3,3,3,1
+8507389,Zweilütschinen,BE,129.0,3,3,3,0
+8508162,Roggwil Dorf,BE,71.4,3,2,3,1
+8507471,Eggerberg,VS,36.4,3,3,3,1
+8506128,Kreuzlingen Hafen,TG,119.7,3,3,3,0
+8505006,Schwyz,SZ,119.2,3,3,3,1
+8502166,Leimbach AG,AG,131.6,2,3,3,1
+8509185,Rhäzüns,GR,95.8,3,3,3,0
+8503506,Killwangen-Spreitenbach,AG,157.4,3,3,3,1
+8505119,Göschenen,UR,101.6,3,3,3,0
+8504415,Busswil BE,BE,123.6,3,3,3,0
+8506016,Oberwinterthur,ZH,197.4,3,3,3,0
+8508293,Zell LU,LU,66.8,3,3,3,1
+8504181,Givisiez,FR,158.8,3,3,3,0
+8501572,Martigny-Bourg,VS,64.6,3,3,3,1
+8505415,S. Antonino,TI,161.6,3,3,3,2
+8503121,Rüti ZH,ZH,214.9,3,3,3,0
+8503008,Zürich Affoltern,ZH,84.4,3,3,3,2
+8502176,Reinach AG Mitte,AG,131.6,3,2,3,2
+8509259,S-chanf,GR,62.6,3,3,3,1
+8508319,Horw,LU,173.9,2,3,3,1
+8508251,Steffisburg,BE,105.1,3,3,3,1
+8509170,Castrisch,GR,36.9,3,3,3,2
+8504011,Grandvaux,VD,81.4,3,3,3,1
+8504231,Les Deurres,NE,66.0,2,2,2,0
+8517484,Aigle-Parc Aventure,VD,36.0,2,2,2,0
+8501107,Arnex,VD,94.0,2,2,2,0
+8501125,Epesses,VD,44.9,2,2,2,0
+8501377,Les Avants,VD,51.4,2,2,2,0
+8503052,Zürich Friesenberg,ZH,114.0,2,2,2,0
+8503401,Glattfelden,ZH,78.5,2,2,2,1
+8503511,Neuenhof,AG,81.4,2,2,2,0
+8504382,Le Reymond,NE,33.9,2,2,2,0
+8506169,Wiesengrund,TG,78.9,2,2,2,0
+8506170,Münchwilen Pflegeheim,TG,91.7,2,2,2,0
+8509078,Davos Wiesen,GR,31.1,2,2,2,0
+8509352,Surovas,GR,27.1,2,2,2,0
+8501507,St-Léonard,VS,69.9,2,2,2,1
+8502275,Widen Heinrüti,AG,147.0,2,2,2,0
+8502221,Birmensdorf ZH,ZH,142.4,2,2,2,0
+8515992,Baar Neufeld,ZG,127.9,2,2,2,0
+8509003,Maienfeld,GR,150.4,2,2,2,0
+8507293,Oberwil im Simmental,BE,39.1,2,2,2,0
+8507270,Gruben,BE,33.1,2,2,2,1
+8506396,Muolen,SG,79.4,2,2,2,0
+8506118,Triboltingen,TG,81.0,2,2,2,0
+8509077,Davos Monstein,GR,31.1,2,2,2,0
+8506364,Vögelinsegg,AR,99.7,2,2,2,0
+8507066,Stettlen,BE,138.8,2,2,2,0
+8517336,Luzern Verkehrshaus,LU,77.2,2,2,2,0
+8517112,Walchwil Hörndli,ZG,64.0,2,2,2,0
+8516187,Zug Schutzengel,ZG,130.4,2,2,2,1
+8502024,Hochdorf,LU,80.3,2,2,2,0
+8503427,Schlatt TG,TG,80.1,2,2,2,0
+8503113,Blumenau,SG,79.2,2,2,2,0
+8503109,Feldbach,ZH,80.1,2,2,2,0
+8506197,Kreuzlingen Bernrain,TG,76.0,2,2,2,0
+8506185,Oppikon,TG,62.1,2,2,2,0
+8506125,Altnau,TG,81.9,2,2,2,0
+8502029,Mosen,LU,71.0,2,2,2,0
+8501579,Le Châble VS,VS,55.1,2,2,2,1
+8500205,Bellach,SO,81.8,2,2,2,0
+8517376,Dietikon Schöneggstrasse,ZH,146.0,2,2,2,0
+8508395,Innertkirchen Grimseltor,BE,53.4,2,2,2,0
+8505170,Nätschen,UR,28.3,2,2,2,0
+8504475,Gerolfingen,BE,101.4,2,2,2,0
+8504285,Couvet,NE,55.1,2,2,2,0
+8504072,Albeuve,FR,46.6,2,2,2,0
+8503015,Zürich Wipkingen,ZH,80.1,2,2,2,1
+8509153,St. Peter-Molinis,GR,34.6,2,2,2,0
+8509063,Fideris,GR,11.7,2,2,2,1
+8508201,Tägertschi,BE,76.7,2,2,2,1
+8507274,Blankenburg,BE,44.3,2,2,2,0
+8507064,Vechigen,BE,138.8,2,2,2,0
+8506351,Ruderbach,SG,48.3,2,2,2,0
+8506382,Zweibrücken,AR,79.4,2,2,2,1
+8506270,St. Gallen Marktplatz,SG,99.0,2,2,2,0
+8501266,Château-de-Blonay,VD,83.2,2,2,2,0
+8501178,Grésaley,VD,80.6,2,2,2,0
+8500329,Koblenz,AG,123.7,2,2,2,0
+8508304,Ebligen,BE,38.4,2,2,2,0
+8508212,Hasle LU,LU,41.4,2,2,2,1
+8507084,Moos,BE,76.0,2,2,2,0
+8506368,Gfeld,AR,104.4,2,2,2,0
+8506007,Turbenthal,ZH,93.0,2,2,2,0
+8508317,Alpnachstad,OW,78.0,2,2,2,1
+8508310,Lungern,OW,36.1,2,2,2,0
+8508155,Bannwil,BE,68.9,2,2,2,0
+8508056,Moosseedorf,BE,146.2,2,2,2,0
+8502247,Birr,AG,78.9,2,2,2,0
+8507009,Uttigen,BE,77.1,2,2,2,0
+8506386,Stoss AR,AR,25.4,2,2,2,0
+8506205,Bazenheid,SG,79.1,2,2,2,0
+8504381,La Chaux-de-Fonds-Grenier,NE,33.9,2,2,2,0
+8504063,Semsales,FR,64.6,2,2,2,0
+8501083,Reverolle,VD,56.3,2,2,2,0
+8500184,La Chaux-de-Fonds-Est,NE,40.9,2,2,2,0
+8500176,Le Boéchet,JU,41.6,2,2,2,0
+8502027,Hitzkirch,LU,71.0,2,2,2,0
+8501485,Fontanney,VD,47.4,2,2,2,0
+8500121,Courfaivre,JU,83.9,2,2,2,0
+8506215,Bischofszell Nord,TG,78.0,2,2,2,0
+8506183,Tobel-Affeltrangen,TG,62.1,2,2,2,0
+8504216,Noiraigue,NE,55.1,2,2,2,0
+8503280,Steinerberg,SZ,37.4,2,2,2,0
+8503011,Zürich Wiedikon,ZH,227.6,2,2,2,1
+8502237,Lupfig,AG,79.0,2,2,2,0
+8502205,Walchwil,ZG,64.0,2,2,2,0
+8502122,Kölliken Oberdorf,AG,73.7,2,2,2,0
+8501676,Mörel,VS,51.9,2,2,2,0
+8501561,Vernayaz MC,VS,41.4,2,2,2,0
+8501457,Monthey-Hôpital,VS,49.0,2,2,2,0
+8501379,Les Sciernes,FR,44.4,2,2,2,0
+8501199,La Roulaz,VD,47.4,2,2,2,0
+8500125,Courgenay,JU,83.9,2,2,2,0
+8515993,Baar Lindenpark,ZG,189.9,2,2,2,0
+8509154,Peist,GR,34.6,2,2,2,0
+8502033,Birrwil,AG,74.9,2,2,2,0
+8501481,Leysin-Village,VD,47.4,2,2,2,0
+8504468,Ins Dorf,BE,60.9,2,2,2,0
+8508058,Urtenen,BE,146.2,2,2,2,0
+8506395,Häggenschwil-Winden,TG,79.4,2,2,2,0
+8506374,Sternen bei Teufen,AR,99.4,2,2,2,0
+8505114,Erstfeld,UR,76.9,2,2,2,0
+8504226,La Neuveville,BE,57.4,2,2,2,0
+8503309,Kloten Balsberg,ZH,79.1,2,2,2,0
+8502196,Unterentfelden Post,AG,146.6,2,2,2,0
+8502022,Eschenbach LU,LU,80.3,2,2,2,0
+8501062,St-Cergue,VD,72.4,2,2,2,0
+8501053,La Vuarpillière,VD,95.5,2,2,2,0
+8500201,Lengnau BE,BE,81.8,2,2,2,0
+8530355,Les Arnoux,VD,63.6,2,2,2,0
+8508051,Bern Felsenau,BE,96.4,2,2,2,0
+8500195,La Combe,JU,30.3,2,2,2,0
+8593776,Plan Morier,VD,36.0,2,2,2,0
+8509186,Rothenbrunnen,GR,42.3,2,2,2,0
+8509178,Sumvitg-Cumpadials,GR,33.7,2,2,2,0
+8508263,Bigenthal,BE,42.0,2,2,2,0
+8508062,Büren zum Hof,BE,77.6,2,2,2,0
+8500286,Attiswil,BE,71.4,2,2,2,0
+8500214,Egerkingen,SO,78.1,2,2,2,0
+8508250,Schwäbis,BE,40.7,2,2,2,1
+8508206,Emmenmatt,BE,76.4,2,2,2,0
+8507286,Ringoldingen,BE,38.4,2,2,2,0
+8507278,Boden,BE,44.3,2,2,2,0
+8507276,St. Stephan,BE,44.3,2,2,2,0
+8507075,Toffen,BE,78.1,2,2,2,0
+8503112,Kempraten,SG,80.1,2,2,2,0
+8502270,Bergfrieden,ZH,146.0,2,2,2,0
+8506127,Bottighofen,TG,81.8,2,2,2,0
+8505493,Cavigliano,TI,34.0,2,2,2,1
+8504385,La Sagne,NE,34.4,2,2,2,0
+8504311,Sonvilier,BE,40.4,2,2,2,0
+8503411,Koblenz Dorf,AG,77.1,2,2,2,0
+8503314,Niederhasli,ZH,77.0,2,2,2,0
+8503313,Niederglatt ZH,ZH,78.9,2,2,2,1
+8503294,Riedmatt SZ,SZ,69.1,2,2,2,0
+8503134,Bauma,ZH,82.3,2,2,2,0
+8503087,Zürich Saalsporthalle,ZH,144.8,2,2,2,0
+8501392,Rossinière,VD,33.2,2,2,2,0
+8501391,La Tine,VD,33.2,2,2,2,0
+8501280,St-Légier-Gare,VD,83.2,2,2,2,0
+8501171,Etagnières,VD,129.0,2,2,2,0
+8516270,Arbon Seemoosriet,TG,80.0,2,2,2,0
+8500210,Wangen an der Aare,BE,78.1,2,2,2,0
+8506104,Märstetten,TG,81.0,2,2,2,0
+8503105,Uetikon,ZH,146.3,2,2,2,1
+8502231,Zug Oberwil,ZG,64.0,2,2,2,0
+8502184,Gränichen Oberdorf,AG,146.4,2,2,2,0
+8501484,Aigle-Dépôt,VD,47.4,2,2,2,0
+8501287,Lally,VD,29.8,2,2,2,0
+8518100,St. Gallen Birnbäumen,SG,99.7,2,2,2,0
+8516450,Unterkulm Nord,AG,131.6,2,2,2,0
+8502185,Bremgarten Isenlauf,AG,149.7,2,2,2,0
+8509351,Punt Muragl Staz,GR,28.4,2,2,2,0
+8509350,Celerina Staz,GR,28.4,2,2,2,0
+8508323,Sarnen Nord,OW,83.7,2,2,2,1
+8508080,Oberburg,BE,121.5,2,2,2,0
+8507299,Lattigen bei Spiez,BE,38.4,2,2,2,0
+8507273,Oeschseite,BE,33.1,2,2,2,1
+8506182,Bettwiesen,TG,62.1,2,2,2,0
+8504131,Cheyres,FR,79.4,2,2,2,0
+8504104,Thörishaus Station,BE,79.4,2,2,2,0
+8504003,Bossière,VD,43.5,2,2,2,1
+8503410,Rietheim,AG,77.1,2,2,2,0
+8503127,Schwerzenbach ZH,ZH,157.8,2,2,2,0
+8504284,La Presta Mines d'asphalte,NE,54.9,2,2,2,0
+8503120,Jona,SG,154.2,2,2,2,0
+8503090,Zürich Selnau,ZH,231.2,2,2,2,0
+8501422,Collombey,VS,38.4,2,2,2,0
+8501055,Les Pralies,VD,31.9,2,2,2,0
+8500144,Buix,JU,74.9,2,2,2,0
+8593774,La Faverge,VD,36.0,2,2,2,0
+8506193,Kehlhof,TG,76.0,2,2,2,0
+8505302,Melide,TI,119.9,2,2,2,1
+8505204,Faido,TI,35.6,2,2,2,0
+8504419,Biel Mett,BE,81.8,2,2,2,0
+8507067,Deisswil,BE,138.8,2,2,2,0
+8501162,Union-Prilly,VD,127.2,2,2,2,0
+8501160,Lausanne-Chauderon,VD,127.3,2,2,2,0
+8501064,Bassins,VD,67.4,2,2,2,0
+8500031,Diepflingen,BL,35.0,2,2,2,0
+8518690,Niederbipp Industrie,BE,138.6,2,2,2,1
+8509252,Celerina,GR,71.3,2,2,2,1
+8509187,Rodels-Realta,GR,41.4,2,2,2,0
+8508083,Burgdorf Buchmatt,BE,80.0,2,2,2,0
+8506358,St. Gallen Spisertor,SG,99.7,2,2,2,0
+8506322,Rorschach Stadt,SG,116.5,2,2,2,0
+8506020,Seuzach,ZH,115.4,2,2,2,0
+8501103,Vallorbe,VD,95.6,2,2,2,0
+8501088,Tuilerie,VD,25.6,2,2,2,0
+8504488,Bern Riedbach,BE,41.6,2,2,2,1
+8504465,Lüscherz,BE,62.0,2,2,2,0
+8501677,Bitsch,VS,51.8,2,2,2,0
+8501498,Bouquetins,VD,18.0,2,2,2,0
+8501385,Sendy-Sollard,VD,49.4,2,2,2,0
+8501116,Vufflens-la-Ville,VD,85.6,2,2,2,1
+8501081,Chigny,VD,56.3,2,2,2,0
+8508294,Gettnau,LU,66.8,2,2,2,0
+8505001,Meggen,LU,48.0,2,2,2,0
+8504113,Wünnewil,FR,78.6,2,2,2,0
+8504077,Gruyères,FR,72.3,2,2,2,0
+8503315,Dielsdorf,ZH,77.2,2,2,2,0
+8503285,Schindellegi-Feusisberg,SZ,144.9,2,2,2,1
+8503235,Leuggelbach,GL,40.7,2,2,2,0
+8503086,Zürich Brunau,ZH,144.8,2,2,2,0
+8502274,Zufikon,AG,147.0,2,2,2,0
+8502269,Erdmannlistein,AG,80.1,2,2,2,0
+8507472,Ausserberg,VS,36.4,2,2,2,0
+8509182,Domat/Ems Werk,GR,72.2,2,2,2,1
+8518749,Lyss Grien,BE,38.0,2,2,2,0
+8500020,Muttenz,BL,226.9,2,2,2,0
+8516272,Genève-Champel,GE,224.2,2,2,2,0
+8515994,Zug Fridbach,ZG,64.0,2,2,2,0
+8509152,Lüen-Castiel,GR,34.6,2,2,2,0
+8508103,Rothrist,AG,77.8,2,2,2,0
+8508006,Wynigen,BE,41.1,2,2,2,1
+8506288,Weissbad,AI,49.4,2,2,2,0
+8506353,Wienacht-Tobel,AR,31.4,2,2,2,0
+8504510,Auvernier Littorail,NE,98.4,2,2,2,0
+8504293,Essert-sous-Champvent,VD,17.6,2,2,2,0
+8504234,Chambrelien,NE,76.4,2,2,2,0
+8504117,Oberwangen,BE,79.4,2,2,2,0
+8503425,Feuerthalen,ZH,80.1,2,2,2,0
+8503303,Illnau,ZH,93.4,2,2,2,0
+8501501,Charrat-Fully,VS,68.9,2,2,2,0
+8501054,La Gottaz,VD,56.3,2,2,2,0
+8501033,Rolle,VD,84.3,2,2,2,0
+8500209,Deitingen,SO,78.1,2,2,2,0
+8500167,Les Breuleux-Eglise,JU,40.6,2,2,2,0
+8505173,Tschamut-Selva,GR,28.3,2,2,2,0
+8505011,Merlischachen,SZ,48.0,2,2,2,0
+8504321,La Chaux-de-Fonds Les Forges,NE,87.4,2,2,2,0
+8504302,Reuchenette-Péry,BE,40.5,2,2,2,0
+8504228,Twann,BE,57.5,2,2,2,0
+8503466,Wilchingen-Hallau,SH,74.0,2,2,2,0
+8503301,Pfäffikon ZH,ZH,93.4,2,2,2,0
+8500114,Zwingen,BL,86.4,2,2,2,0
+8519077,St-Cergue Les Cheseaux,VD,31.9,2,2,2,0
+8515995,Cham Alpenblick,ZG,134.7,2,2,2,0
+8509363,Li Curt,GR,17.0,2,2,2,1
+8508320,Hergiswil Matt,NW,158.0,2,2,2,1
+8508152,Hard-Mumenthal,BE,68.9,2,2,2,0
+8507382,Burglauenen,BE,65.0,2,2,2,0
+8507091,Liebefeld,BE,76.0,2,2,2,0
+8506397,Steinebrunn,TG,79.4,2,2,2,0
+8506307,Horn,TG,80.0,2,2,2,0
+8504237,Les Hauts-Geneveys,NE,76.0,2,2,2,0
+8504209,Colombier NE,NE,38.2,2,2,2,0
+8504125,Domdidier,FR,52.2,2,2,2,0
+8504030,Villars-sur-Glâne,FR,78.5,2,2,2,0
+8503053,Zürich Schweighof,ZH,114.0,2,2,2,0
+8502188,Zufikon Hammergut,AG,147.0,2,2,2,0
+8501725,Versmont,VD,47.4,2,2,2,0
+8502300,Zug Postplatz,ZG,64.0,2,2,2,0
+8501952,Iselle di Trasquera,VS,23.6,2,2,2,0
+8501661,Oberwald,VS,31.5,2,2,2,0
+8501265,La Chiésaz,VD,83.2,2,2,2,0
+8500288,Oberbipp,BE,73.4,2,2,2,0
+8503107,Stäfa,ZH,87.1,2,2,2,0
+8506179,Lüdem,TG,78.9,2,2,2,0
+8505217,Mezzovico,TI,85.6,2,2,2,0
+8505005,Steinen,SZ,85.4,2,2,2,1
+8504206,Bevaix,NE,38.1,2,2,2,0
+8504182,Belfaux-Village,FR,83.1,2,2,2,0
+8503413,Kaiserstuhl AG,AG,35.7,2,2,2,0
+8500264,Oberdorf SO,SO,39.6,2,2,2,0
+8500213,Oberbuchsiten,SO,78.1,2,2,2,0
+8500187,Vendlincourt,JU,62.3,2,2,2,0
+8517131,Pratteln Salina Raurica,BL,82.8,2,2,2,1
+8517010,Riehen Niederholz,BS,70.5,2,2,2,0
+8516283,Genève-Sécheron,GE,160.6,2,2,2,0
+8509155,Langwies GR,GR,36.3,2,2,2,0
+8506202,Dietfurt,SG,79.0,2,2,2,0
+8505589,Folsogno-Dissimo,TI,5.6,2,2,2,1
+8504386,Les Coeudres,NE,29.7,2,2,2,0
+8504208,Boudry,NE,38.1,2,2,2,0
+8504130,Yvonand,VD,79.4,2,2,2,0
+8504061,Remaufens,FR,64.6,2,2,2,0
+8510670,Trélex dépôt,VD,95.2,2,2,2,0
+8507560,Winteregg,BE,90.0,2,2,2,0
+8507473,Hohtenn,VS,36.4,2,2,2,0
+8507380,Grindelwald,BE,65.0,1,2,2,1
+8507079,Bern Weissenbühl,BE,121.3,2,2,2,0
+8506312,Staad SG,SG,115.4,2,2,2,0
+8506195,Siegershausen,TG,76.0,2,2,2,0
+8503094,Zürich Leimbach,ZH,144.8,2,2,2,0
+8503007,Zürich Seebach,ZH,78.0,2,2,2,1
+8501502,Saxon,VS,68.9,2,2,2,0
+8501127,St-Saphorin,VD,46.4,2,2,2,0
+8501042,Etoy,VD,78.6,2,2,2,0
+8501000,Zimeysa,GE,89.6,2,2,2,0
+8530712,Colombier NE Les Chézards,NE,98.4,2,2,2,0
+8509061,Furna,GR,13.7,2,2,2,1
+8503222,Schübelbach-Buttikon,SZ,29.6,2,2,2,0
+8502121,Walterswil-Striegel,AG,73.7,2,2,2,0
+8501080,Le Marais,VD,56.3,2,2,2,0
+8500172,La Chaux-des-Breuleux,JU,2.3,2,2,2,0
+8509260,Cinuos-chel-Brail,GR,33.7,2,2,2,1
+8509256,La Punt Chamues-ch,GR,45.4,2,2,2,0
+8503529,Würenlos,AG,79.6,2,2,2,0
+8503231,Ennenda,GL,71.6,2,2,2,0
+8503200,Kilchberg ZH,ZH,156.9,2,2,2,0
+8502174,Bleien Liebegg,AG,146.4,2,2,2,0
+8501687,Randa,VS,63.5,2,2,2,0
+8504017,Châtillens,VD,73.9,2,2,2,0
+8508390,Stansstad,NW,127.1,2,2,2,1
+8508060,Grafenried,BE,77.4,2,2,2,1
+8506372,Lustmühle,AR,99.4,2,2,2,0
+8506148,St. Katharinental,TG,80.1,2,2,2,0
+8506002,Winterthur Seen,ZH,115.6,2,2,2,0
+8505218,Taverne-Torricella,TI,85.6,2,2,2,0
+8504486,Gümmenen,BE,77.6,2,2,2,0
+8501562,Salvan,VS,41.4,2,2,2,0
+8501466,Champéry-Village,VS,47.6,2,2,2,0
+8501264,St-Légier-Village,VD,83.2,2,2,2,0
+8500260,Crémines-Zoo,BE,35.7,2,2,2,0
+8518963,Solothurn Allmend,SO,81.8,2,2,2,0
+8506271,Gontenbad,AI,67.4,2,2,2,0
+8506209,Flawil,SG,162.1,2,2,2,0
+8501393,La Chaudanne-Les Moulins,VD,33.2,2,2,2,0
+8508004,Lyssach,BE,78.9,2,2,2,0
+8506389,Alter Zoll,SG,25.4,2,2,2,0
+8506204,Lütisburg,SG,79.1,2,2,2,0
+8505172,Oberalppass,UR,28.2,2,2,2,0
+8504027,Neyruz FR,FR,77.1,2,2,2,0
+8502220,Urdorf,ZH,142.1,2,2,2,0
+8501689,Zermatt,VS,174.7,2,2,2,0
+8501381,Vuarennes,VD,41.0,2,2,2,0
+8501156,Le Solliat-La Golisse,VD,38.0,2,2,2,0
+8501151,Les Charbonnières,VD,38.0,2,2,2,0
+8508053,Steinibach,BE,97.2,2,2,2,0
+8506388,Warmesberg,SG,25.4,2,2,2,0
+8506367,Bendlehn,AR,104.4,2,2,2,0
+8506134,Mannenbach-Salenstein,TG,81.0,2,2,2,0
+8506119,Kurzrickenbach Seepark,TG,81.8,2,2,2,0
+8506041,Embrach-Rorbas,ZH,80.1,2,2,2,0
+8501504,Chamoson-St-Pierre-de-Clages,VS,61.9,2,2,2,0
+8501452,St-Triphon-Gare,VD,63.6,2,2,2,0
+8500303,Mumpf,AG,82.9,2,2,2,1
+8500272,Solothurn Sternen,SO,71.4,2,2,2,0
+8500179,La Cibourg,NE,40.9,2,2,2,0
+8504106,Bern Bümpliz Süd,BE,153.0,2,2,2,0
+8504060,Bossonnens,FR,64.6,2,2,2,0
+8504018,Ecublens-Rue,FR,74.1,2,2,2,0
+8503501,Döttingen,AG,86.3,2,2,2,0
+8501577,La Douay,VS,35.2,2,2,2,1
+8506021,Dinhard,ZH,71.2,2,2,2,0
+8506005,Rikon,ZH,93.1,2,2,2,0
+8504484,Müntschemier,BE,60.3,2,2,2,1
+8503311,Rümlang,ZH,153.2,2,2,2,1
+8502179,Mittelmuhen,AG,146.6,2,2,2,0
+8502030,Seon,AG,74.9,2,2,2,0
+8501047,Morges-St-Jean,VD,41.8,2,2,2,1
+8509265,Guarda,GR,63.1,2,2,2,0
+8509176,Trun,GR,33.7,2,2,2,0
+8506010,Sirnach,TG,81.2,2,2,2,0
+8505396,Magliaso,TI,116.6,2,2,2,0
+8505306,Balerna,TI,115.6,2,2,2,1
+8504509,Neuchâtel Port-de-Serrières,NE,97.8,2,2,2,0
+8504489,Bern Bümpliz Nord,BE,79.0,2,2,2,1
+8503211,Altendorf,SZ,79.1,2,2,2,1
+8502100,Safenwil,AG,73.7,2,2,2,0
+8501446,Villars-sur-Ollon Golf,VD,18.0,2,2,2,0
+8501286,Ondallaz-L'Alliaz,VD,29.8,2,2,2,0
+8500293,Thalbrücke,SO,58.0,2,2,2,0
+8500116,Duggingen,BL,82.1,2,2,2,1
+8516353,Baldegg Kloster,LU,70.7,2,2,2,0
+8501664,Geschinen,VS,30.2,2,2,2,0
+8530261,Bois-de-Chexbres,VD,29.8,2,2,2,0
+8507083,Köniz,BE,76.0,2,2,2,0
+8508306,Brienzwiler,BE,38.4,2,2,2,1
+8507294,Weissenburg,BE,38.4,2,2,2,0
+8506381,Sammelplatz,AI,81.6,2,2,2,0
+8506365,Schützengarten,AR,99.7,2,2,2,0
+8501166,Romanel-sur-Lausanne,VD,127.2,2,2,2,0
+8500273,St. Katharinen,SO,71.4,2,2,2,0
+8530011,Les Coeudres-Est,NE,29.7,2,2,2,0
+8509056,Landquart Ried,GR,62.9,2,2,2,0
+8508161,Kaltenherberg,BE,71.4,2,2,2,0
+8507085,Gasel,BE,76.0,2,2,2,0
+8506318,Rebstein-Marbach,SG,80.0,2,2,2,1
+8506283,Urnäsch,AR,67.4,2,2,2,0
+8501669,Blitzingen,VS,30.2,2,2,2,0
+8501179,Pont-de-Drapel,VD,47.4,2,2,2,0
+8504127,Faoug,VD,81.0,2,2,2,1
+8504102,Schmitten FR,FR,107.1,2,2,2,0
+8503226,Nieder- und Oberurnen,GL,39.9,2,2,2,1
+8502248,Bremgarten Obertor,AG,149.7,2,2,2,0
+8502191,Aarau Binzenhof,AG,146.6,2,2,2,0
+8506045,Hettlingen,ZH,78.0,2,2,2,0
+8506018,Rickenbach-Attikon,ZH,81.0,2,2,2,0
+8505177,Bugnei,GR,28.3,2,2,2,0
+8503502,Siggenthal-Würenlingen,AG,86.3,2,2,2,0
+8501729,Fiesch Feriendorf,VS,51.7,2,2,2,0
+8502164,Gontenschwil,AG,131.6,2,2,2,0
+8502116,Schinznach Bad,AG,81.7,2,2,2,0
+8502034,Beinwil am See,AG,78.8,2,2,2,0
+8501668,Biel (Goms),VS,30.2,2,2,2,0
+8501302,Veytaux-Chillon,VD,44.1,2,2,2,0
+8501015,Tannay,VD,160.6,2,2,2,0
+8506211,Arnegg,SG,72.6,2,2,2,0
+8507005,Rubigen,BE,77.4,2,2,2,0
+8506301,St. Gallen Bruggen,SG,151.9,2,2,2,0
+8504413,Suberg-Grossaffoltern,BE,77.4,2,2,2,1
+8504404,Aarberg,BE,38.0,2,2,2,0
+8530760,Aareschlucht West,BE,53.4,2,2,2,0
+8530430,Route de Morgins,VS,49.0,2,2,2,0
+8518475,Mendrisio S. Martino,TI,119.9,2,2,2,0
+8516350,Buchrain,LU,80.6,2,2,2,0
+8516218,Winterthur Hegi,ZH,80.1,2,2,2,0
+8509054,Zizers,GR,62.9,2,2,2,0
+8508271,Grünenmatt,BE,73.3,2,2,2,0
+8506139,Stein am Rhein,SH,153.4,2,2,2,0
+8506101,Felben-Wellhausen,TG,81.0,2,2,2,0
+8503124,Aathal,ZH,81.6,2,2,2,1
+8504286,Môtiers NE,NE,55.1,2,2,2,0
+8504205,Gorgier-St-Aubin,NE,38.1,2,2,2,0
+8503403,Hüntwangen-Wil,ZH,78.5,2,2,2,0
+8501673,Lax,VS,51.8,2,2,2,0
+8501665,Münster VS,VS,30.2,2,2,2,0
+8501477,Vers-l'Eglise,VD,36.0,2,2,2,0
+8501454,Fayot,VS,47.6,2,2,2,0
+8501460,Croix-du-Nant,VS,49.0,2,2,2,0
+8501425,Les Evouettes,VS,38.4,2,2,2,0
+8501285,Fayaux,VD,29.8,2,2,2,0
+8500200,Pieterlen,BE,81.8,2,2,2,0
+8530790,Sorengo Laghetto,TI,116.6,2,2,2,0
+8509359,Cadera,GR,17.1,2,2,2,1
+8509150,Chur Altstadt,GR,36.3,2,2,2,0
+8509004,Bad Ragaz,SG,150.4,2,2,2,0
+8508216,Werthenstein,LU,40.4,2,2,2,0
+8507063,Worb Dorf,BE,141.5,2,2,2,0
+8509417,Murg,SG,39.1,2,2,2,0
+8503316,Steinmaur,ZH,77.1,2,2,2,0
+8503232,Mitlödi,GL,71.6,2,2,2,0
+8503117,Kaltbrunn,SG,42.1,2,2,2,1
+8502197,Hirschthal,AG,146.6,2,2,2,0
+8502023,Ballwil,LU,80.3,2,2,2,0
+8502010,St. Erhard-Knutwil,LU,44.1,2,2,2,1
+8501453,La Cour,VS,47.6,2,2,2,0
+8501282,Prélaz-sur-Blonay,VD,38.5,2,2,2,0
+8506188,Bronschhofen AMP,SG,62.1,2,2,2,0
+8506138,Eschenz,TG,81.0,2,2,2,0
+8500267,Crémines,BE,35.7,2,2,2,0
+8507288,Eifeld,BE,38.4,2,2,2,0
+8506198,Tägerwilen Dorf,TG,76.0,2,2,2,0
+8506048,Marthalen,ZH,79.6,2,2,2,0
+8504306,Cortébert,BE,41.1,2,2,2,0
+8508268,Zollbrück,BE,38.2,2,2,2,0
+8503093,Zürich Manegg,ZH,144.8,2,2,2,0
+8502106,Mägenwil,AG,78.6,2,2,2,0
+8506174,Matzingen,TG,78.9,2,2,2,0
+8505350,Sattel,SZ,37.4,2,2,2,0
+8504391,Les Frêtes,NE,23.7,2,2,2,0
+8505219,Lamone-Cadempino,TI,85.6,2,2,2,0
+8505164,Hospental,UR,48.5,2,2,2,0
+8504224,Cressier NE,NE,57.4,2,2,2,0
+8504000,Pully-Nord,VD,81.4,2,2,2,0
+8503428,Diessenhofen,TG,80.1,2,2,2,0
+8503228,Netstal,GL,71.6,2,2,2,0
+8501082,Chardonney-Château,VD,56.3,2,2,2,0
+8500127,Courtemaîche,JU,74.9,2,2,2,0
+8588122,Landschlacht,TG,81.8,2,2,2,0
+8530708,Neuchâtel Evole,NE,97.8,2,2,2,0
+8505862,Pino-Tronzano,TI,7.3,2,2,2,0
+8505599,Verigo,,5.6,2,2,2,0
+8505394,Bioggio,TI,116.6,2,2,2,0
+8504464,Hagneck,BE,62.0,2,2,2,0
+8504223,Cornaux NE,NE,57.5,2,2,2,0
+8503465,Neunkirch,SH,74.0,2,2,2,0
+8503409,Bad Zurzach,AG,77.1,2,2,2,0
+8503287,Burghalden,ZH,79.6,2,2,2,0
+8502268,Zufikon Belvédère,AG,147.0,2,2,2,0
+8501663,Ulrichen,VS,30.2,2,2,2,0
+8501458,Villy,VD,63.6,2,2,2,0
+8501058,Genolier clinique/campus,VD,67.4,2,2,2,0
+8501012,Creux-de-Genthod,GE,160.6,2,2,2,0
+8500289,Buchli,BE,73.4,2,2,2,0
+8593775,Les Nicolets,VD,36.0,2,2,2,0
+8517377,Bibenlos-Sonnenhof,AG,147.0,2,2,2,0
+8530463,En Charnet,VS,47.6,2,2,2,0
+8516271,Steinach,SG,80.0,2,2,2,0
+8508066,Lohn-Lüterkofen,SO,125.7,2,2,2,0
+8509406,Sevelen,SG,40.6,2,2,2,1
+8508089,Biberist Ost,SO,78.6,2,2,2,0
+8508087,Wiler,BE,79.3,2,2,2,0
+8507281,Grubenwald,BE,9.0,2,2,2,0
+8507069,Ittigen bei Bern,BE,189.0,2,2,2,0
+8506352,Wartensee,SG,31.4,2,2,2,0
+8507071,Seftigen,BE,81.2,2,2,2,0
+8506316,Au SG,SG,81.1,2,2,2,1
+8506126,Münsterlingen-Scherzingen,TG,81.8,2,2,2,0
+8505590,Gagnone-Orcesco,,5.6,2,2,2,0
+8505406,Magadino-Vira,TI,7.3,2,2,2,0
+8506392,St. Gallen Haggen,SG,113.7,2,2,2,1
+8506280,Herisau Wilen,AR,67.4,2,2,2,0
+8509367,Campascio,GR,16.0,2,2,2,1
+8509193,Surava,GR,3.6,2,2,2,1
+8508187,Huttwil,BE,68.9,2,2,2,1
+8507474,Goppenstein,VS,36.6,2,2,2,0
+8507383,Lütschental,BE,65.0,2,2,2,0
+8507093,Kehrsatz Nord,BE,79.9,2,2,2,0
+8506137,Mammern,TG,81.0,2,2,2,0
+8506019,Islikon,TG,81.0,2,2,2,0
+8505216,Rivera-Bironico,TI,85.6,2,2,2,0
+8504236,Les Geneveys-sur-Coffrane,NE,76.0,2,2,2,0
+8503051,Zürich Binz,ZH,114.1,2,2,2,0
+8501662,Obergesteln,VS,30.3,2,2,2,0
+8501066,Genolier,VD,95.2,2,2,2,0
+8501065,Le Muids,VD,67.4,2,2,2,0
+8500175,Le Creux-des-Biches,JU,41.6,2,2,2,0
+8500122,Bassecourt,JU,83.9,2,2,2,0
+8502223,Hedingen,ZH,142.4,2,2,2,0
+8501674,Grengiols,VS,51.8,2,2,2,0
+8501113,Bavois,VD,82.3,2,2,2,0
+8501013,Pont-Céard,GE,160.6,2,2,2,0
+8505003,Immensee,SZ,46.0,2,2,2,1
+8504463,Täuffelen,BE,102.3,2,2,2,0
+8504064,La Verrerie,FR,63.4,2,2,2,0
+8502272,Bremgarten West,AG,149.7,2,2,2,0
+8502032,Boniswil,AG,74.9,2,2,2,0
+8501564,Le Trétien,VS,41.4,2,2,2,0
+8501421,Monthey,VS,71.6,2,2,2,0
+8501390,Belmont-sur-Montreux,VD,41.0,2,2,2,0
+8501202,Burier,VD,85.8,2,2,2,0
+8501121,Pully,VD,162.2,2,2,2,0
+8500208,Luterbach-Attisholz,SO,82.1,2,2,2,0
+8530710,Neuchâtel Serrières Ruau,NE,97.8,2,2,2,0
+8500275,Bei den Weihern,SO,71.4,2,2,2,0
+8506376,Steigbach,AR,79.4,2,2,2,1
+8506362,Schwarzer Bären,SG,99.7,2,2,2,0
+8506176,Wängi,TG,91.7,2,2,2,0
+8506013,Aadorf,TG,81.2,2,2,2,0
+8506012,Guntershausen,TG,81.2,2,2,2,0
+8505594,Prestinone,,5.6,2,2,2,0
+8505417,Minusio,TI,147.7,2,2,2,1
+8505176,Sedrun,GR,28.3,2,2,2,0
+8504291,La Brinaz,VD,17.4,2,2,2,0
+8504066,Vuadens-Sud,FR,63.4,2,2,2,0
+8503463,Neuhausen Bad Bf,SH,74.0,2,2,2,0
+8503122,Bubikon,ZH,154.9,2,2,2,0
+8503118,Benken SG,SG,76.9,2,2,2,0
+8503108,Uerikon,ZH,85.1,2,2,2,0
+8505399,Sorengo,TI,116.6,2,2,2,0
+8507096,Papiermühle,BE,189.0,2,2,2,0
+8507077,Kehrsatz,BE,79.9,2,2,2,0
+8507074,Kaufdorf,BE,78.1,2,2,2,0
+8506173,Weberei Matzingen,TG,78.9,2,2,2,0
+8506049,Dachsen,ZH,79.5,2,2,2,0
+8505412,Riazzino,TI,147.7,2,2,2,0
+8507291,Weissenbach,BE,9.0,2,2,2,0
+8504471,Ipsach,BE,101.4,2,2,2,0
+8504026,Cottens FR,FR,77.1,2,2,2,0
+8501602,Turtmann,VS,68.6,2,2,2,0
+8501397,Rougemont,VD,34.6,2,2,2,0
+8501157,Le Sentier-L'Orient,VD,38.0,2,2,2,0
+8530366,Pont du Rhône,VS,63.6,2,2,2,0
+8530225,Le Stand,NE,29.7,2,2,2,0
+8508219,Luzern Littau,LU,50.4,2,2,2,1
+8508057,Schönbühl RBS,BE,146.2,2,2,2,0
+8506387,Kreuzstrasse,SG,25.4,2,2,2,0
+8506361,St. Gallen Notkersegg,SG,99.7,2,2,2,0
+8506298,Krummenau,SG,34.7,2,2,2,0
+8506285,Gonten,AI,67.4,2,2,2,0
+8506177,Rosental,TG,91.7,2,2,2,0
+8501497,Col-de-Soud,VD,18.0,2,2,2,0
+8501395,Les Granges-Gérignoz,VD,34.6,2,2,2,0
+8501306,Chamby-Musée,VD,4.6,1,1,2,1
+8501284,Les Chevalleyres,VD,38.5,2,2,2,0
+8500280,Solothurn Baseltor,SO,71.4,2,2,2,0
+8504296,Six-Fontaines,VD,57.1,2,2,2,0
+8504120,Moudon,VD,73.9,2,2,2,0
+8500037,Trimbach,SO,33.0,2,2,2,0
+8516273,Genève-Eaux-Vives,GE,224.2,2,2,2,0
+8509400,Oberriet SG,SG,39.9,2,2,2,0
+8509353,Morteratsch,GR,27.1,2,2,2,0
+8509267,Ftan Baraigla,GR,36.7,2,2,2,1
+8506306,Rorschach Hafen,SG,96.0,2,2,2,0
+8506212,Hauptwil,TG,72.6,2,2,2,0
+8505212,Castione-Arbedo,TI,191.4,2,2,2,1
+8503405,Zweidlen,ZH,35.7,2,2,2,0
+8503238,Rüti GL,GL,40.7,2,2,2,0
+8500178,La Ferrière,BE,40.9,2,2,2,0
+8530713,Boudry Tuilière,NE,98.4,2,2,2,0
+8530012,Petit-Martel-Est,NE,29.7,2,2,2,0
+8517142,Lancy-Bachet,GE,224.2,2,2,2,0
+8509177,Rabius-Surrein,GR,33.7,2,2,2,0
+8509058,Seewis-Pardisla,GR,43.6,2,2,2,1
+8508256,Stalden i.E.,BE,68.4,2,2,2,1
+8508203,Zäziwil,BE,77.5,2,2,2,0
+8507470,Lalden,VS,17.4,2,2,2,1
+8506394,Roggwil-Berg,TG,79.4,2,2,2,0
+8504416,Brügg BE,BE,77.1,2,2,2,0
+8504138,Grolley,FR,75.6,2,2,2,0
+8504007,Moreillon,VD,43.5,2,2,2,1
+8503234,Nidfurn-Haslen,GL,40.7,2,2,2,0
+8501475,Les Echenards,VD,36.0,2,2,2,0
+8501396,Flendruz,VD,34.6,2,2,2,0
+8501304,Roche VD,VD,71.1,2,2,2,1
+8501283,Tusinge,VD,38.5,2,2,2,0
+8501262,Hauteville,VD,83.2,2,2,2,0
+8500262,Lommiswil,SO,45.4,2,2,2,0
+8500204,Selzach,SO,81.8,2,2,2,0
+8500159,Grenchen Nord,SO,76.1,2,2,2,0
+8595245,Areuse Littorail,NE,98.4,2,2,2,0
+8509418,Mühlehorn,GL,39.1,2,2,2,0
+8508164,St. Urban Ziegelei,BE,38.0,1,2,2,1
+8530789,Bioggio Molinazzo,TI,116.6,2,2,2,0
+8500217,Olten Hammer,SO,76.7,2,2,2,1
+8500196,Bollement,JU,30.3,2,2,2,0
+8530799,Meiringen Alpbach,BE,53.4,2,2,2,0
+8504067,La Tour-de-Trême,FR,74.1,2,2,2,0
+8503302,Fehraltorf,ZH,93.4,2,2,2,0
+8503205,Au ZH,ZH,80.4,2,2,2,1
+8508217,Schachen LU,LU,40.4,2,2,2,0
+8508158,Scharnageln,BE,65.7,2,2,2,0
+8508068,Biberist RBS,SO,125.9,2,2,2,0
+8507086,Niederscherli,BE,76.0,2,2,2,0
+8506384,Schachen (Gais),AR,25.4,2,2,2,0
+8506366,Speicher,AR,108.7,2,2,2,0
+8506308,Arbon,TG,79.9,2,2,2,0
+8506304,Mörschwil,SG,80.4,2,2,2,1
+8506175,Jakobstal,TG,78.9,2,2,2,0
+8504466,Siselen-Finsterhennen,BE,63.6,2,2,2,0
+8501114,Eclépens,VD,83.1,2,2,2,0
+8501089,Villars-Bozon,VD,32.7,2,2,2,0
+8501068,Trélex,VD,95.2,2,2,2,0
+8501061,La Givrine,VD,31.9,2,2,2,0
+8505495,Corcapolo,TI,27.3,2,2,2,1
+8505400,Locarno,TI,176.2,2,2,2,1
+8504480,St-Blaise-Lac,NE,80.3,2,2,2,1
+8504467,Brüttelen,BE,60.9,2,2,2,0
+8504073,Neirivue,FR,46.6,2,2,2,0
+8502222,Bonstetten-Wettswil,ZH,142.4,2,2,2,0
+8503317,Schöfflisdorf-Oberweningen,ZH,77.1,2,2,2,0
+8502224,Affoltern am Albis,ZH,142.4,2,2,2,0
+8502101,Kölliken,AG,74.6,2,2,2,0
+8501565,Finhaut,VS,41.4,2,2,2,0
+8501563,Les Marécottes,VS,41.4,2,2,2,0
+8500220,Dotzigen,BE,46.6,2,2,2,0
+8506203,Bütschwil,SG,79.1,2,2,2,0
+8506124,Güttingen,TG,81.9,2,2,2,0
+8504474,Mörigen,BE,101.4,2,2,2,0
+8504309,Villeret,BE,41.1,2,2,2,0
+8506284,Jakobsbad,AI,67.4,2,2,2,0
+8506208,Uzwil,SG,162.2,2,2,2,0
+8506168,Tägerschen,TG,62.1,2,2,2,0
+8504490,Zihlbrücke,BE,40.6,2,2,2,0
+8502186,Dietikon Stoffelbach,ZH,146.0,2,2,2,0
+8530334,La Médettaz,VS,41.4,2,2,2,0
+8508102,Murgenthal,AG,77.8,2,2,2,0
+8508001,Schönbühl SBB,BE,40.8,2,2,2,0
+8507275,Stöckli,BE,44.3,2,2,2,0
+8502182,Unterentfelden Oberdorf,AG,146.6,2,2,2,0
+8502160,Gränichen,AG,146.4,2,2,2,0
+8502111,Däniken SO,SO,83.4,2,2,2,0
+8506017,Wiesendangen,ZH,81.0,2,2,2,0
+8506006,Rämismühle-Zell,ZH,93.1,2,2,2,0
+8505588,Creggio,,5.6,2,2,2,1
+8505392,Magliaso Paese,TI,116.6,2,2,2,0
+8501398,Saanen,BE,34.0,2,2,2,0
+8501383,Planchamp,VD,41.0,2,2,2,0
+8501172,Assens,VD,129.0,2,2,2,0
+8501100,Le Pont,VD,38.0,2,2,2,0
+8500090,Basel Bad Bf,BS,252.6,2,2,2,0
+8518243,Beringerfeld,SH,74.0,2,2,2,0
+8510456,Schmitten GR Landwasserviadukt,GR,20.0,2,2,2,0
+8509076,Davos Glaris,GR,31.1,2,2,2,0
+8508264,Schafhausen i.E.,BE,42.0,2,2,2,0
+8508088,Gerlafingen,SO,79.3,2,2,2,0
+8507480,Reichenbach im Kandertal,BE,49.1,2,2,2,0
+8506470,Teufen AR Stofel,AR,99.4,2,2,2,0
+8501093,Yens,VD,56.3,2,2,2,0
+8500192,Le Bémont JU,JU,30.3,2,2,2,0
+8508295,Willisau,LU,86.1,2,2,2,0
+8504470,Ipsach Herdi,BE,101.4,2,2,2,0
+8504462,Lattrigen,BE,101.4,2,2,2,0
+8501726,Corbier,VS,63.6,2,2,2,0
+8501667,Gluringen,VS,30.2,2,2,2,0
+8501301,Territet,VD,44.1,2,2,2,0
+8501155,Le Rocheray,VD,38.0,2,2,2,0
+8500028,Tecknau,BL,80.4,2,2,2,1
+8508261,Biglen,BE,75.7,2,2,2,0
+8504217,Champ-du-Moulin,NE,54.9,2,2,2,0
+8504186,Münchenwiler-Courgevaux,BE,82.4,2,2,2,0
+8504088,Broc-Village,FR,74.2,2,2,2,0
+8503308,Kloten,ZH,79.1,2,2,2,0
+8503141,Küsnacht Goldbach,ZH,151.1,2,2,2,0
+8509055,Igis,GR,62.9,2,2,2,0
+8508205,Signau,BE,77.6,2,2,2,0
+8508153,Aarwangen,BE,68.9,2,2,2,0
+8506108,Oberaach,TG,63.5,2,2,2,0
+8506008,Wila,ZH,93.1,2,2,2,0
+8506004,Kollbrunn,ZH,93.1,2,2,2,0
+8505207,Bodio TI,TI,35.6,2,2,2,0
+8504482,Gampelen,BE,41.7,2,2,2,0
+8504312,Renan BE,BE,40.4,2,2,2,0
+8503512,Glanzenberg,ZH,160.0,2,2,2,0
+8504133,Cugy FR,FR,79.4,2,2,2,0
+8503429,Schlattingen,TG,80.1,2,2,2,0
+8503408,Rekingen AG,AG,37.4,2,2,2,0
+8503115,Schmerikon,SG,79.4,2,2,2,0
+8501174,Sur Roche,VD,80.6,2,2,2,0
+8501105,Bretonnières,VD,49.4,2,2,2,1
+8508084,Kirchberg-Alchenflüh,BE,80.0,2,2,2,0
+8507284,Enge im Simmental,BE,38.4,2,2,2,0
+8507008,Kiesen,BE,77.1,2,2,2,0
+8506275,Steinegg,AI,49.4,2,2,2,0
+8506196,Lengwil,TG,76.0,2,2,2,0
+8506043,Winterthur Wülflingen,ZH,80.1,2,2,2,0
+8506003,Sennhof-Kyburg,ZH,114.3,2,2,2,0
+8505205,Lavorgo,TI,34.9,2,2,2,0
+8506214,Sitterdorf,TG,78.0,2,2,2,0
+8506136,Steckborn,TG,81.0,2,2,2,0
+8504303,La Heutte,BE,40.5,2,2,2,0
+8504141,Henniez,VD,40.8,2,2,2,1
+8504065,Vaulruz-Sud,FR,63.4,2,2,2,0
+8503509,Schlieren,ZH,160.0,2,2,2,0
+8502271,Wohlen Oberdorf,AG,80.1,2,2,2,0
+8502005,Nebikon,LU,84.2,2,2,2,0
+8506103,Müllheim-Wigoltingen,TG,81.0,2,2,2,0
+8506044,Winterthur Töss,ZH,80.1,2,2,2,0
+8501470,Verschiez,VD,36.0,2,2,2,0
+8501108,La Sarraz,VD,94.0,2,2,2,0
+8509414,Walenstadt,SG,80.9,2,2,2,0
+8509051,Haldenstein,GR,1.7,1,1,2,1
+8530800,Innertkirchen Unterwasser,BE,53.4,2,2,2,0
+8509254,Punt Muragl,GR,36.0,2,2,2,0
+8508208,Trubschachen,BE,76.8,2,2,2,0
+8505861,Maccagno,TI,8.0,2,2,2,0
+8504129,Galmiz,FR,79.4,2,2,2,0
+8503464,Beringen Bad Bf,SH,74.1,2,2,2,0
+8503203,Oberrieden,ZH,80.3,2,2,2,1
+8502165,Zetzwil,AG,131.6,2,2,2,0
+8501424,Vouvry,VS,38.4,2,2,2,0
+8501170,Bel-Air LEB,VD,127.2,2,2,2,0
+8505593,Masera,,18.6,2,2,2,1
+8505201,Airolo,TI,35.4,2,2,2,0
+8501045,Denges-Echandens,VD,47.3,2,2,2,1
+8500285,Flumenthal,SO,71.4,2,2,2,0
+8500173,Les Breuleux,JU,40.6,2,2,2,0
+8500171,Les Reussilles,BE,2.3,2,2,2,0
+8518452,Prilly-Malley,VD,170.9,2,2,2,1
+8502162,Unterkulm,AG,131.6,2,2,2,0
+8502161,Teufenthal AG,AG,131.6,2,2,2,0
+8501175,Sugnens,VD,80.6,2,2,2,0
+8500292,Klus,SO,58.0,2,2,2,0
+8500266,Corcelles BE,BE,35.7,2,2,2,0
+8500120,Courtételle,JU,83.9,2,2,2,0
+8509075,Davos Frauenkirch,GR,31.1,2,2,2,0
+8503404,Rafz,ZH,78.5,2,2,2,0
+8503340,Opfikon,ZH,79.1,2,2,2,0
+8504472,Sutz,BE,101.4,2,2,2,0
+8503224,Bilten,GL,23.2,2,2,2,1
+8503210,Freienbach SBB,SZ,80.3,2,2,2,0
+8503137,Gibswil,ZH,60.0,2,2,2,0
+8503102,Erlenbach ZH,ZH,145.1,2,2,2,0
+8502226,Knonau,ZH,79.4,2,2,2,0
+8502042,Hochdorf Schönau,LU,80.3,2,2,2,0
+8507092,Belp Steinbach,BE,79.9,2,2,2,0
+8506294,Brunnadern-Neckertal,SG,74.0,2,2,2,0
+8506291,Schachen (Herisau),AR,74.0,2,2,2,1
+8508193,Aarwangen Vorstadt,BE,68.9,2,2,2,0
+8508086,Utzenstorf,BE,80.0,2,2,2,0
+8507065,Boll-Utzigen,BE,138.8,2,2,2,0
+8506309,Egnach,TG,80.0,2,2,2,0
+8506282,Zürchersmühle,AR,67.4,2,2,2,0
+8506015,Räterschen,ZH,80.1,2,2,2,0
+8503237,Diesbach-Betschwanden,GL,40.7,2,2,2,0
+8506106,Bürglen TG,TG,141.4,2,2,2,1
+8508173,Roggwil Schmitten,BE,71.4,2,2,2,0
+8508081,Burgdorf Steinhof,BE,121.5,2,2,2,0
+8508071,Schönbühl Shoppyland,BE,146.2,2,2,2,0
+8506184,Märwil,TG,62.1,2,2,2,0
+8506122,Uttwil,TG,81.9,2,2,2,0
+8504185,Cressier FR,FR,82.4,2,2,2,0
+8504325,Colombier NE Littorail,NE,98.4,2,2,2,0
+8504203,Concise,VD,38.1,2,2,2,0
+8505202,Ambrì-Piotta,TI,35.9,2,2,2,0
+8504402,Kallnach,BE,38.0,2,2,2,0
+8504315,Le Crêt-du-Locle,NE,88.1,2,2,2,0
+8504305,Corgémont,BE,41.1,2,2,2,0
+8504301,Frinvillier-Taubenloch,BE,39.8,2,2,2,0
+8505111,Sisikon,UR,42.1,2,2,2,1
+8505407,S. Nazzaro,TI,8.0,2,2,2,0
+8504016,Palézieux-Village,VD,73.9,2,2,2,0
+8503091,Zürich Giesshübel,ZH,119.1,2,2,2,0
+8501169,Cheseaux,VD,129.0,2,2,2,0
+8500181,La Chaux-d'Abel,BE,40.9,2,2,2,0
+8593773,Les Bovets,VD,36.0,2,2,2,0
+8501951,Varzo,,21.4,2,2,2,0
+8501447,Roches Grises,VD,18.0,2,2,2,0
+8501164,Cery-Fleur-de-Lys,VD,127.2,2,2,2,0
+8501001,La Plaine,GE,79.5,2,1,2,1
+8500169,Muriaux,JU,50.0,2,2,2,0
+8518459,Steinhausen Rigiblick,ZG,77.4,2,2,2,0
+8516444,Kerzers Papiliorama,FR,38.0,2,2,2,0
+8504123,Corcelles-Nord,VD,52.3,2,2,2,0
+8503462,Herblingen,SH,120.6,2,2,2,0
+8503289,Freienbach SOB,SZ,69.1,2,2,2,0
+8503138,Wald ZH,ZH,60.0,2,2,2,0
+8503103,Herrliberg-Feldmeilen,ZH,145.2,2,2,2,0
+8502214,Boswil-Bünzen,AG,96.6,2,2,2,1
+8501671,Fürgangen-Bellwald Talstation,VS,30.2,2,2,2,0
+8501505,Ardon,VS,61.9,2,2,2,0
+8501480,Rennaz (Leysin),VD,47.4,2,2,2,0
+8501386,Jor,VD,40.1,2,2,2,0
+8508154,Aarwangen Schloss,BE,68.9,2,2,2,0
+8506216,Kradolf,TG,78.0,2,2,2,0
+8506213,Bischofszell Stadt,TG,78.0,2,2,2,0
+8500141,Courchavon,JU,74.9,2,2,2,0
+8530303,Les Fumeaux,VS,41.4,2,2,2,0
+8512191,Chemex,VS,49.0,2,2,2,0
+8507295,Därstetten,BE,38.4,2,2,2,0
+8506385,Rietli,AR,25.4,2,2,2,0
+8505410,Gerra (Gambarogno),TI,7.3,2,2,2,0
+8502163,Oberkulm,AG,131.6,2,2,2,0
+8502025,Baldegg,LU,70.7,2,2,2,0
+8504137,Léchelles,FR,74.9,2,2,2,0
+8504062,Châtel-St-Denis,FR,64.6,2,2,2,0
+8503420,Lottstetten,ZH,58.5,2,2,2,0
+8504218,Bôle,NE,54.9,2,2,2,0
+8503299,Hurden,SZ,73.4,2,2,2,1
+8501468,Aigle-Château,VD,36.0,2,2,2,0
+8501388,Les Combes,VD,34.6,2,2,2,0
+8501201,La Tour-de-Peilz,VD,85.8,2,2,2,0
+8501014,Mies,VD,160.6,2,2,2,0
+8510470,Matten b. Interlaken,BE,142.7,2,2,2,0
+8509268,Scuol-Tarasp,GR,63.1,2,2,2,1
+8500274,Feldbrunnen,SO,71.4,2,2,2,0
+8500180,La Large-Journée,JU,40.9,2,2,2,0
+8517527,Zug Casino,ZG,64.0,2,2,2,0
+8506011,Eschlikon TG,TG,81.2,2,2,2,0
+8504225,Le Landeron,NE,57.5,2,2,2,0
+8503525,Otelfingen Golfpark,ZH,77.4,2,2,2,1
+8501090,Prélionne,VD,56.3,2,2,2,0
+8500287,Wiedlisbach,BE,74.4,2,2,2,0
+8500263,Im Holz,SO,39.6,2,2,2,0
+8503201,Rüschlikon,ZH,156.8,2,2,2,0
+8502278,Reppischhof,ZH,146.0,2,2,2,0
+8502112,Schönenwerd SO,SO,83.5,2,2,2,0
+8501672,Fiesch,VS,51.7,2,2,2,0
+8500194,Pré-Petitjean,JU,30.3,2,2,2,0
+8500177,Les Bois,JU,41.6,2,2,2,0
+8508260,Grosshöchstetten,BE,75.7,2,2,2,0
+8507073,Thurnen,BE,78.2,2,2,2,0
+8505178,Mumpé Tujetsch,GR,28.3,2,2,2,0
+8502187,Rudolfstetten Hofacker,AG,146.0,2,2,2,1
+8503119,Schänis,SG,76.9,2,2,2,0
+8501686,Herbriggen,VS,63.5,2,2,2,0
+8501670,Niederwald,VS,30.2,2,2,2,0
+8501600,Salgesch,VS,68.6,2,2,2,1
+8501573,Martigny-Croix,VS,44.7,2,2,2,0
+8501465,Val-d'Illiez,VS,47.6,2,2,2,0
+8501375,Chernex,VD,67.8,2,2,2,0
+8504222,St-Blaise CFF,NE,57.4,2,2,2,0
+8500268,Grandval,BE,35.7,2,2,2,0
+8500191,Saignelégier,JU,50.1,2,2,2,0
+8500032,Sommerau,BL,35.0,2,2,2,0
+8594258,Langenthal Industrie Nord,BE,71.4,2,2,2,0
+8509257,Madulain,GR,45.4,2,2,2,0
+8508269,Neumühle,BE,38.2,2,2,2,0
+8508252,Lädeli,BE,105.1,2,2,2,0
+8507475,Kandersteg,BE,35.9,2,2,2,0
+8503288,Wollerau,SZ,69.9,2,2,2,0
+8503290,Biberegg,SZ,37.4,2,2,2,0
+8503111,Winkel am Zürichsee,ZH,145.1,2,2,2,0
+8503055,Uitikon Waldegg,ZH,114.1,2,2,2,0
+8502019,Ermensee,LU,71.0,2,2,2,0
+8509412,Mels,SG,39.1,2,2,2,1
+8508292,Hüswil,LU,38.6,2,2,2,1
+8508070,Oberzollikofen,BE,146.8,2,2,2,0
+8505471,Locarno S. Antonio,TI,32.4,2,2,2,0
+8505408,Ranzo-S. Abbondio,TI,8.0,2,2,2,0
+8505395,Agno,TI,116.6,2,2,2,0
+8505393,Cappella-Agnuzzo,TI,116.6,2,2,2,0
+8505304,Capolago-Riva S. Vitale,TI,119.9,2,2,2,0
+8501462,Collombey-Village,VS,63.6,2,2,2,0
+8501426,Bouveret,VS,38.4,2,2,2,0
+8503236,Luchsingen-Hätzingen,GL,42.4,2,2,2,0
+8501057,La Chèvrerie-Monterêt,VD,67.4,2,2,2,0
+8501036,St-Prex,VD,77.9,2,2,2,0
+8530260,Le Locle Le Chalet,NE,23.7,2,2,2,0
+8500313,Rheinfelden Augarten,AG,82.8,2,2,2,1
+8500136,Basel Dreispitz,BS,86.4,2,2,2,0
+8500022,Frenkendorf-Füllinsdorf,BL,138.1,2,2,2,0
+8593467,Pont de Fayot,VS,47.6,2,2,2,0
+8509156,Litzirüti,GR,36.3,2,2,2,0
+8508321,Luzern Allmend/Messe,LU,173.1,2,2,2,1
+8507277,Matten i.S.,BE,44.3,2,2,2,0
+8507094,Uetendorf Allmend,BE,81.2,2,2,2,0
+8507007,Wichtrach,BE,77.1,2,2,2,0
+8506354,Schwendi bei Heiden,AR,31.4,2,2,2,0
+8505397,Caslano,TI,116.6,2,2,2,0
+8504387,Petit-Martel,NE,29.7,2,2,2,0
+8503292,Altmatt,SZ,37.4,2,2,2,1
+8506393,Wittenbach,SG,95.1,2,2,2,0
+8506371,St. Gallen Riethüsli,SG,99.4,2,2,2,0
+8506281,Waldstatt,AR,67.4,2,2,2,0
+8506123,Kesswil,TG,81.9,2,2,2,0
+8506024,Stammheim,ZH,71.2,2,2,2,0
+8504308,Cormoret,BE,41.1,2,2,2,0
+8504139,Belfaux CFF,FR,75.6,2,2,2,0
+8504441,Studen BE,BE,77.1,2,2,2,0
+8504292,Valeyres-sous-Montagny,VD,17.6,2,2,2,0
+8503426,Langwiesen,ZH,80.1,2,2,2,0
+8503095,Sood-Oberleimbach,ZH,144.4,2,2,2,0
+8502227,Steinhausen,ZG,77.4,2,2,2,0
+8501688,Täsch,VS,169.6,2,2,2,0
+8501404,Evionnaz,VS,67.1,2,2,2,0
+8501173,Echallens,VD,134.7,2,2,2,0
+8501091,Vufflens-le-Château,VD,56.3,2,2,2,0
+8503318,Niederweningen Dorf,ZH,77.1,2,2,2,0
+8503295,Wilen bei Wollerau,SZ,69.1,2,2,2,0
+8508254,Brenzikofen,BE,68.4,2,2,2,1
+8508159,Niederbipp Dorf,BE,65.7,2,2,2,0
+8508101,Roggwil-Wynau,BE,77.8,2,2,2,0
+8502216,Benzenschwil,AG,50.1,2,2,2,0
+8502002,Brittnau-Wikon,LU,46.3,2,2,2,1
+8501683,Stalden-Saas,VS,63.6,2,2,2,0
+8501474,Le Sépey,VD,36.0,2,2,2,1
+8501382,Châtelard VD,VD,41.0,2,2,2,0
+8501002,Russin,GE,80.0,2,2,2,1
+8504078,Le Pâquier-Montbarry,FR,70.9,2,2,2,0
+8503414,Mellikon,AG,35.7,2,2,2,0
+8507070,Uetendorf,BE,81.2,2,2,2,0
+8508052,Bern Tiefenau,BE,96.4,2,2,2,0
+8507095,Schwarzwasserbrücke,BE,76.0,2,2,2,0
+8506135,Berlingen,TG,81.0,2,2,2,0
+8501666,Reckingen VS,VS,30.2,2,2,2,0
+8501476,Les Aviolats,VD,36.0,2,2,2,0
+8501378,Allières,FR,44.4,2,2,2,0
+8501095,Ballens,VD,56.3,2,2,2,0
+8505179,Segnas,GR,28.3,2,2,2,0
+8504403,Bargen BE,BE,38.0,2,2,2,0
+8504075,Enney,FR,46.6,2,2,2,0
+8502476,Vevey Vignerons,VD,83.2,2,2,2,0
+8501604,Raron,VS,68.6,2,2,2,0
+8501420,Massongex,VS,71.4,2,2,2,0
+8501203,Clarens,VD,85.8,2,2,2,0
+8501176,Fey,VD,80.6,2,2,2,0
+8501153,Le Lieu,VD,38.0,2,2,2,0
+8530709,Neuchâtel Champ-Bougin,NE,97.8,2,2,2,0
+8504287,Fleurier,NE,64.7,2,2,2,0
+8501123,Villette VD,VD,71.3,2,2,2,1
+8500033,Rümlingen,BL,35.0,2,2,2,0
+8519306,St. Gallen Güterbahnhof,SG,98.3,2,2,2,0
+8506277,Schwende,AI,49.4,2,2,2,0
+8506023,Ossingen,ZH,71.2,2,2,2,0
+8504079,La Tour-de-Trême Ronclina,FR,70.9,2,2,2,0
+8504024,Villaz-St-Pierre,FR,78.5,2,2,2,0
+8503240,Linthal Braunwaldbahn,GL,42.4,2,2,2,0
+8506042,Pfungen,ZH,80.1,2,2,2,0
+8505174,Dieni,GR,28.3,2,2,2,0
+8501198,Château-d'Oex La Palaz,VD,34.6,2,2,2,0
+8501085,Ballens-Froideville,VD,56.3,2,2,2,0
+8501020,Chambésy,GE,160.6,2,2,2,0
+8518771,Biel/Bienne Bözingenfeld/Champ,BE,81.8,2,2,2,0
+8506398,Neukirch-Egnach,TG,79.4,2,2,2,0
+8506383,Hebrig,AR,25.4,2,2,2,0
+8503293,Grüenfeld,ZH,79.6,2,2,2,0
+8500265,Gänsbrunnen,BE,37.7,2,2,2,0
+8519133,Fribourg/Freiburg Poya,FR,78.6,2,2,2,1
+8517485,Sur-le-Buis,VD,36.0,2,2,2,0
+8509365,Miralago,GR,26.0,2,2,2,0
+8509188,Cazis,GR,41.4,2,2,2,0
+8509174,Waltensburg/Vuorz,GR,31.7,2,2,2,1
+8506278,Seebleiche,SG,31.4,2,2,2,0
+8506038,Winterthur Wallrüti,ZH,115.4,2,2,2,0
+8504461,Nidau,BE,101.4,2,2,2,0
+8500118,Dornach-Arlesheim,SO,86.4,2,2,2,0
+8508204,Bowil,BE,76.9,2,2,2,0
+8503126,Nänikon-Greifensee,ZH,157.6,2,2,2,0
+8502128,Holderbank AG,AG,81.7,2,2,2,0
+8502026,Gelfingen,LU,70.7,2,2,2,0
+8501684,Kalpetran,VS,63.4,2,2,2,0
+8500165,Le Pied-d'Or,BE,2.3,2,2,2,0
+8500164,Tramelan-Chalet,BE,2.3,2,2,2,0
+8500124,St-Ursanne,JU,83.9,2,2,2,0
+8507088,Lanzenhäusern,BE,76.0,2,2,2,0
+8507078,Wabern bei Bern,BE,121.3,2,2,2,0
+8507493,Interlaken West,BE,88.0,2,2,2,0
+8506359,St. Gallen Schülerhaus,SG,99.7,2,2,2,0
+8506297,Ebnat-Kappel,SG,34.7,2,2,2,0
+8506009,Saland,ZH,79.6,2,2,2,0
+8504469,Nidau Beunden,BE,101.4,2,2,2,0
+8502229,Urdorf Weihermatt,ZH,142.0,2,2,2,0
+8502120,Küngoldingen,AG,73.7,2,2,2,0
+8505390,Serocca,TI,116.6,2,2,2,0
+8504220,Neuchâtel-Serrières,NE,93.1,2,2,2,0
+8504124,Dompierre FR,FR,52.2,2,2,2,0
+8503421,Jestetten,SH,79.6,2,2,2,0
+8500304,Eiken,AG,44.6,2,2,2,1
+8504384,La Sagne-Eglise,NE,33.9,2,2,2,0
+8504192,Neuenegg,BE,75.4,2,2,2,0
+8504184,Courtepin,FR,83.1,2,2,2,0
+8504135,Corcelles-Sud,VD,74.9,2,2,2,0
+8503415,Rümikon AG,AG,35.7,2,2,2,0
+8503139,Tann-Dürnten,ZH,60.0,2,2,2,0
+8502189,Gränichen Töndler,AG,146.4,2,2,2,0
+8502178,Obermuhen,AG,146.6,2,2,2,0
+8502110,Dulliken,SO,83.0,2,2,2,0
+8501464,Troistorrents,VS,49.0,2,2,2,0
+8501461,Ollon VD,VD,63.6,2,2,2,0
+8501423,Vionnaz,VS,38.4,2,2,2,0
+8501405,Vernayaz,VS,67.1,2,2,2,0
+8500190,Les Emibois,JU,50.0,2,2,2,0
+8500186,Alle,JU,62.3,2,2,2,0
+8505578,Zornasco,,5.6,2,2,2,0
+8505467,Solduno S. Martino,TI,30.7,2,2,2,1
+8504401,Fräschels,FR,38.0,2,2,2,0
+8515997,Root D4,LU,80.6,2,2,2,0
+8509373,Bernina Lagalb,GR,27.1,2,2,2,1
+8508301,Ringgenberg,BE,37.4,2,2,2,1
+8508266,Lützelflüh-Goldbach,BE,79.9,2,2,2,0
+8508063,Schalunen,BE,77.6,2,2,2,0
+8506132,Tägerwilen-Gottlieben,TG,81.0,2,2,2,0
+8504295,Baulmes,VD,57.1,2,2,2,0
+8500035,Läufelfingen,BL,35.0,2,2,2,0
+8589198,Worbboden,BE,138.8,2,2,2,0
+8530801,Aareschlucht Ost (Bahn),BE,53.4,2,2,2,0
+8502192,Aarau Distelberg,AG,146.6,2,2,2,0
+8502031,Hallwil,AG,74.9,2,2,2,0
+8501087,Mauraz,VD,25.6,2,2,2,0
+8506143,Münsterlingen Spital,TG,81.8,2,2,2,0
+8506102,Hüttlingen-Mettendorf,TG,81.0,2,2,2,0
+8504229,Tüscherz,BE,57.4,2,2,2,0
+8502004,Dagmersellen,LU,84.2,2,2,2,0
+8501685,St. Niklaus VS,VS,63.6,2,2,2,0
+8501675,Bettmeralp Talstation,VS,51.7,2,2,2,0
+8501056,Genolier Sus-Châtel,VD,67.4,2,2,2,0
+8508327,Ewil Maxon,OW,78.0,2,2,2,1
+8508210,Escholzmatt,LU,76.6,2,2,2,0
+8508157,Holzhäusern,BE,65.7,2,2,2,0
+8507481,Mülenen,BE,49.1,2,2,2,0
+8507287,Burgholz,BE,38.4,2,2,2,1
+8506380,Hirschberg,AI,81.6,2,2,2,0
+8506181,Bronschhofen,SG,62.1,2,2,2,0
+8506194,Berg,TG,76.1,2,2,2,0
+8506178,Münchwilen TG,TG,91.7,2,2,2,0
+8506036,Reutlingen,ZH,115.4,2,2,2,0
+8506035,Schottikon,ZH,80.1,2,2,2,0
+8505402,Gordola,TI,147.7,2,2,2,0
+8500283,Riedholz,SO,71.4,2,2,2,0
+8587727,Les Ripes,VD,129.0,2,2,2,0
+8530378,Les Neys,VS,49.0,2,2,2,0
+8516176,Klingnau,AG,86.0,2,2,2,0
+8509401,Rüthi SG,SG,39.9,2,2,2,0
+8507087,Mittelhäusern,BE,76.0,2,2,2,0
+8506133,Ermatingen,TG,81.0,2,2,2,0
+8504383,La Corbatière,NE,33.9,2,2,2,0
+8504025,Chénens,FR,77.1,2,2,2,0
+8508085,Aefligen,BE,80.0,2,2,2,0
+8507072,Burgistein,BE,81.2,2,2,2,0
+8506300,St. Gallen Winkeln,SG,151.9,2,2,2,0
+8506190,Bussnang,TG,62.1,2,2,2,0
+8501059,Les Plantaz,VD,95.6,2,2,2,0
+8500261,Langendorf,SO,59.3,2,2,2,0
+8500199,Combe-Tabeillon,JU,30.3,2,2,2,0
+8500024,Lausen,BL,81.6,2,2,2,1
+8530263,Yverdon William Barbey,VD,17.5,2,2,2,0
+8509354,Bernina Suot,GR,27.1,2,2,2,0
+8508311,Kaiserstuhl OW,OW,36.1,2,2,2,0
+8504136,Cousset,FR,74.9,2,2,2,0
+8504013,Chexbres-Village,VD,32.9,2,2,2,0
+8504074,Villars-sous-Mont,FR,46.6,2,2,2,0
+8501566,Le Châtelard VS,VS,39.3,2,2,2,0
+8501165,Jouxtens-Mézery,VD,127.2,2,2,2,0
+8501154,Les Esserts-de-Rive,VD,38.0,2,2,2,0
+8501084,Le Manège,VD,25.6,2,2,2,1
+8501011,Les Tuileries,GE,160.6,2,2,2,0
+8506171,Frauenfeld Marktplatz,TG,78.9,2,2,2,0
+8501263,Château-d'Hauteville,VD,83.2,2,2,2,0
+8501168,Vernand-Camarès,VD,127.2,2,2,2,0
+8503135,Steg,ZH,60.0,2,2,2,0
+8503100,Zollikon,ZH,151.1,2,2,2,0
+8502306,Hünenberg Chämleten,ZG,73.2,2,2,2,1
+8502217,Mühlau,AG,49.9,2,2,2,0
+8502209,Oberrieden Dorf,ZH,77.4,2,2,2,1
+8502011,Oberkirch LU,LU,83.6,2,2,2,1
+8501632,Avry-Matran,FR,78.5,2,2,2,0
+8501384,Sonzier,VD,50.4,2,2,2,0
+8501092,Bussy-Chardonney,VD,56.3,2,2,2,0
+8501636,Eyholz,VS,72.9,2,2,2,0
+8501578,Orsières,VS,52.6,2,2,2,1
+8530783,Chez-le-Maître-Ecoles,VD,38.0,2,2,2,0
+8518924,Neuhausen Rheinfall,SH,79.5,2,2,2,0
+8501067,Givrins,VD,95.2,2,2,2,0
+8501482,Leysin-Feydey,VD,47.4,2,2,2,0
+8501126,Rivaz,VD,46.4,2,2,2,0
+8501069,L'Asse,VD,95.4,2,2,2,0
+8500215,Hägendorf,SO,78.1,2,2,2,0
+8530711,Colombier NE Allées Littorail,NE,98.4,2,2,2,0
+8506293,Mogelsberg,SG,74.0,2,2,2,0
+8506107,Erlen,TG,63.5,2,2,2,0
+8506046,Henggart,ZH,78.1,2,2,2,0
+8505405,Quartino,TI,8.0,2,2,2,0
+8505180,Acla da Fontauna,GR,28.3,2,2,2,0
+8505163,Realp,UR,48.5,2,2,2,0
+8503300,Kempten,ZH,77.1,2,2,2,0
+8502225,Mettmenstetten,ZH,79.4,2,2,2,0
+8502043,Seon Nord,AG,74.9,2,2,2,0
+8500119,Münchenstein,BL,86.4,2,2,2,0
+8508329,Brienz West,BE,38.4,2,2,2,0
+8509402,Salez-Sennwald,SG,39.9,2,2,2,0
+8505175,Rueras,GR,28.3,2,2,2,0
+8506022,Thalheim-Altikon,ZH,71.2,2,2,2,0
+8506039,Schloss Laufen am Rheinfall,ZH,78.0,2,2,2,0
+8506400,Sandbüchel,SG,31.4,2,2,2,0
+8504183,Pensier,FR,83.1,2,2,2,0
+8504071,Lessoc,FR,46.6,2,2,2,0
+8501603,Gampel-Steg,VS,68.6,2,2,2,0
+8501471,Plambuit,VD,36.0,2,2,2,0
+8501387,Les Cases,FR,40.1,2,2,2,0
+8501163,Prilly-Chasseur,VD,127.2,2,2,2,0
+8501152,Le Séchey,VD,38.0,2,2,2,0
+8501063,Arzier,VD,67.4,2,2,2,0
+8501021,Genthod-Bellevue,GE,160.6,2,2,2,0
+8504132,Estavayer-le-Lac,FR,79.4,2,2,2,0
+8501580,Etiez,VS,38.3,2,2,2,1
+8501006,Meyrin,GE,89.6,2,2,2,0
+8500203,Bettlach,SO,81.8,2,2,2,0
+8516354,Wolhusen Weid,LU,75.4,2,2,2,1
+8500034,Buckten,BL,35.0,2,2,2,0
+8503304,Kemptthal,ZH,78.7,2,2,2,1
+8503208,Bäch SZ,SZ,80.3,2,2,2,0
+8503136,Fischenthal,ZH,60.0,2,2,2,0
+8503056,Ringlikon,ZH,114.1,2,2,2,0
+8503054,Zürich Triemli,ZH,114.1,2,2,2,0
+8502177,Schöftland Nordweg,AG,146.6,2,2,2,0
+8504191,Flamatt Dorf,FR,75.4,2,2,2,0
+8503233,Schwanden GL,GL,71.6,2,2,2,0
+8503230,Glarus,GL,71.6,2,2,2,0
+8503089,Wildpark-Höfli,ZH,119.1,2,2,2,1
+8503009,Zürich Wollishofen,ZH,156.9,2,2,2,0
+8502219,Oberrüti,AG,79.6,2,2,2,0
+8503283,Einsiedeln,SZ,143.9,1,1,1,0
+8507089,Schwarzenburg,BE,76.1,1,1,1,0
+8507279,Lenk im Simmental,BE,44.3,1,1,1,0
+8502169,Menziken,AG,131.6,1,1,1,0
+8504201,Grandson,VD,90.6,1,1,1,0
+8506379,Altstätten Stadt,SG,25.4,1,1,1,0
+8500128,Boncourt,JU,74.9,1,1,1,0
+8501288,Les Pléiades,VD,26.9,1,1,1,0
+8501499,Col-de-Bretaye,VD,18.0,1,1,1,0
+8501568,Le Châtelard-Frontière,VS,39.3,1,1,1,0
+8502199,Schöftland,AG,146.6,1,1,1,0
+8508359,Innertkirchen Kraftwerk (Bahn),BE,48.3,1,1,1,0
+8504398,Neuchâtel Place Pury Littorail,NE,98.4,1,1,1,0
+8501060,La Cure,VD,31.9,1,1,1,0
+8501096,Bière,VD,56.3,1,1,1,0
+8501099,L'Isle,VD,32.7,1,1,1,0
+8503057,Uetliberg,ZH,104.1,1,1,1,0
+8503098,Sihlwald,ZH,28.3,1,1,1,0
+8503319,Niederweningen,ZH,77.1,1,1,1,0
+8501495,Villars-sur-Ollon,VD,18.0,1,1,1,0
+8501159,Le Brassus,VD,38.0,1,1,1,0
+8501177,Bercher,VD,80.6,1,1,1,0
+8504392,Les Brenets,NE,23.7,1,1,1,0
+8505874,Colmegna,,7.4,1,1,1,0
+8506350,Walzenhausen,AR,48.3,1,1,1,0
+8501026,Genève-Aéroport,GE,176.6,1,1,1,0
+8506289,Wasserauen,AI,49.4,1,1,1,0
+8516764,Riehen,BS,70.5,1,1,1,0
+8507384,Lauterbrunnen,BE,65.7,1,1,1,0
+8508055,Unterzollikofen,BE,97.2,1,1,1,0
+8511261,Sagliains Autoverlad,GR,61.4,1,1,1,0
+8506355,Heiden,AR,31.4,1,1,1,0
+8501483,Leysin-Grand-Hôtel,VD,44.9,1,1,1,0
+8504288,Buttes,NE,64.4,1,1,1,0
+8504317,Le Locle-Col-des-Roches,NE,12.1,1,1,1,0
+8507378,Grütschalp,BE,90.0,1,1,1,0
+8500221,Büren an der Aare,BE,46.6,1,1,1,0
+8504089,Broc-Chocolaterie,FR,74.2,1,1,1,0
+8500294,Balsthal,SO,58.0,1,1,1,0
+8503467,Trasadingen,SH,74.0,1,1,1,0
+8509157,Arosa,GR,36.3,1,1,1,0
+8506299,Nesslau-Neu St. Johann,SG,34.7,1,1,1,0
+8508272,Sumiswald-Grünen,BE,73.7,1,1,1,0
+8509194,Alvaneu,GR,20.0,1,1,1,0
+8504388,Les Ponts-de-Martel,NE,29.7,1,1,1,0
+8503130,Hinwil,ZH,79.0,1,1,1,0
+8507379,Mürren BLM,BE,90.0,1,1,1,0
+8504232,Corcelles-Peseux,NE,66.0,1,1,1,0
+8501448,Champéry,VS,47.6,1,1,1,0
+8509095,Klosters Selfranga,GR,61.4,1,1,1,0
+8500170,Tramelan,BE,2.3,1,1,1,0
+8506369,Trogen,AR,104.4,1,1,1,0
+8501181,Lausanne-Flon,VD,127.3,1,1,1,0
+8501428,St-Gingolph (Suisse),VS,38.4,1,1,1,0
+8503239,Linthal,GL,42.4,1,1,1,0
+8504194,Laupen BE,BE,75.4,1,1,1,0
+8509073,Davos Platz,GR,31.1,1,1,1,0
+8516274,Chêne-Bourg,GE,224.2,1,1,1,0
+8503461,Thayngen,SH,120.6,1,1,1,0
+8500016,Basel St. Johann,BS,38.3,1,1,1,0
+8500188,Bonfol,JU,62.3,1,1,1,0
+8504511,Boudry Littorail,NE,98.4,1,1,1,0
+8501463,Monthey-Ville,VS,67.1,1,1,1,0
+8505391,Lugano FLP,TI,116.6,1,1,1,0
+8501479,Les Diablerets,VD,36.0,1,1,1,0
+8501950,Preglia,,21.4,1,1,1,0
+8500322,Laufenburg,AG,39.4,1,1,1,0
+8504298,Ste-Croix,VD,57.1,1,1,1,0
+8505398,Ponte Tresa,TI,116.6,1,1,1,0
+8517519,Stabio,TI,66.0,1,1,1,0

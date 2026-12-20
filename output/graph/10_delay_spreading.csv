@@ -1,0 +1,12 @@
+measure,value
+stations (ranked in Part 1),1476
+Spearman: own delay vs stations just before,0.531
+Spearman: own delay vs stations just after,0.532
+null A shuffled between all stations: mean Spearman,-0.001
+null A shuffled between all stations: 99th percentile,0.08
+null A shuffled between all stations: shuffles >= real,0 of 999
+null A shuffled between all stations: p-value,0.001
+null B shuffled within each canton: mean Spearman,0.151
+null B shuffled within each canton: 99th percentile,0.225
+null B shuffled within each canton: shuffles >= real,0 of 999
+null B shuffled within each canton: p-value,0.001

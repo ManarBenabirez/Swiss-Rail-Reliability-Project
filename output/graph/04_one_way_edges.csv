@@ -1,0 +1,75 @@
+from,to,trains_per_day,lines
+Oberentfelden Uerkenbrücke,Muhen Nord,40.4,S14
+Oberentfelden Engelplatz,Muhen,40.4,S14
+Reinach AG Nord,Reinach AG,29.9,S14
+Leimbach AG,Reinach AG Mitte,29.9,S14
+Suhr,Aarau Torfeld,29.1,S14
+Buchs AG,Aarau,29.1,S14
+St. Urban,Roggwil Dorf,16.4,S12
+Düdingen,Flamatt,14.9,IR15 RE2
+Bern,Düdingen,13.9,RE2
+Baar,Zürich HB,10.3,IC2 IR75
+St. Urban Ziegelei,Roggwil Buchägerten,8.5,S12
+Reichenburg,Ziegelbrücke,5.7,S2 S25 S8
+Küsnacht ZH,Zürich Tiefenbrunnen,4.0,S6
+Aigle,Vevey,3.0,IR95
+Lyss,Münchenbuchsee,2.9,S31
+Dietikon,Mellingen Heitersberg,2.6,S11
+Aarau,Bern,2.6,IC IC1
+Lenzburg,Zürich Altstetten,2.5,IR35 RE RE37
+Zürich HB,Winterthur,2.4,EC NJ S11 S12
+Chamby-Musée,Blonay,2.3,R
+Chamby,Chamby-Musée,2.3,R
+Blonay,Chamby,2.3,R
+Tegna,Solduno,2.0,R70
+St. Margrethen SG,Zürich HB,2.0,NJ
+Chur,Thusis,2.0,PEBEX
+Rueun,Tavanasa-Breil/Brigels,2.0,RE5
+Alpnach Dorf,Sarnen,2.0,IRLIX
+Lancy-Pont-Rouge,Vernier,2.0,RL7
+Luzern,Alpnach Dorf,2.0,IRLIX
+Kerzers,Bern,2.0,IR66
+Ilanz,Reichenau-Tamins,2.0,RE7
+Bernina Diavolezza,Ospizio Bernina,2.0,PEBEX
+Brünig-Hasliberg,Giswil,2.0,IRLIX
+Felsberg,Chur,1.7,RE38 S
+Chur Wiesental,Haldenstein,1.7,S
+Haldenstein,Untervaz-Trimmis,1.7,S
+Bremgarten,Berikon-Widen,1.4,S17
+Sissach,Olten,1.4,IC IC61
+Bern Wankdorf,Zürich HB,1.4,IC
+Konolfingen,Worb SBB,1.4,RE7 S2 S22
+Fontanivent,Montreux-Collège,1.4,PE30 R30 R34
+Rudolfstetten,Dietikon,1.4,S17
+Berikon-Widen,Rudolfstetten,1.4,S17
+Locarno FART,Tegna,1.3,RE73
+Gais,Strahlholz,1.2,S21 S22
+Arth-Goldau,Zürich HB,1.2,EC IC2
+Bellinzona,Biasca,1.1,EXT IC2
+Horgen Oberdorf,Thalwil,1.1,EXT RE
+Coppet,Versoix,1.1,RE33 RL1
+Olten,Wangen bei Olten,1.1,S20
+Elgg,Winterthur,1.1,SN21
+Horw,Hergiswil NW,1.0,IRLEX
+Grindelwald,Schwendi bei Grindelwald,1.0,R61
+Sursee,Nottwil,1.0,SN1
+Verscio,Intragna,1.0,PE72
+Paradiso,Maroggia-Melano,1.0,RE80
+Ospizio Bernina,Pontresina,1.0,PEBEX
+Winterthur,Dietlikon,1.0,S11 S12
+Intragna,Palagnedra,1.0,RE73
+Flamatt,Fribourg/Freiburg,1.0,IR15
+Sempach-Neuenkirch,Emmenbrücke Kapf,1.0,SN1
+Zollikofen,Ostermundigen,1.0,RE11 S46
+Luzern,Kriens Mattenhof,1.0,IRLEX
+Locarno FART,Verscio,1.0,PE72
+Emmenbrücke,Emmenbrücke Kapf,1.0,RE24
+Poschiavo,Tirano,1.0,PEBEX
+Satigny,La Plaine,1.0,RL5
+Exergillod,Les Planches (Aigle),1.0,R71
+Zürich HB,St. Gallen,1.0,NJ
+Maroggia-Melano,Mendrisio,1.0,RE80
+Versoix,Genève,1.0,RE33
+Niederried,Interlaken Ost,1.0,PELIX
+Bovernier,Martigny,1.0,R81
+Rheinfelden,Pratteln,1.0,IR36

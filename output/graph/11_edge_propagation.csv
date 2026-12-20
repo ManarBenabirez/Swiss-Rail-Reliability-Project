@@ -1,0 +1,5 @@
+measure,value
+edges with >= 10 late departures,3142.0
+"P(late at B | train left A late), %",56.8
+"P(late at B | train left A on time), same edges, %",1.0
+"P(late at a station), all measured arrivals, %",6.0

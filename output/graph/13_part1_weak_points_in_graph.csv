@@ -1,0 +1,11 @@
+part1_delay_rank,name,rank_w,pr_percentile,neighbours,stations_cut_off,avg_delay_min,community
+1.0,Zürich HB,1,100.0,25,0.0,1.03,8500010
+2.0,Basel SBB,17,98.9,9,4.0,1.19,8500010
+3.0,Zürich Oerlikon,3,99.9,11,0.0,1.06,8503000
+4.0,Zürich Hardbrücke,19,98.8,3,0.0,1.12,8500010
+5.0,Schaffhausen,38,97.6,6,8.0,1.23,8503424
+6.0,Bern,2,99.9,21,0.0,0.37,8507000
+7.0,Zürich Stadelhofen,11,99.3,7,0.0,0.78,8503003
+8.0,Martigny,25,98.4,11,18.0,1.7,8501500
+9.0,Olten,4,99.8,19,0.0,0.61,8500010
+10.0,Aarau,14,99.1,12,13.0,0.69,8500010

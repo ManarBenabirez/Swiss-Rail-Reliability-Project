@@ -1,0 +1,231 @@
+id,skipped_station,express_edges_around,express_trains_per_day
+8503015,Zürich Wipkingen,2,415.4
+8518452,Prilly-Malley,2,328.9
+8502114,Rupperswil,4,215.6
+8503020,Zürich Hardbrücke,2,195.5
+8503124,Aathal,2,149.2
+8503304,Kemptthal,2,144.9
+8504007,Moreillon,2,143.5
+8500218,Olten,4,122.6
+8501048,Lonay-Préverenges,2,115.0
+8502001,Zofingen,2,114.7
+8503503,Turgi,2,112.6
+8503299,Hurden,2,107.5
+8507006,Münsingen,2,102.6
+8505415,S. Antonino,4,101.3
+8508054,Worblaufen,2,90.8
+8505112,Flüelen,6,82.9
+8501116,Vufflens-la-Ville,2,80.5
+8501023,Coppet,2,79.6
+8500303,Mumpf,2,79.2
+8502113,Aarau,3,77.5
+8506392,St. Gallen Haggen,2,76.1
+8500304,Eiken,2,75.0
+8503101,Küsnacht ZH,2,75.0
+8506217,Sulgen,2,74.8
+8501303,Villeneuve VD,2,73.4
+8501507,St-Léonard,2,73.1
+8518690,Niederbipp Industrie,2,72.6
+8503306,Dietlikon,1,72.6
+8500025,Itingen,2,72.5
+8503010,Zürich Enge,3,72.3
+8503203,Oberrieden,2,71.0
+8503205,Au ZH,2,70.6
+8506318,Rebstein-Marbach,2,69.9
+8501304,Roche VD,2,69.9
+8509406,Sevelen,2,69.9
+8501031,Gland,2,69.1
+8505214,Giubiasco,2,68.1
+8501402,Bex,4,67.1
+8502000,Aarburg-Oftringen,2,66.8
+8503006,Zürich Oerlikon,1,65.4
+8505306,Balerna,2,65.2
+8508250,Schwäbis,2,64.4
+8500023,Liestal,2,63.7
+8501120,Lausanne,2,62.9
+8502306,Hünenberg Chämleten,2,61.3
+8504021,Vauderens,3,59.2
+8509050,Chur West,3,57.9
+8519133,Fribourg/Freiburg Poya,2,56.2
+8509263,Susch,4,53.1
+8509183,Reichenau-Tamins,4,52.0
+8502206,Baar,1,51.4
+8507478,Frutigen,2,50.4
+8503207,Richterswil,2,49.9
+8503001,Zürich Altstetten,2,49.9
+8508060,Grafenried,1,42.9
+8501123,Villette VD,1,42.9
+8501022,Versoix,1,42.5
+8501118,Renens VD,3,42.4
+8501600,Salgesch,2,41.9
+8502194,Oberentfelden Engelplatz,1,40.4
+8502180,Muhen Nord,1,40.4
+8504012,Puidoux,2,39.5
+8502119,Lenzburg,2,39.5
+8502010,St. Erhard-Knutwil,2,39.4
+8501047,Morges-St-Jean,2,39.2
+8500212,Oensingen,2,39.2
+8509412,Mels,2,39.0
+8504020,Oron,2,38.7
+8501105,Bretonnières,2,38.1
+8504140,Muntelier-Löwenberg,2,38.0
+8502002,Brittnau-Wikon,2,37.9
+8504003,Bossière,2,37.6
+8504103,Flamatt,1,37.0
+8504101,Düdingen,1,37.0
+8508256,Stalden i.E.,2,36.7
+8508254,Brenzikofen,2,36.7
+8508006,Wynigen,2,36.4
+8504488,Bern Riedbach,2,36.0
+8502202,Rotkreuz,2,36.0
+8502115,Wildegg,2,35.9
+8508219,Luzern Littau,2,35.6
+8503505,Wettingen,2,35.6
+8503117,Kaltbrunn,2,35.4
+8502028,Emmenbrücke Gersag,5,35.2
+8504489,Bern Bümpliz Nord,2,35.0
+8501111,Essert-Pittet,2,35.0
+8506316,Au SG,1,34.9
+8503202,Thalwil,3,34.9
+8508318,Hergiswil NW,2,34.9
+8503220,Lachen SZ,2,34.9
+8502214,Boswil-Bünzen,2,34.8
+8508212,Hasle LU,2,34.8
+8501403,St-Maurice,4,34.5
+8501110,Ependes VD,2,34.2
+8508327,Ewil Maxon,2,33.9
+8505005,Steinen,2,33.6
+8501045,Denges-Echandens,2,33.6
+8505111,Sisikon,2,33.5
+8508061,Fraubrunnen,2,33.4
+8500028,Tecknau,2,33.1
+8506292,Degersheim,2,33.0
+8504141,Henniez,2,32.9
+8504481,Marin-Epagnier,2,32.4
+8504484,Müntschemier,2,32.4
+8501601,Leuk,2,31.9
+8503226,Nieder- und Oberurnen,2,31.7
+8503292,Altmatt,2,31.7
+8504480,St-Blaise-Lac,2,31.5
+8509180,Felsberg,3,31.2
+8508306,Brienzwiler,2,31.0
+8503211,Altendorf,2,30.9
+8500202,Grenchen Süd,2,30.9
+8503204,Horgen,2,30.6
+8505305,Mendrisio,2,30.1
+8516161,Bern Wankdorf,2,30.1
+8502176,Reinach AG Mitte,1,29.9
+8502167,Reinach AG Nord,1,29.9
+8505303,Maroggia-Melano,1,29.7
+8509182,Domat/Ems Werk,2,29.5
+8502123,Buchs AG,1,29.1
+8519685,Aarau Torfeld,1,29.1
+8509051,Haldenstein,1,29.0
+8509193,Surava,2,29.0
+8503000,Zürich HB,4,28.7
+8509063,Fideris,2,28.7
+8509062,Jenaz,2,28.6
+8505417,Minusio,2,27.7
+8505003,Immensee,2,27.0
+8509061,Furna,2,26.7
+8509267,Ftan Baraigla,2,26.4
+8509058,Seewis-Pardisla,2,26.0
+8509260,Cinuos-chel-Brail,2,26.0
+8508292,Hüswil,2,25.3
+8509065,Saas im Prättigau,2,25.0
+8509067,Klosters Dorf,2,25.0
+8509167,Trin,2,24.7
+8509169,Valendas-Sagogn,2,24.0
+8594466,Martigny-Expo,3,20.8
+8500026,Sissach,1,20.0
+8509181,Domat/Ems,2,19.9
+8502008,Nottwil,1,19.7
+8507470,Lalden,2,19.0
+8507273,Oeschseite,2,17.5
+8507270,Gruben,2,17.5
+8506311,Rorschach,2,17.3
+8503401,Glattfelden,1,17.0
+8501473,Les Planches (Aigle),1,17.0
+8508316,Alpnach Dorf,1,16.9
+8501577,La Douay,2,16.6
+8508168,Roggwil Buchägerten,1,16.4
+8508303,Oberried am Brienzersee,1,14.0
+8509168,Versam-Safien,1,13.9
+8509199,Spinas,4,13.8
+8509269,Sagliains,4,13.8
+8503089,Wildpark-Höfli,2,13.4
+8505496,Verdasio,3,13.0
+8505589,Folsogno-Dissimo,2,13.0
+8509170,Castrisch,1,13.0
+8501380,Montreux-Collège,1,12.3
+8503099,Sihlau,2,11.9
+8502208,Horgen Oberdorf,1,10.9
+8516354,Wolhusen Weid,2,10.7
+8505497,Palagnedra,3,10.6
+8504127,Faoug,2,10.4
+8503311,Rümlang,2,10.0
+8503313,Niederglatt ZH,2,10.0
+8509359,Cadera,2,10.0
+8502211,Hendschiken,2,9.9
+8509363,Li Curt,1,9.0
+8504413,Suberg-Grossaffoltern,2,8.6
+8508163,St. Urban,1,8.5
+8507287,Burgholz,1,8.4
+8509368,Campocologno,2,8.0
+8500024,Lausen,2,7.9
+8501580,Etiez,1,7.9
+8501084,Le Manège,2,7.1
+8506291,Schachen (Herisau),2,6.1
+8501200,Vevey,2,5.9
+8519370,Bernina Diavolezza,2,5.0
+8503105,Uetikon,2,5.0
+8509358,Cavaglia,1,5.0
+8515996,Hünenberg Zythus,2,4.9
+8503008,Zürich Affoltern,2,4.8
+8501300,Montreux,2,4.4
+8517131,Pratteln Salina Raurica,2,4.3
+8516187,Zug Schutzengel,2,4.3
+8500116,Duggingen,2,4.3
+8500313,Rheinfelden Augarten,2,4.3
+8501117,Bussigny,2,4.1
+8503285,Schindellegi-Feusisberg,2,4.0
+8508313,Sachseln,2,4.0
+8503221,Siebnen-Wangen,2,3.9
+8506106,Bürglen TG,2,3.9
+8509252,Celerina,2,3.6
+8505495,Corcapolo,2,3.3
+8508317,Alpnachstad,1,2.9
+8506376,Steigbach,2,2.9
+8504412,Schüpfen,1,2.9
+8503004,Zürich Tiefenbrunnen,1,2.9
+8505301,Paradiso,1,2.7
+8503506,Killwangen-Spreitenbach,1,2.6
+8503003,Zürich Stadelhofen,1,2.4
+8503016,Zürich Flughafen,1,2.4
+8503525,Otelfingen Golfpark,2,2.3
+8516154,Bern Brünnen Westside,1,2.0
+8505467,Solduno S. Martino,1,2.0
+8508323,Sarnen Nord,1,2.0
+8509367,Campascio,2,2.0
+8509174,Waltensburg/Vuorz,1,2.0
+8507000,Bern,1,1.4
+8502103,Suhr,1,1.4
+8502187,Rudolfstetten Hofacker,1,1.4
+8500027,Gelterkinden,1,1.4
+8506276,Strahlholz,1,1.4
+8506382,Zweibrücken,1,1.2
+8502209,Oberrieden Dorf,1,1.1
+8505212,Castione-Arbedo,1,1.1
+8500217,Olten Hammer,1,1.1
+8501002,Russin,1,1.0
+8500300,Kaiseraugst,1,1.0
+8508321,Luzern Allmend/Messe,1,1.0
+8503305,Effretikon,1,1.0
+8502011,Oberkirch LU,1,1.0
+8505302,Melide,1,1.0
+8508320,Hergiswil Matt,1,1.0
+8502020,Rothenburg Station,1,1.0
+8505493,Cavigliano,1,1.0
+8505491,Tegna,1,1.0
+8508302,Niederried,1,1.0
+8508301,Ringgenberg,1,1.0

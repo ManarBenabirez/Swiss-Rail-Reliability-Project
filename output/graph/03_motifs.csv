@@ -1,0 +1,8 @@
+motif,count
+edges,4138.0
+reciprocal edges (a->b and b->a),4064.0
+reciprocal share %,98.2
+one-way edges,74.0
+motifs a->b->c with a->c (any route),1483.0
+"express motifs: b on the way (detour <= 1.2x), a->c not slower",432.0
+stations skipped by express trains,230.0

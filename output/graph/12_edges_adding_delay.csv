@@ -1,0 +1,3664 @@
+from,to,lines,trains_per_day,delay_added_min,late_after_late_pct,late_after_on_time_pct
+Apples,Le Manège,RR57,12.8,3.33,,31.0
+L'Isle,Villars-Bozon,RR57,16.4,2.59,,1.9
+Apples,Reverolle,RR56,28.1,2.42,100.0,23.4
+Oberwald,Realp,R43,14.4,2.35,71.9,35.9
+Morges,La Gottaz,RR56,28.1,2.27,,0.8
+Brig,Lalden,RE1,7.3,2.2,,29.5
+Oberentfelden Engelplatz,Muhen Nord,S14,32.6,2.17,100.0,45.4
+Oberentfelden Uerkenbrücke,Muhen Nord,S14,40.4,1.91,100.0,48.4
+Erlenbach im Simmental,Ringoldingen,R11,19.0,1.74,100.0,53.2
+Aigle-Dépôt,Aigle-Place-du-Marché,R70,23.7,1.73,100.0,13.6
+Bière,Ballens,RR56,28.1,1.72,,0.8
+Bollement,Combe-Tabeillon,R36,15.1,1.54,100.0,67.0
+Le Locle Le Chalet,Les Frêtes,R24,11.9,1.48,,6.4
+Gibswil,Fischenthal,S26,30.0,1.45,100.0,16.0
+Suhr,Aarau Torfeld,S14,29.1,1.4,,1.5
+Les Frêtes,Le Locle Le Chalet,R24,11.9,1.37,,5.0
+Le Day,Le Pont,R4,19.0,1.34,,5.0
+Locarno FART,Locarno S. Antonio,R70,15.7,1.31,,10.6
+Zweilütschinen,Wilderswil,R61 R62,64.0,1.3,100.0,13.5
+Auvernier Littorail,Colombier NE Allées Littorail,R15,49.1,1.29,100.0,5.5
+Alvaneu,Schmitten GR Landwasserviadukt,R28,10.0,1.27,,6.6
+Zweisimmen,Oeschseite,PE30 R30,16.6,1.24,,11.7
+Alle,Porrentruy,R2 R22,31.1,1.24,,0.7
+Wohlen Oberdorf,Erdmannlistein,S17,40.4,1.23,,2.3
+Les Ponts-de-Martel,Le Stand,R22,14.7,1.21,,8.8
+Areuse Littorail,Colombier NE Les Chézards,R15,49.3,1.2,100.0,6.4
+Areuse Littorail,Boudry Tuilière,R15,49.1,1.19,100.0,6.1
+Saignelégier,Le Bémont JU,R36,15.1,1.16,,9.8
+St. Urban Ziegelei,Roggwil Buchägerten,S12,8.5,1.14,,5.4
+Arzier,Bassins,R55,32.6,1.13,100.0,28.3
+Ste-Croix,Six-Fontaines,R12 R22,28.1,1.12,,6.6
+Stalden-Saas,Visp,EXT R41 R42,31.9,1.11,94.3,17.0
+Les Coeudres,Petit-Martel-Est,R22,15.0,1.11,100.0,8.8
+Neuchâtel Place Pury Littorail,Neuchâtel Evole,R15,48.8,1.11,,2.5
+Le Locle,Le Locle Le Chalet,R24,11.9,1.11,,1.9
+Boudry Littorail,Boudry Tuilière,R15,49.2,1.1,100.0,4.5
+La Chaudanne-Les Moulins,Rossinière,PE30 R30,16.6,1.1,100.0,7.9
+Apples,Ballens-Froideville,RR56,28.1,1.09,97.5,3.2
+Disentis/Mustér,Acla da Fontauna,R45,14.0,1.09,,2.6
+Köniz,Moos,S6,38.0,1.07,,1.1
+Les Brenets,Les Frêtes,R24,11.9,1.06,,3.8
+Oberwil im Simmental,Enge im Simmental,R11,19.0,1.06,100.0,28.5
+Neuchâtel Evole,Neuchâtel Champ-Bougin,R15,48.8,1.06,100.0,3.6
+Wil SG,Münchwilen TG,S15,45.9,1.05,,3.0
+La Chaux-de-Fonds,La Chaux-de-Fonds-Grenier,R22,16.6,1.04,,1.9
+Langnau i.E.,Konolfingen,RE7,15.1,1.02,,7.4
+La Chaux-de-Fonds,St-Imier,RE4,14.8,1.01,,4.9
+Wolhusen,Wolhusen Weid,S6 S7,37.6,1.0,100.0,16.6
+Brig,Eggerberg,RE1 RE11,10.0,1.0,100.0,8.6
+Hasle-Rüegsau,Schafhausen i.E.,S41 S42,21.4,0.99,,0.3
+Wil SG,Bazenheid,S9,37.9,0.99,,3.6
+Gstaad,Schönried,PEGPX R32,9.1,0.98,100.0,17.7
+Neuchâtel Port-de-Serrières,Neuchâtel Serrières Ruau,R15,48.8,0.98,100.0,2.2
+Zweilütschinen,Lütschental,R61,31.9,0.97,100.0,7.2
+Filisur,Schmitten GR Landwasserviadukt,R28,10.0,0.96,,3.6
+Petit-Martel-Est,Petit-Martel,R22,15.0,0.96,100.0,16.7
+Les Bois,La Large-Journée,R36,20.4,0.95,100.0,56.3
+Dietikon,Dietikon Schöneggstrasse,S17,72.9,0.95,,1.2
+Schwendi bei Grindelwald,Burglauenen,R61,33.0,0.95,100.0,8.7
+Hauteville,Vevey Vignerons,R35,41.6,0.95,100.0,9.7
+Château-d'Oex,Château-d'Oex La Palaz,PE30 R30,16.8,0.94,100.0,8.0
+Allaman,Morges,RE33,39.9,0.94,95.2,10.7
+Colombier NE Littorail,Colombier NE Les Chézards,R15,49.1,0.94,100.0,3.6
+Solothurn,Luterbach-Attisholz,S20,38.3,0.93,100.0,2.7
+Bussy-Chardonney,Le Marais,RR56,28.1,0.93,100.0,28.0
+Gränichen Oberdorf,Bleien Liebegg,S14,73.7,0.93,100.0,3.3
+Thalwil,Zürich Enge,IR RE S2,36.8,0.93,,8.7
+Neuchâtel Port-de-Serrières,Neuchâtel Champ-Bougin,R15,49.0,0.93,100.0,3.0
+Oberwil im Simmental,Weissenburg,R11,19.0,0.92,100.0,11.3
+Le Noirmont,Les Emibois,R36,24.6,0.91,100.0,19.3
+Huttwil,Hüswil,S6 S7,19.7,0.9,100.0,12.0
+Gais,Zweibrücken,S21 S22,38.5,0.9,,0.6
+Rossinière,La Chaudanne-Les Moulins,PE30 R30,16.6,0.9,100.0,3.3
+Boudry Tuilière,Areuse Littorail,R15,49.2,0.9,92.9,7.6
+Suhr,Buchs AG,S14,43.6,0.9,,0.3
+Nyon,Les Plantaz,R55,48.8,0.9,100.0,1.8
+Schwarzenburg,Lanzenhäusern,S6,37.9,0.89,,0.4
+Les Coeudres-Est,Les Coeudres,R22,15.0,0.88,,3.5
+Meiringen,Brünig-Hasliberg,IRLIX PELIX,19.0,0.87,100.0,5.6
+Martigny,Martigny-Bourg,R R81,7.9,0.87,92.9,20.0
+Brienz West,Brienz,PELIX R70,18.7,0.87,,3.9
+Pfungen,Winterthur Wülflingen,S41 SN41,39.7,0.87,,2.6
+Beinwil am See,Mosen,S9,28.2,0.86,100.0,8.6
+La Chaux-de-Fonds,Renan BE,R41,19.7,0.84,,0.4
+Burgdorf,Burgdorf Buchmatt,S41 S44,39.6,0.84,,1.6
+Tobel-Affeltrangen,Tägerschen,S10,30.7,0.84,,3.8
+Morges,St-Prex,R8 R9 RE33 SN,37.9,0.84,100.0,6.0
+Mörigen,Gerolfingen,S37,47.9,0.84,,2.0
+Göschenen,Erstfeld,EXT IR26 IR46,16.1,0.83,69.6,18.8
+Le Sépey,Exergillod,R71,18.0,0.83,100.0,25.2
+Le Stand,Petit-Martel,R22,14.7,0.82,,12.2
+Bigenthal,Schafhausen i.E.,S41 S42,20.6,0.81,100.0,10.8
+Schaffhausen,Bülach,RE48,16.3,0.81,,5.8
+Kirchberg-Alchenflüh,Burgdorf Buchmatt,S41 S44 S46,40.3,0.81,100.0,4.5
+Vevey,St-Saphorin,R1 R2 R3 R4 SN,22.6,0.81,95.7,6.5
+Vevey,Vevey Vignerons,R35,41.6,0.81,,13.1
+Thun,Schwäbis,S42,19.9,0.81,,3.3
+Colombier NE Littorail,Colombier NE Allées Littorail,R15,49.3,0.81,100.0,2.6
+Petit-Martel,Petit-Martel-Est,R22,14.7,0.8,100.0,14.9
+Madulain,Zuoz,R15 RE3,22.8,0.8,,1.3
+La Sagne,La Sagne-Eglise,R22,16.7,0.79,100.0,12.3
+Goppenstein,Hohtenn,RE1 RE11,19.0,0.78,100.0,11.3
+Petit-Martel,Le Stand,R22,15.0,0.78,100.0,13.8
+La Cure,La Givrine,R55,15.8,0.78,,1.0
+Arzier,La Chèvrerie-Monterêt,R55,34.8,0.78,99.5,34.3
+Les Coeudres,Les Coeudres-Est,R22,14.7,0.76,,11.8
+Spiez,Mülenen,R12 RE1 RE11,25.0,0.76,91.7,4.6
+Zweisimmen,Blankenburg,R31 R32,22.1,0.75,,4.4
+Zürich Enge,Thalwil,S2,36.0,0.75,,0.6
+Luzern,Malters,RE7,17.9,0.75,,4.9
+Gerolfingen,Mörigen,S37,50.1,0.75,,0.5
+Villars-sous-Mont,Enney,S50,21.9,0.75,100.0,3.5
+Corcelles-Peseux,Les Deurres,R23,33.0,0.73,,0.0
+Saignelégier,Muriaux,R36,25.4,0.73,,1.5
+Mittelhäusern,Schwarzwasserbrücke,S6,38.0,0.73,94.4,1.0
+Genolier,Genolier Sus-Châtel,R55,34.8,0.73,100.0,12.8
+Bauma,Steg,S26,30.0,0.72,,0.5
+Eglisau,Glattfelden,S9 SN65,38.8,0.72,100.0,6.2
+Büren an der Aare,Dotzigen,S36,23.3,0.72,,0.9
+Triboltingen,Ermatingen,S1,41.0,0.71,100.0,5.1
+St. Margrethen SG,Au SG,S13 S2 S4 SN22,40.1,0.7,100.0,6.8
+Bern,Bern Brünnen Westside,IR66,18.0,0.7,,2.8
+Appenzell,Steinegg,S23,24.7,0.7,100.0,3.3
+Steffisburg,Schwäbis,S41 S42,20.9,0.7,100.0,6.2
+La Sagne-Eglise,La Corbatière,R22,16.7,0.69,90.9,20.5
+Unterterzen,Murg,S17,19.0,0.69,,0.8
+Schafhausen i.E.,Bigenthal,S41 S42,21.4,0.69,,5.4
+Prélaz-sur-Blonay,Tusinge,R35,19.5,0.68,97.5,15.3
+Reichenbach im Kandertal,Mülenen,R12 RE1 RE11,24.0,0.68,100.0,2.8
+Marin-Epagnier,Zihlbrücke,S20 S5,16.8,0.67,100.0,9.5
+Göschenen,Airolo,IR26 IR46,15.9,0.67,,4.6
+La Corbatière,La Sagne-Eglise,R22,16.6,0.67,38.5,6.2
+Kreuzlingen,Kreuzlingen Hafen,EXT RE1 S1 S14 SN71,43.9,0.67,100.0,2.7
+Unterentfelden Oberdorf,Unterentfelden Post,S14,73.5,0.66,100.0,2.2
+Sulgen,Bürglen TG,S10 S5 SN30,70.9,0.66,100.0,3.0
+Faido,Ambrì-Piotta,IR26 IR46 S10,17.4,0.64,94.1,2.6
+Münsterlingen-Scherzingen,Bottighofen,S1 SN71,41.3,0.64,100.0,6.7
+Niederbipp,Niederbipp Dorf,S11,32.9,0.64,,2.4
+Ins,Gampelen,S21 S5 S52,17.7,0.63,100.0,1.3
+Wil SG,Sirnach,S12 S35 SN21,40.1,0.63,100.0,3.3
+Konolfingen,Stalden i.E.,S21 S41 S42,34.6,0.63,100.0,1.7
+Le Noirmont,Le Creux-des-Biches,R36,20.8,0.63,100.0,17.1
+Pfäffikon SZ,Richterswil,IR35 S2,35.6,0.63,94.7,6.5
+Wetzikon ZH,Aathal,S14 SN5,40.1,0.62,100.0,0.5
+Menziken,Reinach AG,S14,65.2,0.62,,0.0
+Turbenthal,Rämismühle-Zell,S11 S26,47.4,0.62,,1.1
+La Sagne,Les Coeudres-Est,R22,15.0,0.61,,3.4
+Schänis,Benken SG,S17 S6,37.9,0.61,100.0,1.5
+Sattel,Biberegg,IRVAE S31,17.7,0.61,,2.9
+Rotkreuz,Hünenberg Chämleten,S1,36.4,0.6,100.0,4.2
+Yens,Chardonney-Château,RR56,28.1,0.6,100.0,6.7
+La Chaux-de-Fonds-Est,La Cibourg,R36,20.4,0.6,,3.4
+Auvernier Littorail,Neuchâtel Serrières Ruau,R15,49.0,0.6,100.0,2.1
+Le Muids,Bassins,R55,34.8,0.59,98.0,14.5
+Lenzburg,Hunzenschwil,S28,31.4,0.59,,1.9
+Adliswil,Sihlau,S4 SN4,66.6,0.59,100.0,0.5
+Gruyères,Enney,S50,21.9,0.59,100.0,2.8
+Tannay,Mies,R4 RE33 RL1 RL2 RL3 RL4,75.5,0.58,100.0,1.2
+St. Gallen,St. Gallen Marktplatz,S21 S22,49.5,0.58,100.0,3.8
+Travers,Noiraigue,EXT R21 TER,27.9,0.58,,2.1
+Colombier NE,Boudry,R13,19.0,0.58,100.0,0.8
+Hauptwil,Arnegg,S5,36.2,0.58,,2.4
+La Corbatière,Le Reymond,R22,16.7,0.58,97.6,24.1
+Appenzell,Hirschberg,S20 S21 S22,40.4,0.58,,0.4
+Frick,Eiken,S1,22.2,0.57,100.0,1.7
+Colombier NE Les Chézards,Colombier NE Littorail,R15,49.3,0.57,88.9,6.7
+Kaiserstuhl OW,Giswil,PELIX,17.0,0.57,100.0,4.9
+Koblenz,Klingnau,EXT S19 S27,43.8,0.57,,1.6
+Neuhausen,Neuhausen Rheinfall,S65 S9,38.0,0.57,100.0,9.9
+Bussnang,Oppikon,S10,30.7,0.57,100.0,1.0
+Zürich Oerlikon,Glattbrugg,S15 S3 S9 SN9,80.9,0.57,100.0,3.4
+Realp,Oberwald,R43,14.4,0.57,63.6,23.1
+Fiesch,Fiesch Feriendorf,R42 R43,25.9,0.57,94.6,8.6
+Interlaken Ost,Matten b. Interlaken,R61 R62,71.8,0.56,100.0,1.4
+St. Gallen Riethüsli,Lustmühle,S21 S22,49.7,0.56,100.0,4.1
+Biel/Bienne,Grenchen Süd,IC5 IR55,22.9,0.56,93.3,5.2
+Oberentfelden Engelplatz,Oberentfelden Uerkenbrücke,S14,73.5,0.56,,1.5
+Samstagern,Grüenfeld,S13,39.4,0.56,100.0,7.8
+Feldbach,Kempraten,S16 S7,40.0,0.55,100.0,0.9
+Châtel-St-Denis,Semsales,S50 S51,32.3,0.55,,0.3
+Meiringen,Brienz,IRLIX PE PELIX,15.0,0.55,92.3,2.0
+Arth-Goldau,Steinen,S2 S3,41.4,0.55,100.0,3.9
+Därstetten,Weissenburg,R11,19.0,0.55,93.5,9.4
+Arbon,Steinach,S7,39.9,0.55,100.0,2.4
+Montricher,Villars-Bozon,RR57,16.4,0.55,100.0,4.5
+Corcapolo,Intragna,R70 RE73,14.3,0.55,100.0,4.4
+Uznach,Schmerikon,IRVAE S17 S4 S6,40.1,0.54,100.0,1.5
+Giubiasco,S. Antonino,S20 S30,42.2,0.54,100.0,5.5
+Zürich Oerlikon,Zürich Wipkingen,S24,40.0,0.54,100.0,1.7
+Yverdon-les-Bains,Yverdon William Barbey,R12,9.1,0.54,,2.6
+Bollement,La Combe,R36,15.1,0.53,,2.4
+Kerzers,Müntschemier,IR66 S S5 S52,29.4,0.53,100.0,1.0
+Champéry-Village,La Cour,R72,24.1,0.53,,0.6
+Zürich HB,Zürich Wipkingen,S S24,39.6,0.53,100.0,1.7
+Hard-Mumenthal,Langenthal Gaswerk,S11,34.4,0.52,88.2,8.0
+Spiez,Lattigen bei Spiez,R11,19.0,0.52,100.0,2.0
+La Ferrière,La Cibourg,R36,20.4,0.52,97.9,34.4
+Chamby,Sendy-Sollard,PE30 R30 R34,24.8,0.52,100.0,6.9
+Orsières,La Douay,R82,17.6,0.52,,0.0
+Galmiz,Muntelier-Löwenberg,S5 S52,39.6,0.52,100.0,1.3
+Henniez,Granges-Marnand,R9 SN,20.3,0.52,97.0,10.4
+Zofingen,Reiden,RE24,19.0,0.52,100.0,1.6
+Mendrisio,Stabio,RE RE84 S40 S50,32.9,0.52,100.0,7.5
+Sarnen Nord,Alpnach Dorf,S5 S55,41.9,0.51,,2.4
+Bibenlos-Sonnenhof,Zufikon,S17,73.7,0.51,84.2,5.6
+Montreux,Fontanivent,PE30 R30,12.3,0.51,,3.3
+Ins,Müntschemier,IR66 S S5 S52,30.9,0.51,100.0,3.9
+Winterthur,Kemptthal,S S24 S7 SN1,39.1,0.51,100.0,1.1
+Montbovon,Lessoc,S50,21.9,0.51,,2.0
+Rotkreuz,Oberrüti,S26,37.9,0.5,100.0,3.1
+Langnau-Gattikon,Wildpark-Höfli,S4 SN4,59.9,0.5,,0.0
+Mogelsberg,Brunnadern-Neckertal,S2 S4 SN72,36.1,0.5,100.0,6.1
+Sachseln,Ewil Maxon,S5,38.9,0.5,100.0,0.6
+Payerne,Cugy FR,S30,39.6,0.49,98.9,6.9
+Gstaad,Gruben,PE30 R30,16.3,0.49,,0.0
+Solothurn,Biberist Ost,S41 S44,38.7,0.49,,0.6
+St. Urban,Roggwil Buchägerten,S12,19.4,0.49,,2.0
+Glarus,Ennenda,S25 S6,35.1,0.49,,2.3
+Wattwil,Kaltbrunn,IRVAE S4,21.8,0.49,,0.3
+Hochdorf,Hochdorf Schönau,S9 S99,32.0,0.49,100.0,4.5
+Boltigen,Enge im Simmental,R11,19.0,0.49,100.0,2.1
+Chigny,Prélionne,RR56,28.1,0.49,98.3,7.7
+Chur West,Chur,R7 RE7 S S1 S2,35.3,0.49,100.0,1.9
+Yverdon-les-Bains,Concise,R13,18.9,0.48,100.0,7.5
+Dachsen,Schloss Laufen am Rheinfall,S12 S33 SN3,38.9,0.48,100.0,4.2
+Les Plantaz,La Vuarpillière,R55,48.9,0.48,93.2,7.4
+Zürich Oerlikon,Wallisellen,S14 S19 S8 SN8,99.6,0.48,100.0,3.3
+Läufelfingen,Trimbach,S9,16.1,0.48,,3.2
+Biel/Bienne,Solothurn,IC5,15.0,0.48,100.0,13.1
+Lungern,Kaiserstuhl OW,PELIX,17.0,0.48,100.0,2.7
+Les Granges-Gérignoz,Les Combes,PE30 R30,16.8,0.47,100.0,11.2
+Effretikon,Illnau,S19 S3 SN8,46.1,0.47,100.0,4.7
+Reinach AG Nord,Reinach AG,S14,29.9,0.47,,1.2
+Reinach AG Mitte,Reinach AG,S14,36.4,0.47,100.0,0.6
+Lattigen bei Spiez,Eifeld,R11,19.0,0.47,100.0,11.1
+Kallnach,Bargen BE,S35,18.0,0.47,,1.2
+Wetzikon ZH,Kempten,EXT S3,37.6,0.47,100.0,4.1
+Speicher,Bendlehn,S21 S22,52.1,0.46,100.0,5.9
+Zürich HB,Zürich Wiedikon,S2 S24 S8 SN8,114.5,0.46,100.0,3.2
+Niederbipp,Buchli,S11,36.7,0.46,,0.6
+Bern,Bern Europaplatz,S1 S2 S3 S31 S4 S44,174.4,0.46,100.0,2.9
+Schwanden GL,Nidfurn-Haslen,S25 S6,19.4,0.46,,0.4
+Wimmis,Burgholz,R11,19.0,0.46,100.0,5.4
+Wädenswil,Horgen,S2 S8,34.9,0.45,100.0,5.2
+St. Stephan,Stöckli,R31 R32,22.1,0.45,,3.0
+Sugnens,Fey,RR20,40.3,0.45,100.0,2.0
+Biberbrugg,Altmatt,IRVAE S31,19.7,0.45,,0.7
+Münchwilen Pflegeheim,Münchwilen TG,S15,45.9,0.45,93.3,7.5
+Pampigny-Sévery,Mauraz,RR57,12.8,0.44,100.0,8.3
+Chernex,Sonzier,PE30 R30 R34,25.8,0.44,97.3,6.0
+Burgdorf,Burgdorf Steinhof,S4 S41 S42 S44,60.1,0.44,89.7,2.2
+Lugano,S. Antonino,RE80,37.8,0.44,77.1,5.0
+Interlaken Ost,Brienz,IRLIX PELIX,14.0,0.44,,1.5
+Zug Oberwil,Zug Fridbach,S2,31.9,0.44,100.0,3.1
+Ulrichen,Obergesteln,R43,15.0,0.44,100.0,11.1
+Herisau,Herisau Wilen,S23,33.7,0.44,100.0,10.3
+Zweisimmen,Boltigen,PEGPX R11 RE8,22.4,0.44,100.0,1.0
+Adliswil,Sood-Oberleimbach,S4 SN4,72.2,0.44,,0.2
+Romanel-sur-Lausanne,Vernand-Camarès,RR20,63.1,0.44,,1.8
+Hasle-Rüegsau,Oberburg,S4 S41 S42 S44,60.9,0.43,100.0,1.2
+Eglisau,Zweidlen,S36,17.0,0.43,97.7,6.7
+Exergillod,Le Sépey,R71,17.0,0.42,98.3,19.8
+Château-de-Blonay,La Chiésaz,R35,41.6,0.42,100.0,0.7
+Olten,Zürich HB,IC IC1 IC5 IC8 IC81 IR55,24.9,0.42,60.0,16.8
+Wallisellen,Dietlikon,S19 S8 SN8,60.4,0.42,100.0,2.0
+Travers,La Presta Mines d'asphalte,EXT R21,27.1,0.42,100.0,0.7
+Les Bois,Le Boéchet,R36,20.8,0.42,100.0,20.8
+Bremgarten West,Erdmannlistein,S17,39.7,0.42,100.0,2.6
+Zürich HB,Schaffhausen,IC NJ RE48,15.4,0.42,69.6,14.1
+Flamatt,Flamatt Dorf,S2,37.3,0.42,100.0,0.8
+Wattwil,Lichtensteig,S2 S4 S9,76.4,0.42,100.0,0.4
+Les Charbonnières,Le Pont,R4,19.0,0.41,,0.4
+Bülach,Embrach-Rorbas,S41 SN41,39.7,0.41,100.0,0.9
+Rorschach,Rorschach Stadt,S2 S4 S5 SN22,58.3,0.41,96.8,1.8
+Wimmis,Eifeld,R11,19.0,0.41,100.0,2.0
+Schöftland Nordweg,Schöftland,S14,72.9,0.41,100.0,0.4
+Saland,Wila,S26,40.3,0.4,,0.0
+Le Pont,Les Charbonnières,R4,19.0,0.4,85.7,7.5
+Lenzburg,Othmarsingen,S11 S23 SN11,50.0,0.4,85.0,3.2
+Flüelen,Altdorf UR,IR26 IR46 S2 S3,37.9,0.4,100.0,1.2
+Rorschach,St. Margrethen SG,IR13 RE13 S7,39.6,0.4,,2.9
+Olten,Langenthal,IR IR17 IR35,38.0,0.4,81.3,5.0
+Leysin-Village,La Roulaz,R70,23.7,0.4,,0.3
+Wila,Turbenthal,S11 S26,47.4,0.4,,0.0
+Niederteufen,Lustmühle,S21 S22,49.7,0.4,100.0,9.8
+Fayot,Pont de Fayot,R72,24.1,0.4,100.0,0.9
+La Chiésaz,Château-de-Blonay,R35,41.6,0.4,99.4,27.3
+Fribourg/Freiburg Poya,Düdingen,S1,39.0,0.39,100.0,0.0
+Hochdorf,Baldegg Kloster,S9,27.9,0.39,100.0,1.4
+Döttingen,Siggenthal-Würenlingen,EXT S19 S27,44.1,0.39,100.0,1.8
+Burgdorf,Lyssach,S4 S44 S46,39.6,0.39,100.0,1.7
+Stäfa,Uerikon,S16 S20 S7,42.1,0.39,90.0,1.8
+Porrentruy,Alle,R2 R22,31.1,0.39,,0.2
+La Chaux-de-Fonds-Grenier,Le Reymond,R22,16.6,0.39,,5.4
+Wasserauen,Schwende,S23,24.7,0.38,,0.0
+Ziegelbrücke,Näfels-Mollis,S25,16.0,0.38,,1.8
+Cottens FR,Neyruz FR,RE3 S40 S41 SN,34.0,0.38,97.4,2.5
+St. Gallen,St. Margrethen SG,EC NJ,8.8,0.38,87.0,8.0
+Sumiswald-Grünen,Grünenmatt,S44 S45,36.6,0.38,,0.0
+Safenwil,Kölliken Oberdorf,S28,36.8,0.38,95.8,4.1
+Gänsbrunnen,Crémines-Zoo,S21,17.9,0.38,100.0,6.1
+Auvernier,Colombier NE,R13,19.0,0.38,100.0,0.8
+Brüttelen,Siselen-Finsterhennen,S37,30.1,0.38,100.0,3.3
+Brunnen,Flüelen,IR26 IR46,17.0,0.38,100.0,1.3
+Corcapolo,Verdasio,R70 RE73,13.0,0.38,90.6,8.6
+Matzingen,Jakobstal,S15,39.4,0.38,100.0,2.6
+Olten,Zürich Altstetten,IR35,11.9,0.38,,12.1
+Niederweningen,Niederweningen Dorf,S15,37.7,0.38,,0.4
+Otelfingen,Otelfingen Golfpark,S6,38.0,0.38,100.0,3.3
+Semsales,Châtel-St-Denis,S50 S51,32.3,0.38,85.7,4.0
+Trélex dépôt,L'Asse,R55,46.5,0.38,92.8,7.3
+Pampigny-Sévery,Le Manège,RR57,12.8,0.38,,0.0
+Echallens,Assens,RR20,64.6,0.37,85.7,0.8
+Le Creux-des-Biches,Le Boéchet,R36,20.8,0.37,94.6,31.8
+Rapperswil SG,Blumenau,S17 S4 S6,39.0,0.37,100.0,1.1
+Wollerau,Riedmatt SZ,IRVAE S40,35.0,0.37,100.0,2.7
+La Cour,Champéry-Village,R72,23.4,0.37,100.0,1.0
+Bülach,Zürich Oerlikon,RE48 S9,16.4,0.37,62.5,6.6
+Wollerau,Wilen bei Wollerau,IRVAE S40,34.0,0.37,100.0,2.6
+Locarno,Tenero,IR26 IR46,13.9,0.37,,4.2
+Wattwil,Ebnat-Kappel,S2,17.0,0.37,,0.0
+Ausserberg,Eggerberg,RE1 RE11,19.0,0.37,100.0,1.7
+Wilderswil,Matten b. Interlaken,R61 R62,70.4,0.36,99.3,8.0
+Baar,Baar Neufeld,S1,63.7,0.36,100.0,1.9
+Cham,Cham Alpenblick,S1,67.2,0.36,100.0,5.5
+Kloten,Kloten Balsberg,S7 SN7,39.9,0.36,,0.2
+Vufflens-le-Château,Le Marais,RR56,28.1,0.36,100.0,4.5
+Taverne-Torricella,Mezzovico,RE S10 S90,42.6,0.36,91.1,1.8
+Wolhusen,Werthenstein,RE7 S6,19.8,0.36,100.0,3.1
+Solduno S. Martino,Solduno,R70,14.7,0.35,100.0,3.2
+Sembrancher,Bovernier,R R81 R82,18.4,0.35,98.4,6.8
+Intragna,Corcapolo,R70 RE73,13.0,0.35,100.0,4.7
+Warmesberg,Kreuzstrasse,S24,12.7,0.35,,5.3
+Yverdon-les-Bains,Ependes VD,R1 R2 SN,21.6,0.35,100.0,2.1
+Zürich Enge,Zürich Wiedikon,S S2 S24 S8 SN8,111.9,0.35,100.0,3.5
+Dielsdorf,Niederhasli,S15,37.6,0.35,100.0,4.5
+Eifeld,Lattigen bei Spiez,R11,19.0,0.35,95.8,4.1
+Willisau,Gettnau,S6 S7 S77,33.2,0.35,100.0,6.2
+Appenzell,Gontenbad,S23,33.7,0.35,100.0,1.6
+Altstätten SG,Rebstein-Marbach,S2 S4,40.0,0.35,100.0,1.1
+La Ferrière,La Chaux-d'Abel,R36,20.4,0.35,100.0,10.3
+Fischenthal,Gibswil,S26,30.0,0.35,,1.0
+Remaufens,Châtel-St-Denis,S50 S51,32.3,0.35,100.0,0.9
+Belfaux-Village,Pensier,S20 S21,39.0,0.35,80.0,1.7
+Elgg,Schottikon,S12 S35,39.0,0.35,100.0,3.2
+Killwangen-Spreitenbach,Neuenhof,S12 SN1,40.1,0.34,91.3,2.7
+Untervaz-Trimmis,Zizers,S S1 S2,30.7,0.34,100.0,2.7
+Basel St. Johann,Basel SBB,TER,18.9,0.34,100.0,8.5
+Les Avants,Sendy-Sollard,PE30 R30 R34,24.5,0.34,100.0,1.9
+Zug,Steinhausen Rigiblick,S5,38.1,0.34,100.0,3.0
+Buchs SG,Salez-Sennwald,S4,20.0,0.34,,0.4
+Grandvaux,Bossière,S40 S41 SN,21.5,0.33,97.4,2.7
+Bern,Bern Wankdorf,IC S1 S2 S22 S3 S31,175.5,0.33,100.0,1.4
+Ziegelbrücke,Bilten,S S2 S27 S8,11.8,0.33,,0.6
+Hauptwil,Bischofszell Stadt,S5,36.3,0.33,,0.4
+Hitzkirch,Gelfingen,S9,27.9,0.33,100.0,0.6
+Schiers,Küblis,RE1 RE13 RE3,15.6,0.33,,3.3
+St. Gallen,St. Gallen Güterbahnhof,S21 S22,49.1,0.33,100.0,1.6
+Zürich Altstetten,Zürich Hardbrücke,S11 S12 S3 S5 SN1 SN11,116.1,0.32,100.0,1.7
+Bad Zurzach,Rekingen AG,S36,18.7,0.32,,0.4
+Samstagern,Riedmatt SZ,IRVAE S40,34.0,0.32,100.0,3.2
+Meiringen,Brienzwiler,PELIX R70,19.7,0.32,,0.0
+Landquart,Landquart Ried,RE7 S1 S2,32.1,0.32,100.0,2.5
+Wädenswil,Burghalden,S13,38.6,0.32,92.3,1.3
+Herisau,Schachen (Herisau),S2 S4 SN72,36.1,0.32,100.0,1.2
+Degersheim,Schachen (Herisau),S2 S4,37.6,0.32,100.0,0.4
+Grolley,Belfaux CFF,EXT S30,32.5,0.32,98.0,3.5
+Brig Bahnhofplatz,Eyholz,R42 R43,35.0,0.32,66.7,10.3
+Andelfingen,Henggart,S12 S33 SN3,38.7,0.32,94.7,1.0
+Degersheim,Mogelsberg,S2 S4 SN72,36.1,0.32,,1.4
+Le Reymond,La Corbatière,R22,16.6,0.31,54.5,4.1
+Turbenthal,Wila,S11 S26,45.6,0.31,,1.0
+Thalheim-Altikon,Ossingen,S29,29.9,0.31,,0.0
+Jestetten,Neuhausen Rheinfall,S65 S9 SN65,40.6,0.31,97.1,2.8
+Troistorrents,Route de Morgins,R72,24.9,0.31,100.0,0.0
+La Chaux-de-Fonds,La Chaux-de-Fonds-Est,R36,20.4,0.31,,0.0
+Les Breuleux,Les Breuleux-Eglise,R37,20.3,0.31,98.5,8.3
+Châtel-St-Denis,Remaufens,S50 S51,32.3,0.31,100.0,1.1
+Hasle LU,Entlebuch,RE7 S6,20.4,0.31,98.0,6.8
+Uznach,Benken SG,S17 S6,38.6,0.31,,0.2
+Stein am Rhein,Eschenz,S1,40.0,0.31,100.0,2.4
+Pré-Petitjean,Le Bémont JU,R36,15.1,0.31,,0.8
+Brunnen,Sisikon,S2 S3,20.9,0.31,100.0,4.7
+Rothenthurm,Altmatt,IRVAE S31,17.7,0.31,,0.8
+Lenzburg,Seon Nord,S9,28.9,0.31,100.0,3.2
+Hirschthal,Obermuhen,S14,73.5,0.31,,0.3
+Neuenhof,Killwangen-Spreitenbach,RE12 S12 SN1,40.8,0.31,95.7,2.2
+Sonceboz-Sombeval,Courtelary,RE4,13.9,0.31,100.0,0.6
+Lenk im Simmental,Boden,R31 R32,22.1,0.31,,0.0
+Aarau Binzenhof,Aarau Distelberg,S14,73.0,0.3,,0.2
+Bulle,La Tour-de-Trême Ronclina,S50 S51,33.4,0.3,100.0,2.7
+Frutigen,Reichenbach im Kandertal,R12 RE1 RE11,24.0,0.3,,0.0
+Innertkirchen Unterwasser,Aareschlucht Ost (Bahn),R71,26.7,0.3,,0.8
+Burgdorf,Wynigen,IR17 IR35,19.5,0.3,100.0,1.6
+Täuffelen,Hagneck,S37,29.1,0.3,,0.3
+Sins,Muri AG,S26,12.4,0.3,90.0,7.3
+Küsnacht ZH,Küsnacht Goldbach,S16 S6 SN7,73.8,0.3,100.0,1.5
+Biel/Bienne,Brügg BE,S3,38.0,0.3,100.0,0.8
+Rikon,Rämismühle-Zell,S11 S26,45.7,0.3,90.9,0.6
+Rorschach,Seebleiche,S25,15.7,0.3,,1.0
+Gais,Hebrig,S24,12.7,0.3,,1.2
+Münsingen,Rubigen,S1 S11,38.1,0.3,100.0,1.8
+Essert-Pittet,Ependes VD,R1 R2 SN,7.2,0.29,95.2,12.5
+Muolen,Häggenschwil-Winden,S1 SN72,39.6,0.29,100.0,0.9
+Petit-Martel-Est,Les Coeudres,R22,14.7,0.29,84.2,4.2
+Bütschwil,Dietfurt,S9,37.8,0.29,,0.6
+Widen Heinrüti,Zufikon Belvédère,S17,73.7,0.29,100.0,2.2
+Diesbach-Betschwanden,Rüti GL,S25 S6,19.4,0.29,,0.0
+Kaltenherberg,Langenthal Industrie Nord,S12,35.7,0.29,100.0,2.0
+Grindelwald Terminal,Schwendi bei Grindelwald,R61,32.0,0.28,,1.3
+Zürich Manegg,Zürich Leimbach,S4 SN4,71.4,0.28,,0.1
+Winterthur Seen,Winterthur Grüze,S11 S26,58.1,0.28,100.0,0.4
+Wängi,Rosental,S15,45.9,0.28,100.0,0.7
+Lengwil,Kreuzlingen Bernrain,S14 SN14,37.4,0.28,84.6,4.8
+Fehraltorf,Illnau,EXT S19 S3 SN8,46.4,0.28,100.0,3.5
+Colombier NE Allées Littorail,Auvernier Littorail,R15,49.3,0.28,92.2,5.8
+Sur-le-Buis,Les Echenards,R71,18.0,0.28,100.0,2.6
+Crémines,Grandval,S21,17.8,0.28,100.0,2.5
+Bercher,Fey,RR20,40.3,0.28,,0.0
+Schwerzenbach ZH,Nänikon-Greifensee,S S14 S9 SN9,78.9,0.28,100.0,2.1
+Les Echenards,Sur-le-Buis,R71,18.0,0.28,100.0,5.4
+Glovelier,Combe-Tabeillon,R36,15.1,0.28,,0.8
+Horgen,Oberrieden,S S8 SN8,40.0,0.28,100.0,2.7
+Zürich HB,Lenzburg,IC IC1 IC8 IR37 RE37,33.9,0.27,66.7,8.5
+Gruyères,Le Pâquier-Montbarry,S50 S51,34.8,0.27,100.0,1.7
+St-Cergue Les Cheseaux,Les Pralies,R55,15.8,0.27,96.6,14.2
+Avry-Matran,Neyruz FR,S40 S41,33.7,0.27,100.0,1.1
+Wynigen,Herzogenbuchsee,IR17 IR35,19.5,0.27,100.0,0.4
+Oberdiessbach,Stalden i.E.,S21 S42,33.9,0.27,100.0,4.5
+Buchs SG,Sevelen,S13 S4,20.6,0.27,100.0,2.2
+Lyss,Lyss Grien,S35,19.9,0.27,,0.4
+Walkringen,Bigenthal,S41 S42,20.6,0.27,100.0,3.0
+Romont FR,Vauderens,S40 S41,21.0,0.27,100.0,2.6
+Wilderswil,Grindelwald Terminal,R61,7.7,0.27,,1.0
+Emmenbrücke Gersag,Waldibrücke,S9,30.2,0.27,96.8,2.0
+Aarau Torfeld,Buchs AG,S14,102.9,0.27,71.4,0.1
+Sitterdorf,Bischofszell Stadt,S5,38.9,0.27,100.0,3.3
+Affoltern am Albis,Mettmenstetten,S5 SN5,40.1,0.27,95.7,0.6
+Hettlingen,Henggart,S12 S33 SN3,39.1,0.27,100.0,1.1
+Oey-Diemtigen,Burgholz,R11,19.0,0.27,91.7,1.2
+Muri AG,Benzenschwil,S26,24.7,0.26,100.0,1.2
+Meilen,Zürich Stadelhofen,S7,37.0,0.26,,2.5
+Mendrisio,Balerna,RE80 S S10 S40,58.2,0.26,87.3,6.8
+Gfeld,Bendlehn,S21 S22,52.2,0.26,97.3,1.2
+Wittenbach,St. Gallen St. Fiden,S1 S82 SN72,47.3,0.26,100.0,0.8
+Luzern,Olten,EC EXT IC21 IR26,20.0,0.26,18.8,8.0
+Montreux,Montreux-Collège,PE30 R30 R34,21.4,0.26,100.0,2.1
+Weberei Matzingen,Lüdem,S15,39.4,0.26,97.8,4.7
+Herzogenbuchsee,Wynigen,IR IR17 IR35,21.0,0.26,84.6,0.4
+Saanenmöser,Schönried,PE30 PEGPX R30 R32,24.9,0.26,96.4,4.2
+Payerne,Corcelles-Nord,EXT R9 S52 SN,25.7,0.26,94.1,3.1
+Belp,Belp Steinbach,S3 S31 S44,39.7,0.26,,0.0
+Romanshorn,Neukirch-Egnach,S1 SN72,39.6,0.26,,0.9
+Seuzach,Reutlingen,S11 S29,57.0,0.26,,0.3
+Winterthur,Winterthur Töss,S41 SN41,38.9,0.26,,0.2
+Thusis,Rhäzüns,PEBEX RE8,13.0,0.26,,3.9
+Horgen Oberdorf,Oberrieden Dorf,S24,38.0,0.25,100.0,3.7
+Zürich Oerlikon,Zürich Hardbrücke,S S15 S16 S21 S3 S6,203.8,0.25,85.5,2.2
+Zürich Saalsporthalle,Zürich Brunau,S4 SN4,71.4,0.25,,0.0
+Langenthal,Olten,IR17 IR35,38.9,0.25,72.7,3.0
+Giswil,Kaiserstuhl OW,IRLIX PE PELIX,19.0,0.25,100.0,1.6
+Etzwilen,Schlattingen,S1 SN3,40.6,0.24,,0.5
+Les Pralies,St-Cergue Les Cheseaux,R55,15.8,0.24,92.3,0.5
+Château-d'Oex,La Chaudanne-Les Moulins,PE30 R30,16.6,0.24,100.0,0.9
+Biel/Bienne,Sonceboz-Sombeval,R41 RE RE4,19.6,0.24,100.0,4.4
+Vaulruz-Sud,Vuadens-Sud,S50 S51,31.7,0.24,100.0,1.2
+Zürchersmühle,Waldstatt,S23,33.7,0.24,95.0,2.0
+Steinebrunn,Neukirch-Egnach,S1 SN72,39.9,0.24,97.1,2.3
+Winterthur,Stettbach,S11 S12,72.6,0.24,84.2,2.5
+Schönried,Gruben,PE30 R30,16.6,0.23,98.8,8.7
+Hasle-Rüegsau,Lützelflüh-Goldbach,S4 S44,39.9,0.23,78.6,0.4
+Wädenswil,Zürich HB,S25,7.5,0.23,68.8,4.5
+Le Manège,Apples,RR57,12.8,0.23,,1.9
+Wallisellen,Zürich Oerlikon,S14 S19 S8 SN8,99.5,0.23,79.4,2.8
+Vuadens-Sud,Vaulruz-Sud,S50 S51,31.7,0.23,,0.0
+Troistorrents,Pont de Fayot,R72,23.4,0.23,92.7,1.1
+Langnau i.E.,Emmenmatt,S2,32.1,0.23,,0.7
+Domat/Ems,Chur,IR38 PEBEX RE38 RE7 RE8,27.1,0.23,83.3,3.7
+Zürich HB,Bern,IC IC1 IC8 IC81,27.6,0.22,50.0,10.1
+Birrwil,Boniswil,S9,28.6,0.22,100.0,1.4
+La Chaux-de-Fonds,La Chaux-de-Fonds Les Forges,R20 TER,42.5,0.22,100.0,0.3
+Bern,Bern Bümpliz Nord,IR66 S5 S52,39.4,0.22,,1.3
+Schlattingen,Etzwilen,S1 SN3,39.6,0.22,,0.7
+Worbboden,Vechigen,S7,69.4,0.22,,0.1
+St-Cergue,St-Cergue Les Cheseaux,R55,15.8,0.22,86.6,8.4
+Kiesen,Uttigen,S1,36.9,0.22,100.0,2.5
+Genève,Vernier,RL5 RL6,42.4,0.22,97.1,1.3
+Weinfelden,Bürglen TG,S10 S5 SN30,70.5,0.22,100.0,0.2
+Altmatt,Rothenthurm,IRVAE S31,19.7,0.22,100.0,0.0
+Romont FR,Bulle,R RE2 RE3,38.4,0.22,44.4,2.5
+Schachen (Gais),Hebrig,S24,12.7,0.22,100.0,14.3
+Plambuit,Verschiez,R71,18.0,0.21,100.0,10.9
+Le Locle,Le Crêt-du-Locle,R20 TER,43.9,0.21,88.2,0.2
+Amriswil,Oberaach,S10 SN30,31.9,0.21,100.0,0.0
+Weissbad,Schwende,S23,24.7,0.21,98.6,6.5
+Estavayer-le-Lac,Cheyres,S30,39.6,0.21,100.0,5.2
+Solothurn,Solothurn West,S20 S21,68.1,0.21,92.0,0.5
+Luterbach-Attisholz,Deitingen,S20,36.3,0.21,96.0,0.6
+Solothurn,Solothurn Baseltor,S11,35.7,0.21,,0.0
+Les Emibois,Muriaux,R36,24.6,0.21,100.0,7.6
+Les Avants,Jor,PE30 R30,20.0,0.21,94.3,2.7
+Sursee,Wauwil,RE24 SN1,19.4,0.21,,1.1
+Preda,Spinas,IR38 R38,7.6,0.21,,0.0
+St. Gallen,St. Gallen Bruggen,RE13 S1 S5 SN21 SN22,76.4,0.21,93.3,0.4
+Dietikon,Baden,IR36 RE36,17.8,0.2,73.3,4.7
+Kesswil,Güttingen,S1 SN71,41.3,0.2,88.2,0.5
+Döttingen,Klingnau,S19 S27,41.6,0.2,97.0,2.2
+Wiedlisbach,Oberbipp,S11,36.7,0.2,,1.1
+Trélex,Trélex dépôt,R55,46.5,0.2,100.0,1.8
+Neuchâtel Champ-Bougin,Neuchâtel Evole,R15,49.0,0.2,100.0,1.9
+Langwiesen,Schlatt TG,S1 SN3,39.6,0.2,100.0,1.9
+Oberried am Brienzersee,Ebligen,PELIX R70,18.7,0.2,100.0,4.9
+Siebnen-Wangen,Schübelbach-Buttikon,S2 S25 S27 S8,16.9,0.2,100.0,4.3
+Wauwil,Sursee,RE24,20.0,0.2,100.0,1.1
+Heerbrugg,Altstätten SG,IR13 RE13,35.0,0.2,86.7,0.4
+Leuk,Salgesch,R91,33.9,0.2,86.4,1.1
+Glovelier,St-Ursanne,R1 R2 RE,42.2,0.2,100.0,0.2
+Payerne,Corcelles-Sud,EXT S30,31.8,0.2,100.0,2.9
+Brugg AG,Lupfig,S S23 S25,36.7,0.19,100.0,0.8
+Koblenz Dorf,Rietheim,S27 S36,38.9,0.19,100.0,0.2
+Zürich HB,Zürich Oerlikon,IC1 IR IR13 IR36 IR55 IRN1,209.8,0.19,92.8,1.5
+La Heutte,Sonceboz-Sombeval,R41 R42 RE4,19.7,0.19,90.9,0.0
+Wolhusen,Entlebuch,RE7 S6,38.4,0.19,97.8,2.0
+Eschenbach LU,Ballwil,S9 S99,32.4,0.19,95.9,2.0
+Bern,Burgdorf,IR17 IR35,38.9,0.19,80.0,6.1
+Pfäffikon SZ,Wädenswil,IR35 S25,25.0,0.19,52.9,3.9
+Schlatt TG,Langwiesen,S1 SN3,40.6,0.19,,0.2
+Ins,Marin-Epagnier,S20 S21,32.0,0.19,100.0,1.0
+Zürich Stadelhofen,Uster,S15 S5 SN5,73.6,0.19,61.5,5.0
+Därstetten,Ringoldingen,R11,19.0,0.19,74.4,5.4
+Reichenau-Tamins,Thusis,IR38 PE RE38,14.9,0.19,85.0,5.3
+Langenthal,Langenthal Gaswerk,S11 S12,70.1,0.18,100.0,0.6
+Landquart,Malans GR,R2 RE1 RE13 RE2 RE4 S,34.7,0.18,96.7,1.3
+Bouquetins,Villars-sur-Ollon Golf,R74,9.0,0.18,,0.0
+Hüttlingen-Mettendorf,Felben-Wellhausen,S24 S30 SN30,40.1,0.18,100.0,0.4
+Rorschach,Staad SG,S2 S4 S5 SN22,56.5,0.18,100.0,1.1
+Aarberg,Lyss Grien,S35,17.9,0.18,100.0,1.7
+La Chiésaz,St-Légier-Village,R35,41.6,0.18,91.3,1.1
+Oberbipp,Buchli,S11,36.7,0.18,95.2,3.3
+Bronschhofen,Bronschhofen AMP,S10,31.4,0.18,,0.5
+Meggen,Meggen Zentrum,S3,22.0,0.18,100.0,3.5
+St-Cergue,La Chèvrerie-Monterêt,R55,32.6,0.18,97.6,3.7
+Freienbach SOB,Wilen bei Wollerau,IRVAE S40,35.0,0.18,,0.8
+Courtepin,Pensier,S20 S21,39.1,0.18,100.0,0.4
+Täsch,Zermatt,R40 R41 R42,81.9,0.17,40.8,18.1
+Rapperswil SG,Jona,S14 S15 S5,24.4,0.17,,0.3
+Yverdon-les-Bains,Yvonand,EXT S30,38.4,0.17,97.1,0.8
+Biel/Bienne,Lyss,IR65 RE11 S31,40.2,0.17,100.0,1.1
+Feldbrunnen,Bei den Weihern,S11,35.7,0.17,,0.2
+Le Muids,Genolier clinique/campus,R55,32.6,0.17,96.4,5.7
+Bois-de-Chexbres,Les Chevalleyres,R35,14.8,0.17,,0.5
+Berikon-Widen,Zufikon Belvédère,S17,73.2,0.17,100.0,0.9
+Locarno,Minusio,RE RE80 RE84 S20,72.5,0.17,100.0,1.1
+Sulgen,Kradolf,S5,38.9,0.17,100.0,0.4
+Hebrig,Schachen (Gais),S24,12.7,0.17,100.0,0.0
+Münsterlingen-Scherzingen,Münsterlingen Spital,S1 SN71,40.5,0.17,100.0,0.6
+Frauenfeld,Frauenfeld Marktplatz,S15,39.4,0.17,100.0,0.4
+St. Gallen Winkeln,St. Gallen Bruggen,S1 S5 SN21 SN22,75.4,0.17,100.0,1.2
+Untervaz-Trimmis,Chur Wiesental,RE7 S1 S2,32.1,0.16,,3.6
+Sargans,Mels,S17,19.0,0.16,,0.4
+Gstaad,Saanen,PE30 R30,17.0,0.16,97.8,4.2
+Biel/Bienne,Biel Mett,S20,39.0,0.16,100.0,1.8
+Neuchâtel,St-Blaise-Lac,S20 S5,32.4,0.16,,1.1
+Chavornay,Ependes VD,R2,16.8,0.16,100.0,3.8
+Bern,Bern Felsenau,S9,47.4,0.16,100.0,0.2
+Safenwil,Walterswil-Striegel,S28,36.6,0.16,100.0,0.6
+Schwyz,Steinen,IR26 IR46 S2 S3,43.7,0.16,91.9,2.1
+Kerzers,Kerzers Papiliorama,S35,18.0,0.16,,0.0
+Biel/Bienne,Nidau,S37,50.7,0.16,,0.2
+Zürich HB,Aarau,IC IC1 IC5 IC8 IC81 IR37,20.9,0.16,56.3,7.2
+Tenero,Gordola,RE RE80 RE84 S20,72.9,0.16,67.9,3.6
+Stein-Säckingen,Laufenburg,S1,19.6,0.15,100.0,6.4
+St-Gingolph (Suisse),Bouveret,R91,18.8,0.15,,0.8
+Grellingen,Duggingen,S3,40.8,0.15,100.0,0.0
+Kerzers,Ins,IR66,16.1,0.15,,1.8
+Sursee,St. Erhard-Knutwil,RE24 S29,22.0,0.15,,0.0
+Ziegelbrücke,Nieder- und Oberurnen,S6,19.1,0.15,100.0,0.0
+Lüen-Castiel,Chur Altstadt,R16,17.3,0.15,75.9,8.6
+Le Day,Bretonnières,R3 R4 SN,22.0,0.15,,0.0
+Susch,Sagliains,R15,16.1,0.15,100.0,1.9
+Jouxtens-Mézery,Cery-Fleur-de-Lys,RR20,63.3,0.15,80.6,1.0
+St-Légier-Gare,Château-d'Hauteville,R35,41.6,0.15,93.8,0.0
+Le Châble VS,Etiez,R R81 R82,18.3,0.15,55.6,0.5
+Blitzingen,Biel (Goms),R43,15.0,0.15,100.0,1.2
+Zug,Zug Schutzengel,S1,65.1,0.15,100.0,2.8
+La Chèvrerie-Monterêt,Arzier,R55,32.6,0.14,100.0,1.8
+Sempach-Neuenkirch,Nottwil,RE24 S1 SN1,41.6,0.14,92.9,0.4
+Lyss,Biel/Bienne,IR65 RE11 S31,40.3,0.14,69.2,2.5
+St-Légier-Village,La Chiésaz,R35,41.6,0.14,96.5,3.3
+Fontanivent,Planchamp,R30 R34,20.4,0.14,100.0,2.0
+Uster,Aathal,S S14 SN5,41.0,0.14,96.6,1.2
+Gontenbad,Gonten,S23,33.7,0.14,96.0,4.5
+Mendrisio,Mendrisio S. Martino,RE80 S10 S90,59.0,0.14,94.0,1.5
+Wädenswil,Thalwil,IR35,20.3,0.14,,1.1
+Suhr,Hunzenschwil,S28,35.4,0.14,,1.4
+Gonten,Gontenbad,S23,33.7,0.14,99.4,8.9
+Hindelbank,Lyssach,S4 S44,38.9,0.14,77.8,0.6
+Cadenazzo,Riazzino,RE80 S20,70.9,0.14,74.3,4.7
+Broc-Chocolaterie,Broc-Village,RE2 RE3,35.5,0.14,,0.6
+Noiraigue,Champ-du-Moulin,R21 TER,27.6,0.14,100.0,0.8
+Bischofszell Stadt,Sitterdorf,S5,39.0,0.14,100.0,1.0
+Uttigen,Kiesen,S1,36.9,0.14,100.0,0.2
+Näfels-Mollis,Ziegelbrücke,S25,15.7,0.13,90.9,2.4
+Wiler,Gerlafingen,S41 S44,39.5,0.13,100.0,0.7
+Flamatt,Thörishaus Dorf,S1 S2,76.0,0.13,95.7,0.4
+Niederwangen,Thörishaus Dorf,S1,37.0,0.13,96.7,0.0
+Nesslau-Neu St. Johann,Krummenau,S2,17.7,0.13,,0.0
+Cham,Hünenberg Zythus,S1,67.2,0.13,100.0,3.7
+Bronschhofen AMP,Bettwiesen,S10,31.4,0.13,100.0,1.2
+Kreuzlingen,Tägerwilen Dorf,S14 SN14,37.9,0.13,100.0,1.2
+Goldach,Mörschwil,S2 S4 SN22,40.3,0.13,100.0,1.3
+Heimberg,Brenzikofen,S21 S42,33.9,0.13,90.0,0.2
+Thalwil,Oberrieden,S8 SN8,40.0,0.13,100.0,0.8
+Weinfelden,Bussnang,S10,30.7,0.13,,0.0
+Burgholz,Oey-Diemtigen,R11,19.0,0.13,88.6,8.2
+Ramsei,Lützelflüh-Goldbach,S4 S44,38.8,0.12,,0.6
+Aesch BL,Duggingen,S3,40.9,0.12,100.0,0.0
+Uster,Zürich Stadelhofen,S15 S5 SN5,75.4,0.12,66.7,2.5
+Allaman,Etoy,R8 R9 RE RE33 SN,37.7,0.12,97.3,2.6
+Mägenwil,Mellingen Heitersberg,S11 SN11,38.5,0.12,90.2,1.3
+Gampelen,Zihlbrücke,S21 S5 S52,17.6,0.12,100.0,0.4
+Blankenburg,Stöckli,R31 R32,22.1,0.12,83.9,8.1
+Steinhausen,Steinhausen Rigiblick,S5,38.9,0.12,100.0,1.0
+Blonay,Château-de-Blonay,R35,41.6,0.12,100.0,0.2
+Bern,Zofingen,IC IR15,17.9,0.12,75.0,3.4
+Baden,Dietikon,IR36 RE36,17.9,0.12,,0.8
+Dietfurt,Lichtensteig,S9,37.8,0.12,,0.2
+Schwarzer Bären,Vögelinsegg,S21 S22,49.8,0.12,99.1,1.5
+Oberkirch LU,Nottwil,RE24 S1,40.5,0.11,100.0,1.9
+Brugg AG,Baden,IC5 IR16 IR36 RE36,56.8,0.11,85.7,1.4
+Baden,Wettingen,RE12 S12 S19 S27 S6 SN1,96.9,0.11,86.7,0.3
+Fräschels,Kallnach,S35,18.0,0.11,,0.0
+Steinebrunn,Muolen,S1 SN72,39.6,0.11,,0.0
+Assens,Etagnières,RR20,64.6,0.11,100.0,0.8
+Rothenburg Station,Emmenbrücke Kapf,S1,40.7,0.11,96.4,0.7
+Le Landeron,La Neuveville,R13 R16,24.5,0.11,100.0,0.3
+Küblis,Schiers,RE13,13.0,0.11,78.6,1.2
+Ollon VD,Les Arnoux,R72,31.6,0.11,100.0,0.5
+Fribourg/Freiburg,Villars-sur-Glâne,R S40 S41,34.4,0.11,100.0,1.1
+Murten/Morat,Faoug,R9 S5 S52 SN,40.0,0.11,84.0,0.8
+Luzern,Luzern Littau,RE7 S6 S77,25.2,0.11,,0.9
+Schönenwerd SO,Däniken SO,S23 S26 S29 SN11,40.1,0.11,100.0,0.4
+Horgen,Au ZH,S2 S8 SN8,40.1,0.11,100.0,0.0
+Faido,Lavorgo,EXT IR26 IR46 S10,17.9,0.11,92.3,1.3
+Camedo,Palagnedra,R70,10.0,0.11,90.0,1.7
+Aarwangen,Aarwangen Schloss,S11,34.4,0.11,100.0,0.5
+Willisau,Menznau,S6 S7 S77,42.4,0.11,100.0,0.5
+Lenzburg,Hendschiken,S26,38.2,0.11,,2.1
+Thusis,Cazis,RE38 S S1,21.1,0.11,,1.4
+St-Imier,Courtelary,RE4,14.9,0.11,100.0,1.5
+Lüdem,Frauenfeld Marktplatz,S15,39.4,0.11,95.6,3.2
+La Faverge,Les Diablerets,R71,18.0,0.1,100.0,0.7
+Linthal,Linthal Braunwaldbahn,S25 S6,21.0,0.1,,0.0
+Effretikon,Dietlikon,EXT S19 S3 S8 SN1 SN11,99.6,0.1,92.2,0.6
+Lugano,Lamone-Cadempino,RE S10 S90,42.6,0.1,94.3,1.4
+Palagnedra,Camedo,R70 RE73,11.0,0.1,89.2,3.9
+Frauenfeld,Felben-Wellhausen,S24 S30 SN30,40.9,0.1,100.0,0.5
+Ausserberg,Hohtenn,RE1 RE11,17.3,0.1,95.8,0.9
+Pré-Petitjean,La Combe,R36,15.1,0.1,87.0,8.9
+Wetzikon ZH,Hinwil,S14,37.9,0.1,92.3,0.4
+Schaffhausen,Feuerthalen,S1 SN3,39.6,0.1,84.6,0.6
+Brienz,Meiringen,IRLIX PELIX,16.0,0.1,,0.9
+Muri AG,Sins,S26,11.4,0.1,93.3,0.7
+Chambrelien,Les Geneveys-sur-Coffrane,IR66 RE6,35.4,0.1,69.2,0.4
+Villeneuve VD,Veytaux-Chillon,R2 SN,20.6,0.1,100.0,0.8
+Dietikon,Killwangen-Spreitenbach,S11 S12 SN1 SN11,77.0,0.1,94.9,3.0
+St. Gallen Bruggen,St. Gallen Winkeln,RE13 S1 S5 SN21 SN22,76.4,0.1,100.0,0.4
+Pfäffikon SZ,Lachen SZ,IR35 S25,16.0,0.09,,2.8
+Stein am Rhein,Etzwilen,S1 S29 SN3,70.0,0.09,,0.3
+Winterthur,St. Gallen,EC IC5 NJ RJX,30.1,0.09,45.9,4.7
+Les Diablerets,La Faverge,R71,18.0,0.09,,0.0
+Bad Zurzach,Rietheim,EXT S27 S36,37.9,0.09,100.0,0.6
+Le Reymond,La Chaux-de-Fonds-Grenier,R22,16.7,0.09,59.5,8.9
+Burgdorf Steinhof,Oberburg,S4 S41 S42 S44,60.1,0.09,87.2,1.2
+Luzern,Emmenbrücke,RE24 S1 S9 S99 SN1,93.2,0.09,94.4,0.6
+Zürich Flughafen,Zürich Oerlikon,EC IC IC1 IR13 IR36 IR55,166.5,0.09,83.3,0.8
+Courtelary,St-Imier,RE4,13.9,0.09,90.0,0.6
+Speicher,Schützengarten,S21 S22,49.9,0.09,100.0,1.6
+Gais,Sammelplatz,S20 S21 S22,41.1,0.09,97.2,1.1
+Yverdon William Barbey,La Brinaz,R12,9.0,0.09,,0.0
+Waldstatt,Zürchersmühle,S23,33.7,0.09,94.3,3.6
+Palézieux,Palézieux-Village,R8 R9 SN,36.3,0.09,96.0,0.8
+Sembrancher,Orsières,EXT R R82,9.0,0.09,100.0,1.9
+Belp,Toffen,S4 S44,37.4,0.09,100.0,0.6
+La Chaux-d'Abel,La Large-Journée,R36,20.4,0.08,100.0,6.7
+Reiden,Brittnau-Wikon,RE24 S29 SN1,22.6,0.08,100.0,1.4
+Ermatingen,Triboltingen,S1,40.0,0.08,100.0,0.6
+Zofingen,Bern,IC IR15,18.0,0.08,63.6,9.6
+Interlaken Ost,Ringgenberg,PELIX R70,18.7,0.08,,0.0
+Kloten,Bassersdorf,S7 SN7,39.1,0.08,93.3,3.0
+Le Landeron,Cressier NE,R13 R16,24.6,0.08,100.0,1.0
+Wittenbach,Roggwil-Berg,S1 SN72,39.9,0.08,100.0,0.0
+Saland,Bauma,S26,39.3,0.08,,0.0
+Les Geneveys-sur-Coffrane,Chambrelien,IR66 RE6,35.8,0.08,100.0,1.2
+Wald ZH,Gibswil,S26,30.0,0.08,100.0,0.0
+Oberwinterthur,Wiesendangen,S24 S30 SN30,40.9,0.08,94.4,0.0
+Arbon Seemoosriet,Egnach,RE7 S7,39.9,0.08,97.2,0.6
+Herrliberg-Feldmeilen,Winkel am Zürichsee,S16 S6 SN7,72.9,0.08,100.0,0.3
+Rheineck,Staad SG,S2 S4 S5 SN22,58.5,0.07,95.8,2.3
+Collombey-Village,Monthey-En Place,R72,31.6,0.07,96.2,0.7
+Chemex,Monthey-Hôpital,R72,24.9,0.07,100.0,0.3
+Wangen an der Aare,Deitingen,S20,36.3,0.07,76.7,1.5
+Zürich HB,Olten,IC1 IC5 IC8 IC81 IR IR35,24.9,0.07,84.2,6.7
+Zug,Zug Postplatz,S2,31.9,0.07,100.0,0.0
+Ebnat-Kappel,Wattwil,S2,17.7,0.07,,0.0
+Langenthal Industrie Nord,Kaltenherberg,S12,35.7,0.07,100.0,0.0
+Etoy,St-Prex,R8 R9 RE RE33 SN,37.7,0.07,96.4,2.4
+Boden,Matten i.S.,R31 R32,22.1,0.07,,0.0
+Trun,Tavanasa-Breil/Brigels,R7 RE7,16.9,0.07,,0.0
+Renens VD,Denges-Echandens,R8 R9 SN,23.0,0.07,100.0,1.4
+Col-de-Soud,Villars-sur-Ollon Golf,R74,9.0,0.06,100.0,3.6
+Lavorgo,Faido,IR26 IR46 S10,16.7,0.06,100.0,0.5
+Konolfingen,Zäziwil,S2 S22,32.7,0.06,97.1,0.2
+Emmenbrücke Gersag,Emmenbrücke Kapf,S1 SN1,40.9,0.06,100.0,0.0
+Oberglatt ZH,Niederhasli,S15,38.6,0.06,100.0,0.2
+Biel/Bienne Bözingenfeld/Champ,Pieterlen,S20,39.0,0.06,100.0,1.6
+Feldbrunnen,St. Katharinen,S11,35.7,0.06,,0.0
+Pfäffikon SZ,Freienbach SBB,S S8 SN8,17.0,0.06,,0.0
+Flüelen,Sisikon,IR26 IR46 S2,20.9,0.06,100.0,0.0
+Holzhäusern,Scharnageln,S11,32.9,0.06,,0.0
+Porrentruy,Courchavon,R1 R11,37.4,0.06,,0.0
+St-Maurice,Massongex,R R90 R91,35.4,0.06,90.7,2.0
+Berikon-Widen,Rudolfstetten Hofacker,S17,72.9,0.06,,0.5
+Stoss AR,Rietli,S24,12.7,0.06,98.1,6.4
+Sulgen,Erlen,RE8 S10 SN30,31.6,0.06,100.0,0.2
+Brunnadern-Neckertal,Mogelsberg,S2 S4,37.6,0.06,76.5,3.2
+Embrach-Rorbas,Pfungen,S41 SN41,39.7,0.05,96.0,0.0
+Langenthal Industrie Nord,Langenthal Gaswerk,S12,35.7,0.05,90.5,1.4
+Weinfelden,Märstetten,S24 S30 SN30,40.1,0.05,100.0,0.2
+Berg,Siegershausen,S14 SN14,37.4,0.05,95.8,0.2
+Le Pâquier-Montbarry,Gruyères,S50 S51,33.4,0.05,85.7,1.3
+Altstätten Stadt,Alter Zoll,S24,12.7,0.05,,0.0
+Malters,Schachen LU,RE7 S6,20.2,0.05,,0.0
+Bauma,Saland,S26,40.3,0.05,,0.0
+Murgenthal,Roggwil-Wynau,S23,36.9,0.05,100.0,0.0
+Wald ZH,Tann-Dürnten,S26,30.0,0.05,,0.0
+Scharnageln,Holzhäusern,S11,32.9,0.05,100.0,3.3
+Brunnen,Schwyz,EXT IR26 IR46 S2 S3,60.2,0.04,95.7,0.5
+Fribourg/Freiburg,Düdingen,IC1 IR15 RE2 RE3,28.6,0.04,82.6,1.9
+Konolfingen,Tägertschi,S2,38.1,0.04,96.3,0.4
+Igis,Zizers,RE7 S1 S2,32.1,0.04,100.0,0.5
+Montbovon,La Tine,PE30 R30,16.6,0.04,100.0,0.5
+Ostermundigen,Bern Wankdorf,S1 S11 S2,77.0,0.04,98.6,0.2
+Schöftland Nordweg,Hirschthal,S14,73.5,0.04,,0.0
+Roggwil-Wynau,Murgenthal,S23,37.9,0.04,93.8,0.0
+Chigny,Vufflens-le-Château,RR56,28.1,0.04,88.0,8.0
+Schachen (Gais),Rietli,S24,12.7,0.04,100.0,2.6
+Biel/Bienne,Tüscherz,R13 R16,24.6,0.04,95.8,0.3
+Biel/Bienne Bözingenfeld/Champ,Biel Mett,S20,39.0,0.03,100.0,0.8
+Meiringen Alpbach,Aareschlucht West,R71,26.6,0.03,,3.7
+Tecknau,Gelterkinden,S3,40.0,0.03,93.1,1.1
+Palézieux,Bossonnens,S50 S51,32.3,0.03,92.3,0.0
+Thalheim-Altikon,Dinhard,S29,29.5,0.03,,0.0
+Bülach,Schaffhausen,RE48,19.2,0.03,69.2,2.3
+Biasca,Castione-Arbedo,EXT IR26 IR46 S10,56.6,0.03,95.2,0.8
+Essert-Pittet,Chavornay,R1 R2 SN,21.7,0.03,96.4,2.5
+Unterkulm,Oberkulm,S14,66.3,0.03,100.0,0.1
+Zäziwil,Bowil,S2 S22,32.7,0.03,98.0,0.5
+La Vuarpillière,Les Plantaz,R55,46.5,0.03,92.0,12.3
+Tenero,Locarno,IR26 IR46,13.9,0.02,,1.1
+St. Gallen Spisertor,St. Gallen Marktplatz,S21 S22,49.5,0.02,97.5,2.4
+Worblaufen,Steinibach,S9,48.2,0.02,100.0,0.0
+Gerlafingen,Biberist Ost,S41 S44,39.5,0.02,69.0,0.8
+Cadenazzo,S. Antonino,RE RE80 RE84 S20 S30,79.1,0.02,90.2,0.7
+St-Prex,Etoy,R8 R9 RE33 SN,37.6,0.02,98.2,1.0
+Montricher,Tuilerie,RR57,12.8,0.02,,0.0
+Opfikon,Zürich Oerlikon,S7 SN7,39.9,0.02,91.7,1.1
+Bremgarten Isenlauf,Bremgarten Obertor,S17,74.5,0.02,96.3,0.1
+Wädenswil,Richterswil,IR35 S2 S8 SN8,53.2,0.02,98.0,0.9
+Lanzenhäusern,Schwarzwasserbrücke,S6,38.0,0.02,100.0,0.0
+St. Stephan,Matten i.S.,R31 R32,22.1,0.02,95.5,2.9
+Zufikon Belvédère,Widen Heinrüti,S17,73.2,0.02,88.2,0.7
+Lyss,Busswil BE,S3 S36,62.0,0.02,75.0,0.2
+Schwarzwasserbrücke,Lanzenhäusern,S6,38.0,0.02,100.0,0.0
+Matten i.S.,Boden,R31 R32,22.1,0.02,92.3,3.4
+Oppikon,Märwil,S10,30.7,0.01,100.0,0.0
+Pfungen,Embrach-Rorbas,S41 SN41,38.9,0.01,,0.0
+Stöckli,Blankenburg,R31 R32,22.1,0.01,96.2,3.2
+Zufikon Hammergut,Zufikon,S17,73.2,0.01,98.4,0.7
+Egerkingen,Oberbuchsiten,S20,39.0,0.01,100.0,0.2
+St-Légier-Gare,St-Légier-Village,R35,41.6,0.01,100.0,0.6
+Muolen,Steinebrunn,S1 SN72,39.8,0.01,100.0,0.0
+Uznach,Kaltbrunn,IRVAE S4,20.1,0.01,,0.0
+Olten,Tecknau,S3,40.0,0.01,100.0,2.0
+Zofingen,Küngoldingen,S28,36.7,0.01,100.0,0.0
+Othmarsingen,Hendschiken,S S11 S25 S42,30.3,0.01,96.3,0.8
+Uttwil,Kesswil,S1 SN71,41.3,0.01,100.0,0.2
+Uitikon Waldegg,Ringlikon,S10,58.0,0.01,,0.0
+Cortébert,Courtelary,R41 RE,20.7,0.01,100.0,0.4
+Wilderswil,Zweilütschinen,R61 R62,64.0,0.01,100.0,0.8
+Sursee,Oberkirch LU,RE24 S1,40.5,0.0,92.6,0.4
+Zürich HB,Zürich Hardbrücke,S11 S12 S15 S16 S20 S21,353.3,0.0,83.7,0.8
+Sedrun,Rueras,R45,14.0,0.0,,0.0
+Verscio,Tegna,R70 RE73,17.0,0.0,94.5,2.2
+Tegna,Verscio,R70 RE73,17.0,0.0,87.5,0.5
+Pfäffikon SZ,Altendorf,S2 S25 S8 SN8,40.9,0.0,97.7,1.6
+Erstfeld,Altdorf UR,EXT IR26 IR46 S2,37.4,0.0,83.7,1.8
+Münchwilen Pflegeheim,Rosental,S15,45.9,0.0,87.5,1.5
+Reinach AG Nord,Reinach AG Mitte,S14,36.4,0.0,100.0,0.0
+Luzern,Stansstad,IRLEX,17.0,0.0,,0.4
+Les Bovets,Vers-l'Eglise,R71,18.0,0.0,,0.0
+Waldstatt,Herisau Wilen,S23,33.7,0.0,96.2,0.2
+Croy-Romainmôtier,Bretonnières,R3 R4 SN,20.6,0.0,100.0,0.4
+Oberentfelden Uerkenbrücke,Unterentfelden Oberdorf,S14,73.5,0.0,100.0,0.0
+Klosters Platz,Sagliains,R4 RE4,15.1,0.0,54.5,7.5
+Meiringen,Meiringen Alpbach,R71,26.6,0.0,,0.0
+Kilchberg ZH,Rüschlikon,S24 S8 SN8,78.5,0.0,91.3,0.2
+Arth-Goldau,Rothenthurm,IRVAE,16.7,0.0,100.0,1.3
+Essert-sous-Champvent,Valeyres-sous-Montagny,R12,8.3,0.0,,0.0
+Zollbrück,Neumühle,S4,18.8,0.0,,0.0
+Wangen bei Olten,Hägendorf,S20,38.8,0.0,67.5,3.2
+Rüti ZH,Tann-Dürnten,S26,30.0,0.0,,0.0
+Wängi,Wiesengrund,S15,39.4,0.0,100.0,0.4
+Buchs AG,Aarau Torfeld,S14,43.6,0.0,100.0,0.0
+Bülach,Glattfelden,S65 S9 SN65,39.6,-0.01,93.9,0.2
+Mendrisio,Paradiso,RE RE80,31.4,-0.01,81.2,3.0
+Kesswil,Uttwil,S1 SN71,40.6,-0.01,90.0,0.0
+Triboltingen,Tägerwilen-Gottlieben,S1,40.0,-0.01,92.7,0.0
+Landquart,Maienfeld,IR13 IR35 S12,73.6,-0.01,61.2,0.7
+Vechigen,Worbboden,S7,69.4,-0.01,80.8,1.0
+Siebnen-Wangen,Lachen SZ,S S2 S25 S8,51.9,-0.01,82.4,0.1
+Ebnat-Kappel,Krummenau,S2,17.0,-0.01,,0.0
+Herzogenbuchsee,Langenthal,IR17 IR35,38.9,-0.01,60.0,0.0
+Deitingen,Wangen an der Aare,S20,36.3,-0.01,83.3,0.6
+Suhr,Oberentfelden,S28,35.2,-0.01,100.0,0.4
+Bremgarten West,Bremgarten Isenlauf,S17,74.5,-0.01,100.0,0.3
+Schüpfheim,Hasle LU,RE7 S6,20.4,-0.01,91.1,0.4
+St. Moritz,Celerina,IR38 R15 R38 RE3 RE38,34.9,-0.01,82.4,0.8
+Bevaix,Boudry,R13,18.9,-0.01,87.1,0.4
+Suberg-Grossaffoltern,Schüpfen,S3,38.0,-0.01,100.0,0.0
+Winterthur Grüze,Winterthur Seen,S11 S26,57.1,-0.01,76.1,0.4
+Heerbrugg,Rebstein-Marbach,S13 S2 S4,39.7,-0.01,92.1,1.7
+Filisur,Tiefencastel,IR38 PEBEX,13.9,-0.01,90.5,2.9
+Valeyres-sous-Montagny,La Brinaz,R12,8.3,-0.01,,0.0
+Frauenfeld,Islikon,S24 S30 SN30,40.1,-0.01,92.3,0.2
+Lüdem,Weberei Matzingen,S15,39.4,-0.01,92.9,0.6
+Malters,Luzern Littau,RE7 S6 S77,24.8,-0.01,64.7,0.0
+Studen BE,Brügg BE,S3,38.7,-0.01,100.0,0.0
+Muri AG,Boswil-Bünzen,S26 S42,48.1,-0.01,84.3,1.3
+Reinach AG Nord,Leimbach AG,S14,65.3,-0.01,,0.0
+Mellikon,Rekingen AG,S36,17.0,-0.02,95.8,0.0
+Lugano,Paradiso,RE RE80 RE84 S10 S90,91.2,-0.02,78.9,0.4
+Teufen AR,Teufen AR Stofel,S21 S22,49.7,-0.02,97.4,0.2
+Innertkirchen Grimseltor,Innertkirchen Unterwasser,R71,26.7,-0.02,,9.9
+Ramsei,Grünenmatt,S44 S45,36.7,-0.02,100.0,0.0
+Oberglatt ZH,Niederglatt ZH,S9 SN9,39.1,-0.02,97.1,0.2
+Küngoldingen,Walterswil-Striegel,S28,36.7,-0.02,94.1,0.0
+Gümligen,Ostermundigen,RE11 S1 S11 S2,77.1,-0.02,58.4,1.6
+Solothurn Sternen,St. Katharinen,S11,35.7,-0.02,,0.0
+Rudolfstetten Hofacker,Berikon-Widen,S17,72.9,-0.02,89.4,0.8
+Teufen AR,Steigbach,S21 S22,39.7,-0.02,97.9,0.4
+Romanshorn,Egnach,S7,39.9,-0.02,,0.5
+Chavornay,Essert-Pittet,R1 R2 SN,23.1,-0.02,86.0,0.7
+Rudolfstetten Hofacker,Rudolfstetten,S17,72.9,-0.02,81.0,0.1
+Niederbipp Industrie,Niederbipp,S11,69.3,-0.02,,0.0
+Poschiavo,Le Prese,PEBEX RE9,9.0,-0.02,68.2,7.7
+Aarau,Aarau Torfeld,S14,73.7,-0.02,,0.0
+Genève-Sécheron,Chambésy,RL1 RL2 RL3 RL4 TER,76.8,-0.03,89.1,0.1
+Zürich Enge,Zürich Wollishofen,S24 S8 SN8,78.5,-0.03,91.7,0.3
+Düdingen,Flamatt,IR15 RE2,14.9,-0.03,83.3,1.0
+Winterthur Wülflingen,Pfungen,S41 SN41,38.9,-0.03,,0.0
+Tägerwilen-Gottlieben,Triboltingen,S1,41.0,-0.03,96.7,0.0
+Altnau,Güttingen,S1 SN71,40.6,-0.03,100.0,0.0
+Le Brassus,Chez-le-Maître-Ecoles,R4,19.0,-0.03,,0.0
+Sandbüchel,Wartensee,S25,15.7,-0.03,75.0,1.6
+Gränichen,Gränichen Oberdorf,S14,73.7,-0.03,100.0,0.0
+Othmarsingen,Birr,S S23 S25,36.7,-0.03,89.3,1.6
+Lax,Fiesch Feriendorf,R42 R43,25.0,-0.03,97.9,0.4
+Lausen,Itingen,S3,40.9,-0.03,96.6,0.0
+Aarau,Aarau Binzenhof,S14,73.0,-0.03,,0.0
+Courtelary,Cortébert,R41,20.4,-0.03,90.0,0.0
+Les Pralies,La Givrine,R55,15.8,-0.03,95.6,3.4
+Unterkulm Nord,Unterkulm,S14,66.3,-0.03,97.9,0.0
+Urnäsch,Zürchersmühle,S23,33.7,-0.03,91.7,0.2
+Rietli,Schachen (Gais),S24,12.7,-0.03,96.7,1.1
+Le Trétien,La Médettaz,RR85,20.9,-0.03,100.0,0.0
+Heiden,Schwendi bei Heiden,S25,15.7,-0.03,,0.0
+Gossau SG,St. Gallen Winkeln,S1 S5 SN21 SN22,75.4,-0.03,91.2,0.2
+Bern,Thun,EC EXT IC IC6 IC61 IC8,51.4,-0.03,82.4,5.1
+Croy-Romainmôtier,Arnex,R3 R4 SN,40.4,-0.04,81.8,0.2
+La Givrine,Les Pralies,R55,15.8,-0.04,100.0,1.0
+Dietikon Schöneggstrasse,Bergfrieden,S17,72.9,-0.04,77.8,0.3
+Zürich Giesshübel,Zürich Selnau,S4 SN4,59.7,-0.04,100.0,0.4
+Rüti ZH,Jona,S15 S5,22.6,-0.04,91.2,0.0
+Porrentruy,Courgenay,R R1 R2 RE,41.5,-0.04,,0.0
+Grenchen Süd,Bettlach,S20,39.0,-0.04,100.0,0.0
+Zürich Triemli,Zürich Schweighof,S10,55.9,-0.04,,0.0
+Rüschlikon,Kilchberg ZH,S S24 S8 SN8,77.1,-0.04,95.9,0.2
+Frauenfeld Marktplatz,Lüdem,S15,39.4,-0.04,86.4,0.2
+Zürich Selnau,Zürich Binz,S10,56.0,-0.04,,0.0
+Gossau SG,Arnegg,S5,36.3,-0.04,,0.2
+Sorengo,Sorengo Laghetto,S60,58.3,-0.04,79.4,2.7
+Winterthur Töss,Winterthur Wülflingen,S41 SN41,38.9,-0.04,,0.0
+Mammern,Steckborn,S1,40.0,-0.04,94.1,0.2
+Monthey,Massongex,R91,35.6,-0.04,68.3,0.2
+Olten,Aarburg-Oftringen,RE24 S23 S29 SN1,77.5,-0.04,75.0,1.2
+Walterswil-Striegel,Küngoldingen,S28,36.6,-0.04,96.7,0.0
+Cadenazzo,Tenero,IR26 IR46,13.9,-0.04,,1.1
+Münsingen,Wichtrach,S1,36.3,-0.04,68.2,0.6
+Hirschthal,Schöftland Nordweg,S14,72.9,-0.04,100.0,0.0
+Neirivue,Villars-sous-Mont,S50,21.9,-0.04,96.3,0.0
+Enney,Villars-sous-Mont,S50,21.9,-0.04,91.2,0.0
+Kehlhof,Berg,S14 SN14,37.4,-0.04,100.0,0.2
+La Sarraz,Arnex,R3 R4 SN,40.3,-0.05,100.0,0.0
+Maroggia-Melano,Capolago-Riva S. Vitale,RE80 S10 S90,60.4,-0.05,85.4,0.7
+Bern,Düdingen,RE2,13.9,-0.05,,3.6
+Bremgarten Obertor,Bremgarten Isenlauf,S17,74.8,-0.05,82.4,0.0
+Fraubrunnen,Büren zum Hof,RE5 S8,39.4,-0.05,100.0,0.0
+Egnach,Arbon Seemoosriet,S7,39.9,-0.05,88.9,0.6
+Plambuit,Exergillod,R71,18.0,-0.05,95.4,0.0
+Mumpé Tujetsch,Bugnei,R45,14.0,-0.05,,1.6
+Bouveret,Les Evouettes,R91,18.8,-0.05,94.7,0.0
+Plan Morier,Les Nicolets,R71,18.0,-0.05,,0.4
+Vevey Vignerons,Hauteville,R35,41.6,-0.05,87.9,2.7
+Wil SG,Uzwil,IC1 IR13 IR55 RE13 S1 SN21,79.1,-0.05,89.2,2.3
+Aareschlucht West,Meiringen Alpbach,R71,26.7,-0.05,100.0,0.0
+Les Cases,Jor,PE30 R30,20.0,-0.05,84.6,0.4
+Biasca,Bodio TI,IR26 IR46 S10,17.4,-0.06,100.0,0.4
+Kaltenherberg,Roggwil Schmitten,S12,35.7,-0.06,92.9,0.0
+Birmensdorf ZH,Bonstetten-Wettswil,S14 S5 SN5,71.6,-0.06,86.9,0.7
+Märwil,Oppikon,S10,31.4,-0.06,100.0,0.0
+Thun,Steffisburg,S21 S41,32.7,-0.06,,0.2
+Courtételle,Courfaivre,R1 R2 RE,42.2,-0.06,92.9,0.0
+Basel SBB,Muttenz,S1 S11 S3 S33,113.4,-0.06,86.1,1.8
+La Chaux-de-Fonds,Les Hauts-Geneveys,IR66 RE6,35.7,-0.06,,0.0
+Cadenazzo,Giubiasco,IR26 IR46,13.9,-0.06,86.7,1.1
+Val-d'Illiez,En Charnet,R72,23.4,-0.06,,0.3
+Winterthur Seen,Sennhof-Kyburg,S11 S26,56.1,-0.06,100.0,0.0
+Worblaufen,Jegenstorf,RE5,15.6,-0.06,,0.0
+Krummenau,Ebnat-Kappel,S2,17.7,-0.06,,0.0
+Thun,Uetendorf Allmend,S4 S44,39.0,-0.06,94.4,0.4
+Vernayaz MC,Les Fumeaux,RR85,20.9,-0.06,77.8,0.0
+Le Lieu,Les Esserts-de-Rive,R4,19.0,-0.06,94.4,0.0
+Zetzwil,Leimbach AG,S14,66.3,-0.06,89.3,0.0
+Siebnen-Wangen,Pfäffikon SZ,IR35 S2,18.1,-0.06,,0.4
+Signau,Emmenmatt,S2,32.1,-0.06,93.0,0.5
+Lancy-Bachet,Lancy-Pont-Rouge,EXT RE33 RL1 RL2 RL3 RL4,102.2,-0.06,98.3,0.3
+Bassins,Arzier,R55,34.8,-0.07,78.4,6.1
+Wünnewil,Flamatt,S1,39.0,-0.07,100.0,0.4
+Schiers,Jenaz,RE2 RE24,13.0,-0.07,94.1,1.8
+Muhen,Muhen Nord,S14,73.5,-0.07,,0.0
+Bellinzona,Altdorf UR,IC IC2,8.4,-0.07,53.6,7.9
+Bowil,Zäziwil,S2,32.1,-0.07,90.0,0.2
+Les Fumeaux,Martigny,RR85,20.9,-0.07,93.3,0.0
+Les Nicolets,Plan Morier,R71,18.0,-0.07,97.1,0.0
+Roggwil Schmitten,Kaltenherberg,S12,35.7,-0.07,91.7,0.4
+Zürich Leimbach,Zürich Manegg,S4 SN4,72.4,-0.07,100.0,0.0
+Delémont,Courtételle,R1 R2 RE,42.2,-0.07,83.3,0.2
+Olten,Olten Hammer,S20,37.6,-0.07,92.3,0.0
+Wohlen AG,Dottikon-Dintikon,S25 S26 S42,65.9,-0.07,91.1,1.0
+Oberdorf SO,Im Holz,S21,19.4,-0.07,75.0,0.4
+La Gottaz,Prélionne,RR56,28.1,-0.07,,0.5
+Villars-Bozon,L'Isle,RR57,16.4,-0.07,80.0,8.8
+Muri AG,Wohlen AG,RE6 S25,17.4,-0.07,,1.7
+Arth-Goldau,Schwyz,IC21 IR26 IR46,17.1,-0.08,100.0,2.2
+Zell LU,Hüswil,S6,18.6,-0.08,89.3,0.0
+Frinvillier-Taubenloch,Reuchenette-Péry,R41 R42 RE4,19.7,-0.08,,0.0
+Wabern bei Bern,Bern Weissenbühl,S3 S31 S44,60.4,-0.08,90.0,0.5
+Räterschen,Winterthur Hegi,S12 S35,39.0,-0.08,95.0,0.0
+Selzach,Bettlach,S20,39.0,-0.08,100.0,0.2
+Leimbach AG,Reinach AG Mitte,S14,29.9,-0.08,7.7,0.2
+Valeyres-sous-Montagny,Essert-sous-Champvent,R12,9.3,-0.08,,0.0
+Sternen bei Teufen,Niederteufen,S21 S22,49.7,-0.08,87.2,0.2
+Basel SBB,Basel Dreispitz,S3 S31,43.0,-0.08,94.4,0.0
+Bäch SZ,Richterswil,S S8 SN8,17.0,-0.08,85.7,1.3
+Itingen,Lausen,S3,40.6,-0.08,87.5,0.0
+Courgenay,St-Ursanne,R R1 R2 RE,41.5,-0.08,,0.0
+Schöftland,Schöftland Nordweg,S14,73.5,-0.08,,0.0
+Studen BE,Busswil BE,S3,38.0,-0.08,92.0,0.0
+Utzenstorf,Aefligen,S41 S44 S46,40.3,-0.08,,0.7
+Verschiez,Plambuit,R71,18.0,-0.09,93.1,0.7
+Grenchen Nord,Biel/Bienne,IC51 IR56 RE RE56,37.2,-0.09,71.4,4.3
+Laufenburg,Stein-Säckingen,S1,19.6,-0.09,100.0,2.3
+Lausanne,Pully,R1 R2 R3 R4 SN,77.2,-0.09,92.7,1.3
+Vuarennes,Belmont-sur-Montreux,R30 R34,20.6,-0.09,90.6,0.9
+Näfels-Mollis,Netstal,S25 S6,35.1,-0.09,86.1,0.7
+Chiasso,Balerna,RE80 S S10 S40,56.9,-0.09,91.4,0.8
+Giubiasco,Cadenazzo,IR26 IR46,13.9,-0.09,,0.5
+Kölliken,Oberentfelden,S28,36.8,-0.09,87.5,0.4
+Trogen,Gfeld,S21 S22,52.2,-0.09,83.3,0.0
+Niederteufen,Sternen bei Teufen,S21 S22,49.7,-0.09,92.4,0.5
+Niederbipp,Niederbipp Industrie,S11,69.3,-0.09,79.2,0.1
+Le Noirmont,Les Breuleux-Eglise,R37,20.3,-0.09,81.1,0.7
+Turgi,Siggenthal-Würenlingen,S19 S27,41.6,-0.09,91.5,0.2
+Liebefeld,Bern Europaplatz,S6,38.0,-0.09,86.7,0.6
+Avenches,Faoug,R9 S5 SN,39.4,-0.09,87.8,0.2
+Dulliken,Däniken SO,RE6 S23 S26 SN11,39.5,-0.09,71.9,2.1
+Horgen,Wädenswil,S2,35.8,-0.09,81.0,3.1
+Uster,Nänikon-Greifensee,S14 S9 SN9,78.0,-0.09,82.1,0.6
+Domdidier,Dompierre FR,R9 S52 SN,25.4,-0.09,76.5,0.0
+Bronschhofen AMP,Bronschhofen,S10,30.7,-0.09,90.3,0.3
+Les Chevalleyres,Bois-de-Chexbres,R35,14.8,-0.09,93.6,1.9
+St. Katharinen,Feldbrunnen,S11,35.7,-0.1,,0.0
+Monthey-En Place,Collombey-Village,R72,32.0,-0.1,92.7,0.3
+Aigle-Parc Aventure,Aigle-Château,R71,18.0,-0.1,98.2,1.3
+Othmarsingen,Lenzburg,S11 S23 SN11,50.6,-0.1,69.3,3.9
+Hünenberg Zythus,Hünenberg Chämleten,S1,36.7,-0.1,100.0,0.0
+Stammheim,Ossingen,S29,29.5,-0.1,,0.0
+Zürich Altstetten,Urdorf,S14 S5 SN5,71.3,-0.1,89.6,0.5
+Schaffhausen,Zürich HB,IC,17.8,-0.1,76.7,6.4
+Arth-Goldau,Altdorf UR,IC2,8.9,-0.1,,6.0
+Ziegelbrücke,Unterterzen,IR35,19.3,-0.1,,0.4
+Mühlehorn,Murg,S17,19.7,-0.1,100.0,0.0
+Goldach,Rorschach Stadt,S2 S4 S5 SN22,57.9,-0.1,78.1,0.0
+Buchs SG,Sargans,IR13 RE13,35.0,-0.1,58.8,1.7
+Cressier NE,Cornaux NE,R13 R16,24.6,-0.1,100.0,0.0
+Zürich Triemli,Uitikon Waldegg,S10,58.0,-0.1,,0.0
+Bugnei,Mumpé Tujetsch,R45,14.1,-0.1,54.5,1.6
+Magliaso,Caslano,S60,58.3,-0.1,88.4,1.0
+Schaffhausen,Neuhausen,S S12 S24 S33 S65 S9,93.1,-0.11,89.5,0.2
+Reverolle,Chardonney-Château,RR56,28.1,-0.11,86.7,4.4
+Kreuzstrasse,Warmesberg,S24,12.7,-0.11,92.3,3.0
+Häggenschwil-Winden,Roggwil-Berg,S1 SN72,39.6,-0.11,81.6,0.2
+Zernez,S-chanf,RE3,13.0,-0.11,,1.7
+Teufenthal AG,Bleien Liebegg,S14,65.3,-0.11,93.5,0.3
+Boudry,Bevaix,R13,19.0,-0.11,100.0,0.0
+Zofingen,Sursee,IC IR15 IR26 IR27,35.8,-0.11,69.2,4.1
+Jegenstorf,Fraubrunnen,RE5,42.9,-0.11,100.0,0.3
+Les Planches (Aigle),Les Echenards,R71,18.0,-0.11,96.2,0.0
+Mittelhäusern,Niederscherli,S6,38.0,-0.11,100.0,0.0
+Bioggio,Bioggio Molinazzo,S60,58.3,-0.11,76.1,6.2
+St. Urban Ziegelei,St. Urban,S12,10.5,-0.11,,0.0
+Langwies GR,Litzirüti,R16 RE6,18.1,-0.11,85.2,3.5
+Effretikon,Kemptthal,S24 S7 SN1,39.1,-0.11,82.1,0.4
+Genève,Lancy-Pont-Rouge,RE33 RL1 RL2 RL3 RL4,97.9,-0.11,82.5,1.9
+Sins,Mühlau,S26,23.9,-0.12,88.0,0.0
+Ziegelbrücke,Schänis,S17 S6,37.9,-0.12,,0.0
+Colombier NE Allées Littorail,Colombier NE Littorail,R15,49.1,-0.12,100.0,1.2
+Sternen bei Teufen,Teufen AR Stofel,S21 S22,49.7,-0.12,89.6,0.7
+Lungern,Brünig-Hasliberg,IRLIX PE PELIX,19.0,-0.12,73.9,5.8
+Gisikon-Root,Root D4,S1,39.7,-0.12,84.8,0.6
+Langenthal,Herzogenbuchsee,IR IR17 IR35,38.0,-0.12,63.9,0.2
+Rothenburg Station,Sempach-Neuenkirch,RE24 S1 SN1,60.4,-0.12,91.7,0.1
+Luchsingen-Hätzingen,Leuggelbach,S25 S6,20.1,-0.12,,0.0
+Innertkirchen Kraftwerk (Bahn),Innertkirchen Grimseltor,R71,24.1,-0.12,,0.0
+Innertkirchen Unterwasser,Innertkirchen Grimseltor,R71,26.6,-0.12,85.7,0.0
+Bergfrieden,Dietikon Schöneggstrasse,S17,72.9,-0.12,85.1,0.4
+Oensingen,Oberbuchsiten,S20,39.0,-0.12,69.2,1.5
+Möhlin,Mumpf,S1,41.4,-0.12,87.5,0.2
+Münster VS,Geschinen,R43,15.0,-0.12,95.7,0.0
+Le Solliat-La Golisse,Le Sentier-L'Orient,R4,19.0,-0.12,61.5,0.0
+Horn,Rorschach Hafen,S7,39.9,-0.12,81.0,0.0
+Bremgarten,Bibenlos-Sonnenhof,S17,73.7,-0.12,84.6,0.1
+St-Triphon-Gare,Pont du Rhône,R72,31.6,-0.12,91.7,0.0
+Villeneuve VD,Roche VD,R1 R2 SN,33.0,-0.12,93.4,0.5
+Aigle,Roche VD,R1 R2 SN,34.3,-0.12,89.7,1.6
+Fiesch Feriendorf,Fiesch,R42 R43,25.0,-0.12,92.5,1.6
+Rudolfstetten,Rudolfstetten Hofacker,S17,72.9,-0.12,82.1,0.2
+Busswil BE,Studen BE,S3,38.7,-0.12,83.3,0.0
+Arosa,Litzirüti,R16 RE6,18.1,-0.12,,0.4
+Aareschlucht Ost (Bahn),Innertkirchen Unterwasser,R71,26.6,-0.13,,6.9
+Cornaux NE,Cressier NE,R13 R16,24.5,-0.13,94.1,0.0
+Berg,Kehlhof,S14 SN14,37.9,-0.13,87.9,0.0
+Schwarzer Bären,St. Gallen Notkersegg,S21 S22,49.9,-0.13,87.6,0.4
+Biberbrugg,Schindellegi-Feusisberg,IRVAE S13 S40,72.0,-0.13,70.4,0.0
+Jegenstorf,Urtenen,S8,73.4,-0.13,83.3,0.0
+Langwies GR,Peist,R16,17.3,-0.13,91.3,3.2
+Prélionne,La Gottaz,RR56,28.1,-0.13,96.4,1.1
+Aarburg-Oftringen,Rothrist,S23,36.8,-0.13,68.0,3.1
+Leuk,Turtmann,R91,34.6,-0.13,94.5,0.0
+Schüpfen,Suberg-Grossaffoltern,IR65 S3,39.0,-0.13,88.9,0.4
+Steckborn,Mammern,S1,41.0,-0.13,80.0,0.7
+Susch,Zernez,R15 RE3,19.0,-0.13,75.0,2.1
+Zürich Oerlikon,Opfikon,S7 SN7,39.1,-0.13,75.0,2.3
+Ipsach,Ipsach Herdi,S37,47.9,-0.13,91.7,1.9
+Lommiswil,Im Holz,S21,19.4,-0.13,95.7,0.4
+Sierre/Siders,Salgesch,R91,34.6,-0.13,90.9,0.2
+Scharnageln,Niederbipp Dorf,S11,32.9,-0.13,,0.2
+Monthey-Hôpital,Chemex,R72,24.1,-0.13,100.0,0.0
+Twann,Tüscherz,R13 R16,24.5,-0.13,76.9,0.3
+Täuffelen,Gerolfingen,S37,50.1,-0.13,,0.0
+Wimmis,Spiez,PEGPX RE8,8.4,-0.13,81.8,1.9
+Jegenstorf,Bern,RE5,45.8,-0.14,,2.3
+Jegenstorf,Worblaufen,RE5,16.1,-0.14,,0.5
+Croix-du-Nant,Les Neys,R72,24.1,-0.14,90.9,0.0
+Zürich Flughafen,Bassersdorf,S S24,38.6,-0.14,81.6,0.8
+Bern Europaplatz,Bern Weissenbühl,S3 S31 S4 S44,60.4,-0.14,88.9,0.0
+Koblenz,Koblenz Dorf,S27 S36,38.9,-0.14,,0.4
+Teufen AR Stofel,Sternen bei Teufen,S21 S22,49.7,-0.14,84.7,0.0
+Bern,Olten,EC IC IC1 IC6 IC61 IC8,57.3,-0.14,65.6,7.8
+Mumpf,Möhlin,S1,41.1,-0.14,88.6,0.7
+Pont du Rhône,St-Triphon-Gare,R72,32.0,-0.14,83.5,0.0
+Mitlödi,Ennenda,S25 S6,34.9,-0.14,,0.0
+Schwanden GL,Mitlödi,S25 S6,34.9,-0.14,,0.0
+Fleurier,Môtiers NE,EXT R21,27.8,-0.14,,0.9
+Bodio TI,Biasca,EXT IR26 IR46 S10,17.9,-0.14,93.8,0.0
+Schwendi bei Grindelwald,Grindelwald Terminal,R61,31.9,-0.14,89.6,1.4
+Horn,Steinach,RE7 S7,39.9,-0.14,82.2,0.0
+Oberkulm,Unterkulm,S14,65.3,-0.14,100.0,0.0
+Stettbach,Winterthur,S11 S12,73.3,-0.14,41.0,4.1
+Kreuzlingen Bernrain,Lengwil,S14 SN14,37.9,-0.14,78.4,0.2
+Genolier clinique/campus,Genolier Sus-Châtel,R55,32.6,-0.14,89.0,2.4
+Olten,Zofingen,IC IC21 IR26 IR27 RE24,35.8,-0.14,80.8,1.3
+Oberaach,Erlen,S10 SN30,31.9,-0.14,100.0,0.0
+Trubschachen,Escholzmatt,RE7 S6,37.4,-0.14,85.9,1.2
+Steinmaur,Schöfflisdorf-Oberweningen,S15,38.6,-0.15,89.7,0.0
+Brüttelen,Ins Dorf,S37,29.1,-0.15,62.5,0.3
+Konolfingen,Langnau i.E.,RE7,15.1,-0.15,57.1,5.1
+Oensingen,Niederbipp Industrie,S11,69.3,-0.15,,0.0
+St. Katharinen,Solothurn Sternen,S11,35.7,-0.15,,0.0
+Fontanney,Pont-de-Drapel,R70,23.7,-0.15,94.0,0.6
+Les Geneveys-sur-Coffrane,Les Hauts-Geneveys,IR66 RE6,35.4,-0.15,76.9,1.2
+Bolligen,Deisswil,S7,69.4,-0.15,93.3,0.3
+Villeneuve VD,Aigle,R1 RE33,35.4,-0.15,87.3,0.9
+Bulle,Vuadens-Sud,S50 S51,31.7,-0.15,,0.0
+Bargen BE,Aarberg,S35,18.0,-0.15,,0.0
+Lattrigen,Sutz,S37,48.6,-0.15,,0.0
+Magliaso,Magliaso Paese,S60,58.3,-0.15,84.7,6.8
+Saxon,Riddes,EXT R R91,35.1,-0.15,90.7,0.0
+Filisur,Davos Wiesen,R1 R11,15.6,-0.15,100.0,1.0
+Sargans,Buchs SG,IR13 RE13,34.9,-0.15,76.7,0.7
+Herisau,St. Gallen,IRVAE RE1 SN72,35.2,-0.16,33.3,0.6
+Roggwil Dorf,Roggwil Buchägerten,S12,35.7,-0.16,91.7,0.0
+St. Gallen,St. Gallen St. Fiden,S1 S2 S4 S5 S82 SN22,105.5,-0.16,54.9,0.9
+Steinegg,Weissbad,S23,24.7,-0.16,81.8,0.0
+Walenstadt,Flums,IR35 S17,39.0,-0.16,,0.0
+Sissach,Itingen,S3 S32 S33,44.9,-0.16,92.0,0.0
+Luzern,Sursee,IC IR IR15 IR27,34.1,-0.16,70.0,1.3
+Corbier,Pont du Rhône,R72,32.0,-0.16,88.5,0.0
+Cappella-Agnuzzo,Sorengo Laghetto,S60,58.3,-0.16,79.8,1.2
+Yverdon-les-Bains,Renens VD,IC5 IC51 REN5,34.5,-0.16,49.1,7.1
+Lenzburg,Rupperswil,S11 S23 S26 SN11,21.4,-0.16,73.9,0.4
+Wädenswil,Au ZH,S S2 S8 SN8,40.1,-0.16,75.0,0.0
+Glanzenberg,Schlieren,RE12 S11 S12 SN1 SN11,79.5,-0.16,75.0,0.0
+Verdasio,Palagnedra,R70 RE73,10.0,-0.16,93.8,8.8
+Dietikon,Zürich Altstetten,IR IR36 RE12 RE36 S19 S42,46.0,-0.16,82.8,1.8
+Bühler,Strahlholz,S21 S22,39.7,-0.16,90.9,0.2
+Oberdiessbach,Brenzikofen,S21 S41 S42,34.6,-0.16,58.5,1.6
+Fribourg/Freiburg,Fribourg/Freiburg Poya,S1,39.0,-0.16,,0.0
+Attiswil,Flumenthal,S11,35.7,-0.16,,0.2
+Hauteville,Château-d'Hauteville,R35,41.6,-0.16,92.2,1.2
+Segnas,Acla da Fontauna,R45,14.1,-0.16,,0.5
+Yverdon-les-Bains,Vuiteboeuf,R22,19.2,-0.17,,0.4
+Romanshorn,Uttwil,S1 SN71,41.3,-0.17,61.5,0.0
+Wartensee,Sandbüchel,S25,15.7,-0.17,,0.5
+Le Sentier-L'Orient,Le Solliat-La Golisse,R4,19.0,-0.17,,0.0
+Lausanne,Pully-Nord,S40 S41 SN,40.6,-0.17,86.4,0.4
+Küssnacht am Rigi,Immensee,S3,24.0,-0.17,100.0,0.9
+Jakobsbad,Gonten,S23,33.7,-0.17,89.3,0.0
+Altnau,Landschlacht,S1 SN71,41.3,-0.17,75.0,0.5
+Chardonney-Château,Reverolle,RR56,28.1,-0.17,91.2,0.3
+Les Ripes,Etagnières,RR20,64.4,-0.17,80.0,0.6
+Regensdorf-Watt,Zürich Affoltern,S21 S6 SN6,41.5,-0.17,78.4,0.0
+Riedholz,Bei den Weihern,S11,35.7,-0.17,,0.0
+Les Neys,Croix-du-Nant,R72,24.9,-0.17,80.6,0.0
+Schöfflisdorf-Oberweningen,Steinmaur,S15,37.7,-0.17,100.0,0.0
+Grindelwald,Grindelwald Terminal,R61,32.0,-0.17,,0.0
+Bergfrieden,Dietikon Stoffelbach,S17,72.9,-0.17,54.5,0.3
+Pfäffikon ZH,Fehraltorf,EXT S19 S3 SN8,46.4,-0.17,75.6,0.2
+Rudolfstetten,Reppischhof,S17,72.9,-0.17,82.2,0.0
+Meilen,Herrliberg-Feldmeilen,S16 S6 SN7,40.9,-0.17,85.7,0.0
+Aarberg,Bargen BE,S35,20.0,-0.17,,0.0
+Vufflens-la-Ville,Cossonay-Penthalaz,R1 R2 SN,40.5,-0.17,84.6,2.2
+Dagmersellen,Reiden,RE24 S29 SN1,41.4,-0.17,77.4,1.5
+Uitikon Waldegg,Zürich Triemli,S10,56.0,-0.17,,0.0
+Jakobstal,Wiesengrund,S15,39.4,-0.17,88.1,0.0
+Aigle-Château,Aigle-Parc Aventure,R71,18.0,-0.17,90.4,0.7
+Estavayer-le-Lac,Cugy FR,EXT S30,38.4,-0.18,87.4,2.7
+Olten,Luzern,EC IC IC21 IR26,18.9,-0.18,53.8,6.4
+Locarno S. Antonio,Solduno,R70,15.7,-0.18,90.0,0.5
+Martigny-Croix,Bovernier,EXT R R81,18.3,-0.18,93.1,8.5
+Regensdorf-Watt,Buchs-Dällikon,S6 SN6,38.1,-0.18,92.5,0.0
+Uetikon,Meilen,S16 S6 S7 SN7,72.6,-0.18,96.0,0.0
+Brugg AG,Wildegg,RE12,19.0,-0.18,,0.0
+Pratteln,Pratteln Salina Raurica,S1,41.4,-0.18,85.7,0.9
+Versoix,Creux-de-Genthod,R4 RL1 RL2 RL3 RL4 SN4,75.7,-0.18,80.6,0.0
+Othmarsingen,Mägenwil,S11 SN11,38.5,-0.18,72.5,0.2
+Heimberg,Oberdiessbach,S41,18.7,-0.18,,0.0
+St. Margrethen SG,Rheineck,S2 S4 S5 SN22,58.5,-0.18,78.1,0.4
+Niederbipp Dorf,Scharnageln,S11,32.9,-0.18,59.1,0.0
+Bernina Lagalb,Ospizio Bernina,R19 RE9,13.6,-0.18,77.8,1.9
+Vers-l'Eglise,Les Bovets,R71,18.0,-0.18,92.1,0.0
+Rheinfelden,Rheinfelden Augarten,S1,41.1,-0.18,92.5,0.0
+Solothurn West,Langendorf,S20 S21,29.1,-0.18,71.4,0.3
+Chiasso,Mendrisio,IC IC2 IC21 RE80,32.6,-0.18,83.8,2.3
+Cossonay-Penthalaz,La Sarraz,R3 R4 SN,33.4,-0.19,90.0,0.5
+Vufflens-la-Ville,Bussigny,R1 R2 SN,40.5,-0.19,82.4,0.8
+Jor,Les Cases,PE30 R30,20.0,-0.19,77.4,1.4
+Baar Lindenpark,Baar Neufeld,S1,63.7,-0.19,85.2,0.1
+Riddes,Saxon,R91,33.7,-0.19,83.9,0.0
+Uznach,Rapperswil SG,IRVAE S4,37.9,-0.19,58.3,0.4
+Burgistein,Seftigen,S4 S44,39.0,-0.19,85.7,0.0
+Oron,Romont FR,S41,19.7,-0.19,70.6,1.2
+Flamatt,Wünnewil,S1,39.0,-0.19,81.8,0.0
+Teufenthal AG,Unterkulm Nord,S14,66.3,-0.19,81.8,0.0
+La Presta Mines d'asphalte,Travers,R21,27.7,-0.19,,0.0
+Aarwangen Vorstadt,Hard-Mumenthal,S11,34.4,-0.19,45.5,0.5
+Bois-de-Chexbres,Fayaux,R35,14.8,-0.19,85.1,4.4
+Winterthur,Effretikon,S S11 S7 S8 SN1 SN11,74.5,-0.19,64.3,1.3
+Bühler,Steigbach,S21 S22,39.7,-0.19,,0.0
+Château-d'Hauteville,Hauteville,R35,41.6,-0.19,76.2,0.0
+Gelfingen,Baldegg,S9,27.9,-0.19,96.9,1.5
+Zürich Selnau,Zürich Giesshübel,S4 SN4,58.8,-0.19,,0.0
+Zetzwil,Gontenschwil,S14,65.3,-0.19,81.8,0.0
+Flumenthal,Riedholz,S11,35.7,-0.2,,0.0
+Wettingen,Neuenhof,RE12 S12 SN1,40.8,-0.2,78.6,0.2
+Uetendorf Allmend,Uetendorf,S4 S44,39.0,-0.2,88.0,0.0
+Belmont-sur-Montreux,Vuarennes,R30 R34,20.4,-0.2,100.0,0.0
+Le Crêt-du-Locle,La Chaux-de-Fonds Les Forges,R20 TER,43.9,-0.2,90.0,0.3
+Heerbrugg,Au SG,S2 S4 SN22,40.6,-0.2,63.6,0.0
+Sissach,Diepflingen,S9,17.1,-0.2,,0.0
+La Conversion,Bossière,S40 S41 SN,21.8,-0.2,85.0,0.0
+Les Coeudres-Est,La Sagne,R22,14.7,-0.2,54.5,1.1
+Rupperswil,Wildegg,S29 SN1,37.8,-0.2,87.2,0.0
+Murten/Morat,Muntelier-Löwenberg,S20 S21 S5 S52,58.2,-0.2,82.5,0.0
+Moos,Gasel,S6,38.0,-0.2,92.9,0.0
+Nyon,Coppet,IR90 RE RE33 REN1,43.6,-0.2,74.4,0.4
+Bern Brünnen Westside,Kerzers,IR66,18.0,-0.2,33.3,2.5
+Lyss,Suberg-Grossaffoltern,S3,38.0,-0.2,88.2,0.0
+Rümlingen,Sommerau,S9,17.8,-0.2,93.8,0.0
+Münchenstein,Basel Dreispitz,S3 S31,42.9,-0.2,76.9,0.0
+Les Sciernes,Allières,PE30 R30 S50,22.1,-0.2,73.3,0.8
+Wohlen AG,Boswil-Bünzen,S26 S42,48.1,-0.2,90.0,0.2
+Rafz,Lottstetten,S65 S9 SN65,29.6,-0.2,70.8,0.5
+Feuerthalen,Langwiesen,S1 SN3,39.6,-0.2,86.4,0.0
+Interlaken Ost,Interlaken West,IC61 IC81 ICE PEGPX RE8 RE9,38.6,-0.2,78.9,0.0
+Langenthal Gaswerk,Langenthal Industrie Nord,S12,35.7,-0.2,85.7,0.0
+Schönenwerd SO,Aarau,RE6 S23 S26 S29 SN11,40.0,-0.2,84.3,0.8
+Winterthur Wülflingen,Winterthur Töss,S41 SN41,39.7,-0.2,78.6,0.0
+Murten/Morat,Sugiez,S20,19.4,-0.21,76.9,0.4
+Solothurn,Biel/Bienne,IC IC5,15.9,-0.21,50.0,4.8
+Rikon,Kollbrunn,S11 S26,47.4,-0.21,,0.0
+Châtelard VD,Planchamp,R30 R34,20.6,-0.21,93.2,1.5
+Villars-sous-Mont,Neirivue,S50,21.9,-0.21,88.5,1.1
+St. Margrethen SG,St. Gallen,EC,8.5,-0.21,88.1,1.7
+Les Neys,Route de Morgins,R72,24.1,-0.21,87.1,0.0
+L'Asse,La Vuarpillière,R55,46.5,-0.21,85.1,0.7
+Waldibrücke,Eschenbach LU,S9 S99,32.4,-0.21,97.8,1.0
+Stansstad,Hergiswil NW,S4 S44,45.3,-0.21,,0.0
+Rümikon AG,Kaiserstuhl AG,S36,18.7,-0.21,87.5,0.0
+Wiesendangen,Rickenbach-Attikon,S24 S30 SN30,40.9,-0.21,90.5,0.0
+Unterentfelden Post,Unterentfelden Oberdorf,S14,72.9,-0.21,89.7,0.0
+Knonau,Steinhausen,S5,39.0,-0.21,92.9,0.2
+Nidau,Nidau Beunden,S37,47.9,-0.21,80.0,0.0
+Ponte Tresa,Caslano,S60,58.3,-0.21,81.2,0.7
+Sugnens,Grésaley,RR20,40.3,-0.21,90.9,0.0
+Gränichen,Gränichen Töndler,S14,72.7,-0.21,70.4,0.0
+Laupen BE,Neuenegg,S2,37.7,-0.21,,0.0
+Winterthur Wallrüti,Reutlingen,S11 S29,57.7,-0.21,77.8,0.0
+Cossonay-Penthalaz,Bussigny,R3 R4 SN,40.3,-0.22,73.8,2.1
+Leuggelbach,Luchsingen-Hätzingen,S25 S6,19.4,-0.22,,0.0
+Hüntwangen-Wil,Eglisau,S9 SN65,38.8,-0.22,78.8,0.0
+Neuhausen,Schloss Laufen am Rheinfall,S12 S33 SN3,38.6,-0.22,66.7,0.2
+Buchrain,Root D4,S1,40.6,-0.22,65.6,0.0
+Rougemont,Saanen,PE30 R30,16.6,-0.22,82.0,1.1
+La Neuveville,Twann,R13 R16,24.5,-0.22,58.8,2.5
+Meggen,Merlischachen,S3,26.0,-0.22,84.6,0.0
+Strahlholz,Zweibrücken,S21 S22,39.7,-0.22,88.9,1.0
+Arth-Goldau,Walchwil,S2,20.9,-0.22,78.6,0.7
+Gasel,Moos,S6,38.0,-0.22,81.3,0.0
+St. Gallen Schülerhaus,St. Gallen Birnbäumen,S21 S22,49.9,-0.22,86.7,0.0
+Flums,Sargans,IR35,19.3,-0.22,,0.0
+Pully-Nord,La Conversion,S40 S41 SN,40.6,-0.22,90.0,0.0
+Herisau,St. Gallen Haggen,RE1 S2 S4 S81,59.6,-0.22,53.8,0.2
+Wohlen AG,Wohlen Oberdorf,S17,40.4,-0.22,,0.0
+Hüntwangen-Wil,Rafz,S65 S9 SN65,39.6,-0.22,80.6,0.2
+Kollbrunn,Sennhof-Kyburg,S11 S26,47.4,-0.22,50.0,0.0
+Rickenbach-Attikon,Wiesendangen,S24 S30 SN30,40.1,-0.22,81.0,0.0
+Weissbad,Steinegg,S23,24.7,-0.22,,0.0
+Arbon Seemoosriet,Arbon,S7,39.9,-0.22,80.0,0.0
+Gampel-Steg,Raron,R91,34.6,-0.22,94.2,0.2
+Schinznach Bad,Holderbank AG,S29 SN1,38.1,-0.22,67.6,0.2
+Burghalden,Grüenfeld,S13,38.6,-0.22,69.2,0.0
+Walchwil,Walchwil Hörndli,S2,31.9,-0.22,76.5,0.0
+Mannenbach-Salenstein,Ermatingen,S1,40.0,-0.23,82.8,0.0
+Route de Morgins,Les Neys,R72,24.9,-0.23,80.0,0.0
+Tavanasa-Breil/Brigels,Trun,RE5 RE7,16.9,-0.23,93.3,0.0
+Kölliken,Kölliken Oberdorf,S28,36.6,-0.23,68.0,0.0
+Zuoz,S-chanf,R15 RE3,30.7,-0.23,77.8,1.2
+Coppet,Nyon,RE RE33,42.7,-0.23,73.1,0.7
+Münchenbuchsee,Schüpfen,IR65 S3 S31,44.7,-0.23,75.0,0.3
+Bütschwil,Lütisburg,S9,38.9,-0.23,83.3,0.0
+Genève-Eaux-Vives,Genève-Champel,EXT RE33 RL1 RL2 RL3 RL4,102.3,-0.23,76.7,0.1
+Busswil BE,Dotzigen,S36,23.3,-0.23,100.0,0.0
+Pfäffikon SZ,Freienbach SOB,IRVAE S40,34.9,-0.23,,0.0
+St. Gallen,Winterthur,EC IC5 RJ RJX,31.1,-0.23,75.4,3.2
+Hard-Mumenthal,Aarwangen Vorstadt,S11,34.4,-0.23,82.4,0.0
+Guntershausen,Eschlikon TG,S12 S35 SN21,40.9,-0.23,87.5,0.0
+Pieterlen,Biel/Bienne Bözingenfeld/Champ,S20,39.0,-0.23,78.4,0.2
+La Vuarpillière,L'Asse,R55,48.7,-0.23,77.7,0.2
+Worb SBB,Gümligen,S2,37.5,-0.23,73.9,1.3
+Bei den Weihern,Riedholz,S11,35.7,-0.24,76.9,0.0
+Tägerwilen Dorf,Kreuzlingen Bernrain,S14 SN14,37.9,-0.24,79.4,0.2
+Bassecourt,Courfaivre,R R1 R2 RE,41.5,-0.24,81.8,0.0
+Martigny-Croix,Martigny-Bourg,EXT R R81 R82,21.9,-0.24,88.7,0.7
+Pratteln,Muttenz,IR36 S1 S11 S3 S33,112.2,-0.24,81.2,0.9
+Planchamp,Fontanivent,R30 R34,20.6,-0.24,76.8,1.6
+Widen Heinrüti,Zufikon Hammergut,S17,73.2,-0.24,75.2,0.4
+Kerzers,Gümmenen,S S5 S52,38.9,-0.24,85.7,0.2
+Lancy-Bachet,Genève-Champel,EXT RE33 RL1 RL2 RL3 RL4,102.3,-0.24,80.3,0.4
+Ondallaz-L'Alliaz,Fayaux,R35,14.8,-0.24,,0.0
+Aarau Distelberg,Aarau Binzenhof,S14,73.6,-0.24,77.6,0.0
+Stäfa,Männedorf,S16 S20 S7 SN7,43.7,-0.24,,0.2
+Dielsdorf,Steinmaur,S15,38.8,-0.24,90.6,0.0
+Ipsach Herdi,Ipsach,S37,48.6,-0.24,50.0,0.2
+Steinerberg,Sattel,IRVAE S31,17.7,-0.24,63.6,0.4
+Zürich Altstetten,Schlieren,S11 S12 SN1 SN11,79.6,-0.24,78.2,0.9
+Aarwangen,Aarwangen Vorstadt,S11,34.4,-0.24,,0.2
+Cully,Villette VD,R1 R3 R4 SN,35.4,-0.24,85.1,0.2
+Wienacht-Tobel,Schwendi bei Heiden,S25,15.7,-0.24,66.7,2.2
+Hägendorf,Egerkingen,S20,39.0,-0.24,74.4,1.2
+Genolier,Givrins,R55,46.5,-0.24,84.9,0.9
+Düdingen,Fribourg/Freiburg,RE2 RE3,27.6,-0.24,66.7,1.1
+Seftigen,Burgistein,S4 S44,39.0,-0.24,76.6,0.0
+Trimbach,Läufelfingen,S9,16.9,-0.25,,0.9
+Le Marais,Bussy-Chardonney,RR56,28.1,-0.25,86.1,0.0
+Vevey,La Tour-de-Peilz,R1 R2 SN,40.6,-0.25,85.2,1.9
+Sennhof-Kyburg,Kollbrunn,S11 S26,45.7,-0.25,75.0,0.0
+Roggwil Dorf,Roggwil Schmitten,S12,35.7,-0.25,75.0,0.0
+Kreuzlingen Hafen,Kurzrickenbach Seepark,S1 SN71,40.5,-0.25,85.7,0.0
+Ermatingen,Mannenbach-Salenstein,S1,41.0,-0.25,69.4,0.2
+Lengwil,Siegershausen,S14 SN14,37.9,-0.25,75.4,0.2
+Le Day,Croy-Romainmôtier,R4,18.4,-0.25,,0.4
+Niederwangen,Oberwangen,S1 S2,39.0,-0.25,85.4,0.0
+Winterthur,Hettlingen,S12 S33 SN3,39.1,-0.25,,0.2
+Vögelinsegg,Schützengarten,S21 S22,49.8,-0.25,84.7,0.2
+Bern Europaplatz,Liebefeld,S6,38.0,-0.25,76.9,0.2
+Bremgarten,Bremgarten Obertor,S17,74.9,-0.25,80.5,0.1
+Thalwil,Horgen,S2,36.0,-0.25,,0.4
+Wabern bei Bern,Kehrsatz Nord,S3 S31 S4 S44,39.7,-0.25,93.1,0.0
+Herzogenbuchsee,Burgdorf,IR IR35,17.0,-0.25,,0.9
+Frenkendorf-Füllinsdorf,Pratteln,S3 S33,68.7,-0.25,77.4,0.2
+Unterkulm Nord,Teufenthal AG,S14,65.3,-0.25,77.8,0.0
+Bern,Konolfingen,RE7,17.7,-0.25,,0.8
+Langnau-Gattikon,Sihlwald,S4,14.0,-0.25,,0.0
+Egerkingen,Hägendorf,S20,39.0,-0.25,75.8,0.4
+Flumenthal,Attiswil,S11,35.7,-0.25,,0.0
+Wetzikon ZH,Uster,S15 S5,75.4,-0.25,78.6,0.5
+Lauterbrunnen,Zweilütschinen,R62,33.0,-0.25,,1.1
+Rüthi SG,Salez-Sennwald,S13 S4,19.9,-0.25,78.3,0.0
+Tuilerie,Mauraz,RR57,12.8,-0.26,,0.6
+Flendruz,Les Combes,PE30 R30,17.4,-0.26,81.0,2.4
+Bülach,Eglisau,S36,17.0,-0.26,68.8,1.5
+Kreuzlingen,Tägerwilen-Gottlieben,S1,41.0,-0.26,90.0,0.0
+Lupfig,Brugg AG,S S23 S25,36.7,-0.26,76.9,1.0
+Ins Dorf,Brüttelen,S37,30.1,-0.26,63.6,0.0
+Verdasio,Corcapolo,R70 RE73,14.3,-0.26,92.7,0.6
+Rosshäusern,Bern Riedbach,S S5 S52,20.9,-0.26,,0.0
+Sitterdorf,Bischofszell Nord,S5,39.0,-0.26,76.3,0.0
+Rennaz (Leysin),Pont-de-Drapel,R70,23.7,-0.26,65.5,0.3
+Aigle,Aigle-Place-du-Marché,R70 R71,41.7,-0.26,90.3,0.9
+Bossonnens,Remaufens,S50 S51,32.3,-0.26,70.0,0.0
+Le Crêt-du-Locle,Le Locle,R20 TER,43.2,-0.26,87.0,0.3
+Biel (Goms),Gluringen,R43,15.0,-0.26,98.1,0.0
+Wildegg,Rupperswil,S29 SN1,38.1,-0.26,86.0,0.2
+Luchsingen-Hätzingen,Diesbach-Betschwanden,S25 S6,19.4,-0.26,,0.0
+Marthalen,Andelfingen,S S12 S24 S33 SN3,39.6,-0.26,83.3,1.3
+Biberbrugg,Rothenthurm,IRVAE,15.0,-0.26,,0.0
+Münchenbuchsee,Zollikofen,S3 S31,59.4,-0.26,68.8,0.6
+Kreuzlingen Hafen,Romanshorn,RE1,16.0,-0.26,,0.0
+Konolfingen,Grosshöchstetten,S41 S42,37.9,-0.26,70.5,0.0
+Biberbrugg,Pfäffikon SZ,IRVAE,15.7,-0.26,21.4,1.0
+Bioggio,Serocca,S60,58.3,-0.26,91.8,1.4
+Siegershausen,Berg,S14 SN14,37.9,-0.26,84.0,3.1
+Courtepin,Cressier FR,S20 S21,38.9,-0.27,81.8,0.0
+Erlen,Oberaach,RE8 S10 SN30,31.6,-0.27,57.7,1.0
+Moosseedorf,Schönbühl Shoppyland,RE5 S8,72.5,-0.27,89.2,0.0
+Deitingen,Luterbach-Attisholz,S20,36.3,-0.27,80.5,0.9
+Wildegg,Brugg AG,RE12,19.0,-0.27,,0.0
+Dietikon Stoffelbach,Bergfrieden,S17,72.9,-0.27,67.6,0.0
+Glarus,Netstal,S25 S6,34.9,-0.27,78.9,0.0
+Verscio,Cavigliano,R70 RE73,17.0,-0.27,76.3,1.1
+St. Gallen Schülerhaus,St. Gallen Spisertor,S21 S22,49.9,-0.27,82.4,0.0
+Les Combes,Les Granges-Gérignoz,PE30 R30,17.4,-0.27,78.5,1.2
+Palézieux,Vauderens,S40,18.8,-0.27,72.0,0.4
+Russin,La Plaine,RL5 RL6,37.7,-0.27,70.1,0.9
+Montreux,Clarens,R1 R2 SN,40.6,-0.27,80.0,1.8
+Col-de-Soud,Roches Grises,R74,9.0,-0.27,,0.0
+Martigny-Bourg,Martigny-Croix,EXT R R81,22.2,-0.27,86.6,0.0
+Hitzkirch,Ermensee,S9,28.1,-0.27,87.3,0.0
+St. Gallen Riethüsli,St. Gallen Güterbahnhof,S21 S22,49.1,-0.27,83.7,0.5
+Reichenau-Tamins,Chur,IR38,9.2,-0.27,66.7,2.6
+Zürich Tiefenbrunnen,Zollikon,S16 S6 SN7,77.1,-0.28,77.7,0.0
+Rapperswil SG,Hurden,S40 SN5 SN8,36.4,-0.28,,0.0
+Zürich Oerlikon,Zürich Seebach,S6 SN6,36.9,-0.28,81.8,0.2
+Rapperswil SG,Kempraten,S16 S7,39.9,-0.28,,0.0
+Stettbach,Dietlikon,S3 SN1 SN6,39.6,-0.28,84.6,0.4
+Dietikon,Glanzenberg,RE12 S11 S12 SN1 SN11,79.5,-0.28,75.0,0.4
+Capolago-Riva S. Vitale,Mendrisio S. Martino,RE80 S10 S90,60.4,-0.28,86.2,0.3
+Landquart,Schiers,RE13 RE24 RE3,26.6,-0.28,38.9,2.8
+Ecublens-Rue,Châtillens,R8 R9 SN,37.3,-0.28,90.3,0.0
+Hirschberg,Sammelplatz,S20 S21 S22,40.4,-0.28,,0.0
+Mellingen Heitersberg,Mägenwil,S11 SN11,39.3,-0.28,73.6,0.0
+Zug,Baar,EXT IC2 IR IR75 RE REN7,61.6,-0.28,70.3,0.1
+Rafz,Hüntwangen-Wil,S9 SN65,38.8,-0.28,64.5,0.0
+Schwerzenbach ZH,Dübendorf,S14 S9 SN9,78.0,-0.28,70.0,0.2
+Küssnacht am Rigi,Meggen Zentrum,IRVAE S3,16.0,-0.28,,0.0
+Romanshorn,Amriswil,IC8 IC81 S10 S23 S7 SN30,70.2,-0.28,60.6,0.5
+Lommiswil,Langendorf,S20 S21,22.6,-0.28,84.8,0.0
+Lonay-Préverenges,Denges-Echandens,R8 R9 RE SN,23.1,-0.28,86.0,0.0
+Clarens,Montreux,R1 R2 SN,40.6,-0.28,81.8,1.3
+Schützengarten,Vögelinsegg,S21 S22,49.9,-0.28,83.6,0.0
+Sammelplatz,Hirschberg,S20 S21 S22,41.1,-0.28,82.8,0.6
+Villette VD,Lutry,R1 R3 R4 SN,35.4,-0.29,86.5,0.0
+Planchamp,Châtelard VD,R30 R34,20.4,-0.29,79.5,0.0
+Aarau,Lenzburg,IC IC1 IC5 IC8 IR IR35,88.3,-0.29,54.2,2.1
+Basel SBB,Basel St. Johann,TER,18.9,-0.29,90.4,1.7
+Bern,Zürich HB,IC IC1 IC8 IC81,29.1,-0.29,55.2,9.5
+Pfäffikon SZ,Siebnen-Wangen,IR35,16.8,-0.29,,0.0
+Giubiasco,Lugano,S10,36.7,-0.29,,2.4
+Ebikon,Buchrain,S1,40.6,-0.29,53.6,0.4
+Menznau,Wolhusen Weid,S6 S7,37.4,-0.29,80.6,0.0
+Selzach,Bellach,S20,39.0,-0.29,64.6,0.9
+Thun,Uttigen,S1,36.9,-0.29,,0.6
+Brienz West,Ebligen,PELIX R70,19.7,-0.29,53.8,0.4
+Solothurn Sternen,Solothurn Baseltor,S11,35.7,-0.29,,0.2
+Saanen,Rougemont,PE30 R30,17.0,-0.29,86.5,1.2
+Nidau Beunden,Ipsach,S37,47.9,-0.29,66.7,0.0
+Walchwil,Arth-Goldau,S2,20.0,-0.29,71.4,0.0
+Sargans,Bad Ragaz,IC3 IR13 IR35 S12,74.2,-0.29,65.7,0.2
+Aefligen,Utzenstorf,S41 S44,39.6,-0.29,76.9,0.2
+Pratteln,Frenkendorf-Füllinsdorf,S3 S33,69.1,-0.29,66.7,0.4
+Biglen,Grosshöchstetten,S41 S42,37.9,-0.29,75.0,0.0
+Sion,St-Léonard,EXT R R91,35.9,-0.29,86.4,3.1
+Olten,Aarau,IC IC1 IC5 IC8 IC81 IR,95.9,-0.29,56.5,1.7
+Hurden,Pfäffikon SZ,S40 SN5 SN8,36.4,-0.29,,0.2
+Oberentfelden Uerkenbrücke,Oberentfelden Engelplatz,S14,32.6,-0.3,83.3,3.2
+Bätterkinden,Schalunen,RE5 S8,38.1,-0.3,,0.0
+Romanshorn,St. Gallen,RE1,16.0,-0.3,,1.4
+Les Pléiades,Lally,R35,13.4,-0.3,,0.0
+Schwyz,Brunnen,IR26 IR46 S2 S3,58.4,-0.3,77.6,0.1
+Arbon,Arbon Seemoosriet,RE7 S7,39.9,-0.3,75.0,0.0
+Lonay-Préverenges,Morges-St-Jean,R8 R9 SN,20.2,-0.3,71.9,0.8
+Kollbrunn,Rikon,S11 S26,45.7,-0.3,54.5,0.0
+Les Hauts-Geneveys,Les Geneveys-sur-Coffrane,IR66 RE6,35.7,-0.3,,0.6
+Eschlikon TG,Guntershausen,S12 S35 SN21,40.1,-0.3,79.4,0.2
+Les Aviolats,Les Nicolets,R71,18.0,-0.3,93.1,0.0
+Echallens,Sur Roche,RR20,40.3,-0.3,85.7,0.0
+Reichenburg,Bilten,S2 S27 S8,11.1,-0.3,68.0,0.0
+Payerne,Granges-Marnand,R8 R9 SN,37.2,-0.3,81.3,0.2
+Luzern Verkehrshaus,Meggen Zentrum,IRVAE S3,39.0,-0.3,73.3,0.0
+Bischofszell Nord,Sitterdorf,S5,38.9,-0.3,75.0,0.0
+Lichtensteig,Brunnadern-Neckertal,S2 S4,37.6,-0.3,67.9,0.4
+Yverdon-les-Bains,Essert-Pittet,R1,18.3,-0.3,87.5,0.0
+Sur-le-Buis,Les Aviolats,R71,18.0,-0.3,92.1,0.0
+Buchs AG,Suhr,S14,73.7,-0.3,66.7,0.1
+Ipsach,Nidau Beunden,S37,48.6,-0.3,60.0,0.0
+Sandbüchel,Seebleiche,S25,15.7,-0.3,,0.0
+Gümligen,Worb SBB,S2,37.3,-0.3,85.7,0.4
+Les Aviolats,Sur-le-Buis,R71,18.0,-0.3,66.7,0.0
+Niederbipp Dorf,Niederbipp,S11,32.9,-0.3,45.5,0.2
+Villette VD,Cully,R1 R2 R3 R4 SN,34.4,-0.31,79.8,0.0
+Aigle,Bex,IR95 R1 R2 RE33 REN9 SN,72.3,-0.31,73.8,0.5
+Ambrì-Piotta,Faido,EXT IR26 IR46 S10,17.9,-0.31,66.7,0.9
+Horgen,Thalwil,S2,35.0,-0.31,71.4,0.0
+Opfikon,Kloten Balsberg,S7 SN7,39.1,-0.31,72.0,0.2
+Oberwangen,Niederwangen,S1 S2,40.0,-0.31,85.7,0.0
+Holzhäusern,Bannwil,S11,32.9,-0.31,40.7,0.0
+Cossonay-Penthalaz,Vufflens-la-Ville,R1 R2 SN,40.5,-0.31,72.6,0.2
+Dietlikon,Wallisellen,S19 S8 SN8,60.1,-0.31,73.0,2.1
+Remaufens,Bossonnens,S50 S51,32.3,-0.31,72.0,0.0
+St. Margrethen SG,Rorschach,IR13 RE13 RE7,39.5,-0.31,58.3,1.4
+Brugg AG,Turgi,RE12 S12 S23 S29 SN1,110.1,-0.31,77.1,1.2
+Konolfingen,Oberdiessbach,S41,18.0,-0.31,,0.0
+Reppischhof,Dietikon Stoffelbach,S17,72.9,-0.31,69.0,0.0
+Stettbach,Dübendorf,S S15 S9 SN9,40.1,-0.31,82.6,0.6
+Cormoret,Villeret,R41 RE,20.7,-0.31,87.5,0.0
+Lavin,Sagliains,R15 R4 RE4,29.1,-0.31,,0.5
+Les Nicolets,Les Aviolats,R71,18.0,-0.31,36.4,0.0
+Castrisch,Versam-Safien,RE7,12.0,-0.31,90.0,4.3
+Villeneuve VD,Montreux,IR90 R1 RE33,51.8,-0.31,72.0,0.4
+Kerzers,Galmiz,S5 S52,39.6,-0.31,100.0,0.0
+Riazzino,Gordola,RE80 S20,70.9,-0.31,75.9,0.0
+Brienz,Interlaken Ost,IRLIX PE PELIX,14.0,-0.31,,1.1
+Visp,Stalden-Saas,R41 R42,30.9,-0.32,58.1,5.7
+Zürich Binz,Zürich Friesenberg,S10,57.9,-0.32,,0.0
+Pfäffikon SZ,Hurden,S40 SN5,35.1,-0.32,64.1,0.9
+Zürich Affoltern,Regensdorf-Watt,S21 S6 SN6,40.4,-0.32,67.9,0.0
+Burgdorf,Bern,IR IR17 IR35,38.0,-0.32,63.2,2.5
+Burglauenen,Schwendi bei Grindelwald,R61,31.9,-0.32,70.8,4.4
+Mülenen,Reichenbach im Kandertal,R12 RE1 RE11,25.0,-0.32,81.1,0.0
+Escholzmatt,Trubschachen,RE7 S6,38.4,-0.32,83.3,1.5
+Montreux-Collège,Vuarennes,R30 R34,20.6,-0.32,86.7,0.0
+La Médettaz,Les Marécottes,RR85,20.9,-0.32,78.6,0.0
+Zürich HB,Zürich Stadelhofen,S S11 S12 S15 S16 S20,349.8,-0.32,69.4,0.5
+Domat/Ems,Domat/Ems Werk,IR38 R38 RE7 S S1 S2,35.1,-0.32,75.8,0.0
+Vernier,Meyrin,RL5 RL6,42.4,-0.32,83.1,0.4
+Tägerschen,Bettwiesen,S10,30.7,-0.32,75.7,0.0
+Zürich Friesenberg,Zürich Schweighof,S10,57.9,-0.32,,0.0
+Marin-Epagnier,Ins,IR66 S20 S21,31.9,-0.32,53.8,0.5
+Schloss Laufen am Rheinfall,Dachsen,S12 S33 SN3,38.6,-0.32,64.0,0.0
+Mammern,Eschenz,S1,41.0,-0.32,70.8,0.2
+St. Gallen,St. Gallen Haggen,S2 S4 S81,53.6,-0.32,41.7,0.0
+Im Holz,Lommiswil,S21,20.1,-0.32,88.0,0.0
+Baulmes,Six-Fontaines,R12 R22,28.5,-0.32,71.4,0.0
+Wiesengrund,Jakobstal,S15,39.4,-0.32,84.4,0.0
+Solothurn,Biberist RBS,RE5 S8,62.8,-0.32,,0.0
+Wildegg,Holderbank AG,S29 SN1,37.8,-0.32,75.9,0.0
+Sarnen,Sachseln,PELIX S5 S55,58.9,-0.32,72.2,0.0
+Zürich Stadelhofen,Stettbach,S S11 S12 S15 S3 S5,154.4,-0.32,86.2,0.4
+Winterthur,Wil SG,IC1 IR13 IR55 RE13 SN22,38.9,-0.32,60.0,1.3
+Lausanne,Prilly-Malley,R1 R2 R3 R4 R8 R9,82.1,-0.32,93.2,0.3
+Stein-Säckingen,Eiken,S1,22.2,-0.33,61.5,0.0
+Zweidlen,Eglisau,S36,18.7,-0.33,50.0,0.0
+Oberriet SG,Rüthi SG,S13 S4,19.9,-0.33,75.7,0.0
+Papiermühle,Ittigen bei Bern,S7,94.9,-0.33,75.0,0.0
+Sarnen,Sarnen Nord,S5 S55,41.9,-0.33,,0.0
+Jenaz,Schiers,RE2 RE24 RE3,13.7,-0.33,,0.0
+Hindelbank,Bern Wankdorf,S44,19.0,-0.33,61.5,2.4
+Zürich Altstetten,Olten,IR35,12.5,-0.33,,2.9
+Neuchâtel,Chambrelien,IR66 RE6,37.9,-0.33,53.1,1.0
+Sedrun,Bugnei,R45,14.1,-0.33,100.0,0.0
+Lutry,Villette VD,R1 R2 R3 R4 SN,34.4,-0.33,77.8,0.0
+Rothenthurm,Biberegg,IRVAE S31,19.7,-0.33,65.4,0.0
+Ballens,Ballens-Froideville,RR56,28.1,-0.34,,0.0
+Melide,Paradiso,RE80 S10 S90,59.1,-0.34,82.8,0.5
+Oberburg,Burgdorf Steinhof,S4 S41 S42 S44,60.9,-0.34,78.4,0.0
+Worb Dorf,Worbboden,S7,69.4,-0.34,,0.0
+Küssnacht am Rigi,Merlischachen,S3,22.0,-0.34,72.2,0.0
+Reinach AG,Reinach AG Mitte,S14,65.2,-0.34,,0.0
+Bern Europaplatz,Bern Bümpliz Süd,S1 S2,76.0,-0.34,82.8,0.5
+Sugiez,Muntelier-Löwenberg,S21,19.6,-0.34,75.0,0.0
+Affoltern am Albis,Hedingen,S14 S5 SN5,70.2,-0.34,52.6,0.0
+Zug Schutzengel,Zug Chollermüli,S1,65.1,-0.34,76.2,0.0
+Baden,Turgi,RE12 S12 S19 S23 S27 S29,118.1,-0.34,59.7,0.6
+Gordola,Riazzino,RE RE80 RE84 S20,72.9,-0.34,65.9,0.0
+Solothurn,Grenchen Süd,IC5 IR55 RE55,19.2,-0.34,85.0,0.8
+Wangen bei Olten,Olten Hammer,S20,38.6,-0.34,63.6,0.4
+Bulle,La Tour-de-Trême,RE2 RE3,35.6,-0.34,79.2,0.0
+Niederwald,Fürgangen-Bellwald Talstation,R43,15.0,-0.34,91.7,0.0
+Rotkreuz,Gisikon-Root,IR70 REN7 S1,41.3,-0.34,67.5,0.0
+Birmensdorf ZH,Urdorf Weihermatt,S14 S5 SN5,69.9,-0.34,75.6,0.0
+Châtillens,Palézieux-Village,R8 R9 SN,37.3,-0.34,76.7,0.0
+Zweibrücken,Strahlholz,S21 S22,38.5,-0.34,,0.4
+Zug Chollermüli,Zug Schutzengel,S1,65.1,-0.34,74.5,0.0
+Union-Prilly,Prilly-Chasseur,RR20,63.1,-0.35,,0.0
+Buchs-Dällikon,Regensdorf-Watt,S6 SN6,39.1,-0.35,73.6,0.2
+Grenchen Süd,Biel/Bienne,IC5 IR55 RE55,19.2,-0.35,81.3,5.5
+Lütisburg,Bütschwil,S9,37.9,-0.35,47.1,0.2
+Eiken,Stein-Säckingen,S1,22.2,-0.35,63.6,0.7
+Winterthur Grüze,Winterthur Hegi,S12 S35 SN21,40.9,-0.35,66.1,0.0
+Aarau Distelberg,Unterentfelden Post,S14,72.9,-0.35,72.2,0.0
+Rümlang,Glattbrugg,S15 S9 SN9,76.5,-0.35,75.9,0.0
+Bern Brünnen Westside,Bern Riedbach,S5 S52,20.7,-0.35,,0.0
+St. Gallen Notkersegg,St. Gallen Birnbäumen,S21 S22,49.9,-0.35,73.3,0.2
+Eschenz,Mammern,S1,40.0,-0.35,66.7,0.2
+Aarau,Schönenwerd SO,S23 S26 S29 SN11,40.1,-0.35,65.4,0.2
+Renens VD,Bussigny,R1 R2 R3 R4 SN,80.7,-0.36,77.6,0.4
+Belmont-sur-Montreux,Châtelard VD,R30 R34,20.6,-0.36,73.0,11.3
+Raron,Gampel-Steg,R91,33.9,-0.36,84.6,0.0
+Seon,Hallwil,S9,29.1,-0.36,70.3,0.0
+Malters,Luzern,RE7,17.6,-0.36,59.0,3.8
+Belp,Bern,S4 S44,34.9,-0.36,54.2,1.5
+Le Sentier-L'Orient,Chez-le-Maître-Ecoles,R4,19.0,-0.36,70.7,0.0
+Montreux,Villeneuve VD,IR90 IR95 R1 RE33,52.4,-0.36,83.0,0.3
+Burgdorf,Herzogenbuchsee,IR35,19.4,-0.36,52.4,0.0
+Kempraten,Feldbach,S16 S7,39.9,-0.36,,0.0
+Kempten,Wetzikon ZH,S3,38.4,-0.36,75.6,0.8
+Moreillon,Palézieux,S40 S41 SN,21.9,-0.36,85.7,0.0
+Prélionne,Chigny,RR56,28.1,-0.36,50.0,0.3
+Solothurn West,Solothurn Allmend,S20,39.0,-0.36,70.6,0.2
+Les Chevalleyres,Tusinge,R35,18.9,-0.36,86.7,0.9
+Aarau,Rupperswil,S11 S23 S26 S29 SN1 SN11,60.9,-0.36,55.1,1.1
+Küsnacht ZH,Erlenbach ZH,S16 S6 SN7,72.1,-0.36,86.8,0.2
+Urnäsch,Jakobsbad,S23,33.7,-0.36,68.5,0.3
+Ballens-Froideville,Ballens,RR56,28.1,-0.36,78.8,0.3
+Thalwil,Rüschlikon,S S24 S8 SN8,77.1,-0.36,68.1,0.0
+Neuchâtel,Marin-Epagnier,IR66 S21,16.6,-0.36,,1.3
+Steffisburg,Lädeli,S21 S41 S42,52.6,-0.36,50.0,0.0
+Basel Dreispitz,Münchenstein,S3 S31,43.0,-0.36,79.2,0.0
+Richterswil,Bäch SZ,S8 SN8,17.0,-0.36,75.6,0.0
+Märstetten,Müllheim-Wigoltingen,S24 S30 SN30,40.1,-0.36,70.8,0.0
+Steffisburg,Thun,S21 S41,31.7,-0.36,,0.2
+Verschiez,Aigle-Parc Aventure,R71,18.0,-0.36,94.5,0.0
+Zofingen,Brittnau-Wikon,RE24 S29 SN1,23.6,-0.37,78.0,1.1
+Grellingen,Zwingen,S3 S31,43.0,-0.37,63.6,0.7
+La Chaux-d'Abel,La Ferrière,R36,20.4,-0.37,91.4,0.0
+Châtelard VD,Belmont-sur-Montreux,R30 R34,20.4,-0.37,69.8,2.2
+Bottighofen,Münsterlingen-Scherzingen,S1 SN71,40.5,-0.37,84.0,0.0
+St. Gallen Birnbäumen,St. Gallen Notkersegg,S21 S22,49.9,-0.37,82.2,0.0
+Zürich Stadelhofen,Zürich Tiefenbrunnen,S16 S6 SN7,78.9,-0.37,80.9,0.0
+Lüscherz,Hagneck,S37,31.2,-0.37,63.6,0.5
+Reckingen VS,Gluringen,R43,15.0,-0.37,88.1,1.2
+Hettlingen,Winterthur,S12 S33 SN3,38.8,-0.37,55.0,1.5
+Bern,Jegenstorf,RE5,45.0,-0.37,,1.0
+St-Maurice,Evionnaz,R91,33.4,-0.37,74.5,2.2
+Kaufdorf,Toffen,S4 S44,37.4,-0.37,78.3,0.0
+Sins,Oberrüti,S26,36.6,-0.38,60.3,0.0
+Arth-Goldau,Luzern,EC IC21 IR26,18.0,-0.38,45.0,5.2
+Mendrisio S. Martino,Capolago-Riva S. Vitale,RE80 S10 S90,59.0,-0.38,86.0,0.0
+Flamatt,Bern,IR15 RE2 S1,15.6,-0.38,83.3,2.9
+Boncourt,Buix,R1 R11 RE,37.4,-0.38,70.0,0.0
+Baden,Zürich HB,IC5 IR16 IR36,38.9,-0.38,45.5,4.6
+Martigny-Bourg,Martigny,R81 R82,9.4,-0.38,90.5,2.7
+Bleien Liebegg,Gränichen Oberdorf,S14,72.7,-0.38,66.7,0.0
+Dübendorf,Schwerzenbach ZH,S S14 S9 SN9,78.9,-0.38,83.8,0.1
+Meyrin,Vernier,RL5 TER,44.3,-0.38,75.9,0.3
+Villy,St-Triphon-Gare,R72,31.6,-0.38,69.0,0.0
+Reichenburg,Schübelbach-Buttikon,S S2 S27 S8,11.8,-0.38,81.8,0.0
+Serocca,Bioggio,S60,58.3,-0.38,63.6,2.8
+Zürich HB,Wädenswil,IC3 IR35 S25,17.1,-0.38,52.6,4.5
+Einsiedeln,Biberbrugg,S13 S40,72.0,-0.38,,0.5
+Kemptthal,Winterthur,S24 S7 SN1,39.1,-0.38,59.0,0.2
+Wichtrach,Kiesen,S1,36.9,-0.38,61.0,0.0
+Burgdorf Buchmatt,Kirchberg-Alchenflüh,S41 S44,39.6,-0.38,70.0,0.2
+Morges,Allaman,RE33 REN1,41.3,-0.38,76.9,1.2
+Reichenau-Tamins,Versam-Safien,RE7,12.7,-0.38,64.4,5.3
+Cheseaux,Bel-Air LEB,RR20,63.3,-0.38,74.1,0.2
+Le Châtelard-Frontière,Le Châtelard VS,RR85,18.6,-0.38,,0.0
+Fribourg/Freiburg,Givisiez,S20 S21 S30,70.5,-0.39,65.2,0.3
+Seebleiche,Sandbüchel,S25,15.7,-0.39,60.0,0.0
+Clarens,Burier,R1 R2 SN,40.6,-0.39,73.2,0.0
+Oberentfelden,Kölliken,S28,36.6,-0.39,69.0,0.0
+Palézieux,Puidoux,R7 R8 R9 S40,72.2,-0.39,60.5,0.7
+Zürich Seebach,Zürich Affoltern,S6 SN6,36.9,-0.39,75.0,0.8
+Herrliberg-Feldmeilen,Meilen,S16 S6 SN7,40.1,-0.39,77.1,0.0
+Rietheim,Koblenz Dorf,EXT S27 S36,37.9,-0.39,91.3,0.8
+Vers-l'Eglise,Plan Morier,R71,18.0,-0.39,,0.0
+Zürich HB,Zürich Flughafen,EC IC5 IC8 IC81 IR75 RE,65.4,-0.39,73.4,1.9
+Matzingen,Weberei Matzingen,S15,39.4,-0.39,77.8,0.0
+Biel/Bienne,Grenchen Nord,IC51 IR56 RE RE56,37.3,-0.39,81.6,4.6
+Unterentfelden Oberdorf,Oberentfelden Uerkenbrücke,S14,72.9,-0.39,65.4,0.0
+Ipsach Herdi,Sutz,S37,47.9,-0.39,39.3,0.2
+Weinfelden,Frauenfeld,AG IC8 IC81 IR75 RE75 S23,38.4,-0.39,70.6,0.6
+Steinach,Arbon,RE7 S7,39.9,-0.39,67.2,0.0
+Prilly-Malley,Lausanne,R1 R2 R3 R4 R8 R9,82.1,-0.39,75.9,1.7
+Ardon,Châteauneuf-Conthey,EXT R R91,32.1,-0.39,81.3,1.4
+Visp,Eyholz,EXT R42 R43,36.9,-0.39,92.7,0.2
+Zürich Altstetten,Dietikon,IR36 RE RE36 S19 S42,44.3,-0.39,64.6,1.9
+Biel/Bienne,Frinvillier-Taubenloch,R41 R42 RE4,19.7,-0.4,81.8,0.0
+Bern,Worblaufen,S7 S8,132.1,-0.4,94.1,0.2
+Lally,Ondallaz-L'Alliaz,R35,14.8,-0.4,60.0,0.0
+Brig,Visp,EC IC IC6 IC8 ICE IR,96.6,-0.4,85.5,0.4
+Winterthur,Winterthur Grüze,S11 S12 S26 S35 SN21,97.7,-0.4,45.8,1.2
+Walenstadt,Unterterzen,IR35 S17,38.7,-0.4,84.6,0.0
+Sursee,Sempach-Neuenkirch,RE24,19.7,-0.4,78.6,0.4
+Vuiteboeuf,Essert-sous-Champvent,R12,8.3,-0.4,,0.0
+Niederscherli,Gasel,S6,38.0,-0.4,84.6,0.0
+Kaiseraugst,Pratteln Salina Raurica,S1,41.1,-0.4,70.5,0.0
+Sorengo Laghetto,Sorengo,S60,58.3,-0.4,82.2,2.4
+Burier,Clarens,R1 R2 SN,40.6,-0.4,76.2,0.2
+Neuchâtel,St-Blaise CFF,R13 R16,24.5,-0.4,76.9,0.6
+Kirchberg-Alchenflüh,Aefligen,S41 S44,39.6,-0.4,43.5,0.0
+Turtmann,Gampel-Steg,R91,34.6,-0.41,87.5,0.0
+Huttwil,Zell LU,S7,12.1,-0.41,68.8,0.6
+Niederbipp,Wangen an der Aare,S20,36.3,-0.41,65.9,0.0
+Aigle,Martigny,IR IR95,16.2,-0.41,83.3,1.5
+St-Maurice,Martigny,IR90 IR95 RE33 REN9,37.1,-0.41,65.7,2.9
+Bülach,Niederglatt ZH,S9 SN9,39.7,-0.41,50.0,0.4
+Chernex,Fontanivent,PE30 R30 R34,34.1,-0.41,50.0,0.0
+Muhen,Mittelmuhen,S14,72.9,-0.41,64.0,0.0
+Mies,Pont-Céard,R4 RL1 RL2 RL3 RL4 SN4,75.6,-0.41,80.0,0.0
+St-Triphon-Gare,Villy,R72,32.0,-0.41,67.7,0.0
+Plan Morier,Vers-l'Eglise,R71,18.0,-0.41,87.5,0.0
+Gampel-Steg,Turtmann,R91,33.9,-0.41,68.4,0.0
+Frauenfeld,Winterthur,AG IC8 IC81 IR75 RE75 S23,38.4,-0.41,60.7,1.4
+Bettwiesen,Tägerschen,S10,31.4,-0.41,53.1,0.0
+Hindelbank,Schönbühl SBB,S4 S46,20.6,-0.41,,0.0
+Oberwinterthur,Winterthur Wallrüti,S11 S29,57.7,-0.41,60.0,0.0
+Aigle,Ollon VD,R72,31.6,-0.41,,0.2
+Olten,Dulliken,RE6 S23 S26 SN11,39.5,-0.41,71.0,0.2
+Auvernier,Neuchâtel-Serrières,R R13 R21 TER,46.7,-0.41,84.3,0.2
+Räterschen,Schottikon,S12 S35 SN21,40.9,-0.41,65.7,0.2
+Grenchen Nord,Moutier,IC51 IR56 RE RE56,37.3,-0.42,58.0,0.2
+La Plaine,Russin,RL5 TER,38.0,-0.42,81.6,0.4
+Cully,Epesses,R1 R2 R3 R4 SN,22.0,-0.42,80.0,0.0
+Zürich Schweighof,Zürich Friesenberg,S10,55.9,-0.42,,0.0
+Schübelbach-Buttikon,Reichenburg,S2 S25 S27 S8,16.9,-0.42,75.0,0.0
+Champ-du-Moulin,Bôle,R21 TER,27.7,-0.42,72.7,0.0
+Bad Ragaz,Maienfeld,IC3 IR13 IR35 S12,74.2,-0.42,89.1,0.0
+Oberentfelden Engelplatz,Muhen,S14,40.4,-0.42,15.6,0.4
+Lenzburg,Zürich HB,IC1 IC5 IC8 IR37 RE37,32.6,-0.42,59.4,4.2
+Zürich Oerlikon,Zürich Flughafen,IC1 IR IR13 IR36 IR55 IRN1,167.7,-0.42,45.5,2.2
+Crémines,Corcelles BE,S21,17.9,-0.42,45.5,0.0
+St. Gallen St. Fiden,Mörschwil,S2 S4 SN22,39.9,-0.42,68.8,0.0
+Nebikon,Wauwil,RE24 S29,42.0,-0.42,79.3,0.8
+St. Gallen,Romanshorn,RE1,16.0,-0.42,18.2,0.0
+Kaufdorf,Thurnen,S4 S44,37.4,-0.42,72.5,0.0
+La Tour-de-Peilz,Vevey,R1 R2 SN,40.6,-0.42,73.5,0.0
+Reiden,Zofingen,RE24,18.9,-0.42,80.0,0.8
+Pfäffikon ZH,Kempten,S3,38.4,-0.42,75.0,0.2
+Pont-Céard,Mies,RL1 RL2 RL3 RL4 TER,76.8,-0.43,66.7,0.2
+Burier,La Tour-de-Peilz,R1 R2 SN,40.6,-0.43,71.1,0.0
+Cavigliano,Verscio,R70 RE73,17.0,-0.43,89.6,0.0
+St. Gallen,Gossau SG,EXT IC IC1 IR13 IR55,37.9,-0.43,70.8,0.2
+Lyss,Bern,IR65,34.3,-0.43,54.5,2.1
+Zürich Binz,Zürich Selnau,S10,55.9,-0.43,,0.0
+Rapperswil SG,Uznach,IRVAE S4,36.9,-0.43,,0.4
+Boll-Utzigen,Vechigen,S7,69.4,-0.43,37.2,0.3
+Trun,Rabius-Surrein,RE5 RE7,16.9,-0.43,100.0,0.5
+Schönbühl Shoppyland,Moosseedorf,S8,73.4,-0.43,78.9,0.0
+Mauraz,Tuilerie,RR57,12.8,-0.43,77.2,0.9
+Vuarennes,Montreux-Collège,R30 R34,20.4,-0.43,79.6,0.4
+Glattbrugg,Zürich Oerlikon,S15 S3 S9 SN9,81.5,-0.43,68.1,0.3
+Glattbrugg,Rümlang,S15 S9 SN9,76.0,-0.43,75.8,0.0
+Noiraigue,Travers,EXT R21,27.1,-0.43,70.8,0.0
+Neuchâtel,Ins,IR66,16.3,-0.43,,1.3
+Langenthal Gaswerk,Hard-Mumenthal,S11,34.4,-0.43,80.0,0.0
+Le Boéchet,Le Creux-des-Biches,R36,20.8,-0.43,85.2,0.0
+Vernand-Camarès,Romanel-sur-Lausanne,RR20,63.3,-0.43,68.8,2.5
+Langendorf,Lommiswil,S20 S21,22.6,-0.43,58.3,0.0
+Montreux,Territet,R1 R2 SN,20.9,-0.43,82.9,0.0
+Sutz,Ipsach Herdi,S37,48.6,-0.43,,1.0
+Tägertschi,Konolfingen,S2,38.0,-0.43,73.2,0.4
+Däniken SO,Schönenwerd SO,RE6 S23 S26 S29 SN11,40.0,-0.43,51.6,0.0
+Langenthal,Roggwil-Wynau,S23,37.9,-0.43,72.7,1.0
+Hasle-Rüegsau,Walkringen,S42,16.4,-0.43,,0.0
+Knonau,Mettmenstetten,S5 SN5,39.1,-0.43,50.0,0.0
+Sevelen,Buchs SG,S4,20.0,-0.43,50.0,0.0
+Wettingen,Baden,RE12 S12 S19 S27 S6 SN1,95.7,-0.44,70.0,0.5
+Salez-Sennwald,Rüthi SG,S4,20.0,-0.44,,0.0
+Sargans,Zürich HB,IC IC3 ICE,29.6,-0.44,16.7,6.3
+Berlingen,Mannenbach-Salenstein,S1,40.0,-0.44,61.4,0.0
+Weinfelden,Kehlhof,S14 SN14,37.4,-0.44,88.9,0.4
+Wienacht-Tobel,Wartensee,S25,15.7,-0.44,,0.0
+Rossinière,La Tine,PE30 R30,16.6,-0.44,63.6,1.3
+Sembrancher,Le Châble VS,R R81,7.9,-0.44,93.9,4.9
+Muntelier-Löwenberg,Murten/Morat,S21 S5 S52,59.2,-0.44,90.3,0.5
+Boudry,Colombier NE,R13,18.9,-0.44,73.1,0.0
+Altstätten SG,Heerbrugg,IR13 RE13,34.9,-0.44,69.0,0.7
+Horw,Hergiswil Matt,S4 S5,79.0,-0.44,,0.0
+Renens VD,Genève,IC IC1 IR IR90 TGV,31.1,-0.44,47.2,7.6
+Genolier clinique/campus,Le Muids,R55,34.8,-0.44,66.7,0.6
+Zollikon,Küsnacht Goldbach,S16 S6 SN7,77.1,-0.44,70.9,0.0
+Bern Riedbach,Rosshäusern,S5 S52,20.7,-0.44,,0.0
+Rhäzüns,Bonaduz,PEBEX RE38 RE8 S S1 S2,48.3,-0.44,35.9,0.0
+Sonzier,Chernex,PE30 R30 R34,24.5,-0.44,64.7,1.6
+St. Gallen Spisertor,St. Gallen Schülerhaus,S21 S22,49.9,-0.44,72.2,0.2
+Roggwil Buchägerten,St. Urban,S12,44.2,-0.44,61.9,0.0
+Seon,Seon Nord,S9,28.6,-0.44,67.3,0.0
+Muntelier-Löwenberg,Galmiz,S5 S52,39.6,-0.44,75.0,0.0
+St. Urban,Roggwil Dorf,S12,16.4,-0.44,,0.0
+Chur,Landquart,IC IC3 ICE IR13 IR35 S12,103.1,-0.44,45.5,0.4
+Chamby,Sonzier,PE30 R30 R34,24.5,-0.45,64.4,0.7
+Küsnacht Goldbach,Zollikon,S16 S6 SN7,73.8,-0.45,67.6,0.0
+Ebikon,Luzern,IR70 REN7 S1,40.6,-0.45,65.0,2.2
+Herisau,Gossau SG,S23,33.9,-0.45,,0.0
+La Cibourg,La Ferrière,R36,20.4,-0.45,62.5,12.1
+Paradiso,Melide,RE80 S10 S90,60.5,-0.45,67.2,0.0
+Olten,Trimbach,S9,16.1,-0.45,,0.0
+Au ZH,Horgen,S S2 S8 SN8,40.1,-0.45,66.7,0.4
+Granges-Marnand,Henniez,R9 SN,20.2,-0.45,73.4,0.0
+Martigny,Martigny-Expo,EXT R R81,28.7,-0.45,99.5,3.3
+Luzern,Ebikon,IR IR70 REN7 S1,41.9,-0.45,34.8,1.4
+Biel Mett,Biel/Bienne Bözingenfeld/Champ,S20,39.0,-0.45,65.6,0.8
+Düdingen,Fribourg/Freiburg Poya,S1,39.0,-0.45,66.7,0.0
+Evionnaz,Vernayaz,R91,33.4,-0.45,70.6,0.0
+Wildegg,Aarau,RE12,19.0,-0.45,,0.8
+Oppikon,Bussnang,S10,31.4,-0.45,63.6,0.2
+Sonceboz-Sombeval,Corgémont,R41 RE,20.7,-0.46,,1.4
+Biberist Ost,Gerlafingen,S41 S44,38.8,-0.46,,0.0
+Stettbach,Zürich Stadelhofen,EXT S11 S12 S15 S3 S5,153.0,-0.46,53.2,0.8
+Sihlau,Adliswil,S4 SN4,65.5,-0.46,,0.0
+Kempten,Pfäffikon ZH,EXT S3,37.6,-0.46,56.0,0.0
+Meilen,Uetikon,S16 S6 S7 SN7,72.9,-0.46,82.7,0.0
+Kaiserstuhl OW,Lungern,IRLIX PE PELIX,19.0,-0.46,83.3,0.4
+Langendorf,Solothurn West,S20 S21,29.1,-0.46,46.2,0.8
+Givisiez,Belfaux-Village,S20 S21,38.9,-0.46,27.3,0.0
+La Cour,En Charnet,R72,24.1,-0.46,25.0,0.0
+Bavois,Eclépens,R1 R2 SN,34.6,-0.46,80.0,0.7
+Kaiseraugst,Rheinfelden Augarten,S1,41.4,-0.46,66.7,0.0
+Trélex,Givrins,R55,48.7,-0.46,76.1,0.2
+Winterthur,Oberwinterthur,S11 S24 S29 S30 SN1 SN30,98.9,-0.46,63.4,0.7
+Lalden,Eggerberg,RE1,7.3,-0.46,64.7,0.0
+Chur,Chur West,IR38 R38 RE7 S1 S2,34.4,-0.46,57.1,0.9
+Delémont,Moutier,IC51 IR56 RE RE56,37.2,-0.47,81.8,1.4
+Olten Hammer,Wangen bei Olten,S20,37.6,-0.47,68.8,0.8
+Cottens FR,Chénens,S40 S41,33.7,-0.47,77.8,0.5
+Dieni,Rueras,R45,14.1,-0.47,,0.0
+Schmerikon,Uznach,S17 S4 S6,39.1,-0.47,48.5,0.0
+Lausanne-Flon,Lausanne-Chauderon,RR20,63.1,-0.47,,0.0
+Männedorf,Uetikon,S16 S7 SN7,40.9,-0.47,50.0,0.0
+Brienzwiler,Brienz,PELIX R70,19.7,-0.47,,5.2
+Riddes,Chamoson-St-Pierre-de-Clages,EXT R R91,32.1,-0.47,75.9,0.3
+Dübendorf,Wallisellen,S14,39.0,-0.47,73.3,0.2
+Avenches,Domdidier,R9 S52 SN,25.5,-0.47,61.5,0.0
+Köniz,Liebefeld,S6,38.0,-0.47,52.8,0.0
+St. Peter-Molinis,Lüen-Castiel,R16,17.3,-0.47,73.8,3.0
+En Charnet,La Cour,R72,23.4,-0.47,70.0,0.0
+Uetikon,Männedorf,S16 S7 SN7,41.1,-0.47,76.1,0.2
+Kandersteg,Frutigen,RE1 RE11,17.3,-0.47,,0.0
+Stalden i.E.,Oberdiessbach,S21 S41 S42,34.6,-0.47,45.9,0.0
+Palézieux,Moreillon,S40 S41 SN,21.5,-0.47,78.9,0.0
+La Faverge,Les Bovets,R71,18.0,-0.47,,0.0
+Mies,Tannay,RL1 RL2 RL3 RL4 TER,76.6,-0.47,62.2,0.0
+Brugg AG,Schinznach Bad,S29 SN1,38.1,-0.47,58.8,0.2
+Hüttlingen-Mettendorf,Müllheim-Wigoltingen,S24 S30 SN30,40.9,-0.47,62.1,0.0
+Les Granges-Gérignoz,Château-d'Oex La Palaz,PE30 R30,17.4,-0.48,71.4,0.6
+Neuchâtel Champ-Bougin,Neuchâtel Port-de-Serrières,R15,48.8,-0.48,76.5,0.5
+Wichtrach,Münsingen,S1,36.4,-0.48,81.8,0.2
+Hinwil,Wetzikon ZH,S14 S3,38.9,-0.48,,0.2
+Samstagern,Schindellegi-Feusisberg,IRVAE S13 S40,72.7,-0.48,42.1,0.0
+Thörishaus Dorf,Thörishaus Station,S1 S2,40.0,-0.48,90.0,0.0
+Hagneck,Lüscherz,S37,29.1,-0.48,75.0,0.6
+Mörschwil,St. Gallen St. Fiden,S2 S4 SN22,40.3,-0.48,58.8,0.2
+Zollikofen,Bern Wankdorf,S3 S31 S4,79.3,-0.48,65.6,1.3
+Rothenburg Station,Emmenbrücke,RE24,16.1,-0.48,83.3,0.0
+S-chanf,Zuoz,R15 RE3,31.5,-0.48,66.0,1.0
+Grandvaux,La Conversion,S40,18.8,-0.48,66.7,0.0
+Palagnedra,Verdasio,R70,10.0,-0.48,77.3,0.0
+Effretikon,Winterthur,S S11 S12 S7 S8 SN1,70.4,-0.48,60.8,1.4
+Entlebuch,Schüpfheim,RE7,17.9,-0.48,73.5,0.0
+Urdorf,Urdorf Weihermatt,S14 S5 SN5,71.2,-0.48,77.9,0.0
+Oberbuchsiten,Egerkingen,S20,39.0,-0.48,52.5,0.0
+Suhr,Gränichen Töndler,S14,73.7,-0.48,,0.0
+Yens,Bussy-Chardonney,RR56,28.1,-0.49,73.0,0.3
+Vevey,Cully,R1 R2 R3,55.7,-0.49,78.9,2.3
+Konolfingen,Bern,RE7,16.9,-0.49,52.9,5.0
+Urdorf Weihermatt,Urdorf,S14 S5 SN5,69.9,-0.49,61.5,0.0
+Siselen-Finsterhennen,Brüttelen,S37,29.1,-0.49,64.3,0.0
+Bern Brünnen Westside,Bern Bümpliz Nord,S S5 S52,38.9,-0.49,81.8,0.0
+Alter Zoll,Warmesberg,S24,12.7,-0.49,,0.0
+Grenchen Süd,Lengnau BE,S20,39.0,-0.49,76.5,0.2
+Tecknau,Olten,S3,40.3,-0.49,50.0,0.6
+Schüpfheim,Entlebuch,RE7,16.9,-0.49,75.0,0.0
+Grünenmatt,Sumiswald-Grünen,S44 S45,36.7,-0.49,92.9,0.0
+Chénens,Cottens FR,RE3 S40 S41 SN,34.0,-0.49,73.5,0.5
+Ziegelbrücke,Mühlehorn,S17,19.7,-0.49,56.3,0.0
+Oberbuchsiten,Oensingen,S20,39.0,-0.49,69.0,0.4
+Ecublens-Rue,Moudon,R8 R9 SN,36.3,-0.49,60.7,0.0
+Oensingen,Niederbipp,S20,36.3,-0.49,68.2,0.2
+Territet,Veytaux-Chillon,R1 R2 SN,20.9,-0.49,77.1,0.4
+Stabio,Mendrisio,S40 S50,32.6,-0.49,77.5,0.8
+Tiefencastel,Thusis,IR38 PEBEX RE38,16.2,-0.49,57.1,0.5
+Aareschlucht West,Aareschlucht Ost (Bahn),R71,26.6,-0.5,58.3,0.0
+Roche VD,Villeneuve VD,R1 R2 SN,34.3,-0.5,71.8,0.0
+Neuchâtel Serrières Ruau,Neuchâtel Port-de-Serrières,R15,49.0,-0.5,58.5,0.3
+Matten b. Interlaken,Wilderswil,R61 R62,71.8,-0.5,82.1,0.1
+Alpnachstad,Alpnach Dorf,S5,39.0,-0.5,60.0,0.0
+Sargans,Sevelen,S4,20.0,-0.5,,0.7
+Les Bovets,La Faverge,R71,18.0,-0.5,87.2,0.0
+Enney,Gruyères,S50,21.9,-0.5,65.1,0.0
+Flüelen,Brunnen,EXT IR26 IR46,16.5,-0.5,61.1,0.6
+Intragna,Cavigliano,R70 RE73,17.0,-0.5,86.4,0.0
+Unterkulm,Unterkulm Nord,S14,65.3,-0.5,73.3,0.0
+Colombier NE,Auvernier,R13,18.9,-0.5,68.2,0.0
+Rorschach Hafen,Horn,RE7 S7,39.9,-0.5,51.5,0.0
+Vernier,Genève,RL5 TER,44.3,-0.5,69.5,2.7
+Neyruz FR,Cottens FR,S40 S41,33.7,-0.5,76.7,0.0
+Wynigen,Burgdorf,IR IR17 IR35,21.0,-0.5,,0.0
+Wallisellen,Dübendorf,S14,38.8,-0.5,65.3,0.4
+Henniez,Lucens,R9 SN,20.2,-0.5,60.0,0.0
+Reuchenette-Péry,La Heutte,R41 R42 RE4,19.7,-0.5,80.0,0.0
+Prilly-Chasseur,Cery-Fleur-de-Lys,RR20,63.1,-0.5,45.5,0.0
+Zürich HB,Zürich Altstetten,IR35 IR36 RE RE36 S11 S12,95.5,-0.5,64.4,1.2
+Lützelflüh-Goldbach,Ramsei,S4 S44,38.9,-0.5,66.7,0.0
+Brittnau-Wikon,Zofingen,RE24 S29 SN1,22.6,-0.5,72.7,0.4
+Bannwil,Holzhäusern,S11,32.9,-0.5,33.3,0.0
+Schüpfheim,Escholzmatt,RE7 S6,38.4,-0.5,79.4,3.4
+Epesses,Cully,R1 R2 R3 R4 SN,21.9,-0.51,66.7,0.4
+Ins,Sugiez,S20 S21,37.7,-0.51,55.6,0.0
+Dinhard,Thalheim-Altikon,S29,29.9,-0.51,,0.0
+Effretikon,Bassersdorf,S S24 S7,78.7,-0.51,68.3,0.8
+Rabius-Surrein,Trun,R7 RE7,16.9,-0.51,,0.0
+St. Katharinental,Schlatt TG,S1 SN3,40.6,-0.51,,0.2
+Bern Tiefenau,Bern Felsenau,S9,48.9,-0.51,100.0,0.0
+Rothenbrunnen,Rodels-Realta,R38 S S1,20.3,-0.51,60.0,0.0
+Kreuzlingen Hafen,Kreuzlingen,EXT RE1 S1 SN71,43.7,-0.51,38.5,1.3
+Lugano FLP,Sorengo,S60,58.3,-0.51,59.1,0.6
+Dietikon Stoffelbach,Reppischhof,S17,72.9,-0.51,51.3,0.0
+Capolago-Riva S. Vitale,Maroggia-Melano,RE80 S10 S90,59.0,-0.51,77.8,0.3
+Luzern,Luzern Allmend/Messe,EXT PELIX S4 S41 S44 S5,86.7,-0.51,,0.0
+Dottikon-Dintikon,Wohlen AG,S25 S26 S42,65.1,-0.51,61.1,0.2
+La Conversion,Grandvaux,S40,18.8,-0.51,56.3,0.0
+Solduno,Solduno S. Martino,R70,15.7,-0.51,63.9,0.0
+Landquart Ried,Landquart,S S1 S2,30.7,-0.51,70.0,0.0
+Sargans,Landquart,IC IC3 ICE,29.6,-0.51,68.5,1.2
+Morteratsch,Surovas,R19 RE9,13.6,-0.51,100.0,0.6
+Luzern,Luzern Verkehrshaus,IRVAE S3,39.0,-0.51,29.4,0.4
+Bassecourt,Glovelier,R1 R2 RE,42.2,-0.52,,0.0
+Allières,Les Cases,PE30 R30,20.0,-0.52,72.0,0.0
+Villaz-St-Pierre,Romont FR,R S40 S41,34.4,-0.52,75.6,0.0
+Sugiez,Murten/Morat,S20,18.6,-0.52,53.8,0.4
+Obermuhen,Mittelmuhen,S14,73.5,-0.52,57.1,0.0
+Zürich Seebach,Zürich Oerlikon,S6 SN6,38.7,-0.52,62.7,0.4
+Courtelary,Sonceboz-Sombeval,RE4,14.9,-0.52,80.0,0.0
+Pratteln Salina Raurica,Kaiseraugst,S1,41.4,-0.52,61.1,0.0
+Bex,Aigle,IR IR95 R1 R2 RE33 REN9,74.0,-0.52,46.6,0.9
+Domat/Ems,Felsberg,R7 RE38 S S1 S2,33.9,-0.52,66.7,0.6
+Le Boéchet,Les Bois,R36,20.8,-0.52,84.5,0.0
+Rothrist,Aarburg-Oftringen,S23,37.9,-0.52,66.7,0.2
+Gisikon-Root,Rotkreuz,IR REN7 S1,42.5,-0.52,53.6,0.9
+Bern Felsenau,Bern Tiefenau,S9,47.4,-0.52,72.7,0.0
+Heimberg,Lädeli,S21 S41 S42,52.6,-0.52,60.6,0.0
+Territet,Montreux,R2 SN,20.6,-0.52,74.0,0.0
+Baar,Horgen Oberdorf,EXT RE S24,39.1,-0.52,59.6,1.2
+Boswil-Bünzen,Wohlen AG,S26 S42,48.1,-0.52,74.6,0.2
+Lottstetten,Jestetten,S65 S9 SN65,29.6,-0.52,43.8,0.0
+Neuchâtel,Neuchâtel-Serrières,R R13 R21,46.0,-0.52,84.2,0.3
+Wil SG,Bronschhofen,S10,31.4,-0.52,,0.0
+Bilten,Reichenburg,S S2 S27 S8,11.8,-0.53,,1.3
+Thörishaus Station,Thörishaus Dorf,S1 S2,39.0,-0.53,69.8,0.0
+Uetendorf,Seftigen,S4 S44,39.0,-0.53,75.0,0.0
+Weinfelden,Kreuzlingen,IR75 RE75 S44,27.7,-0.53,33.3,2.3
+Rheinfelden Augarten,Kaiseraugst,S1,41.1,-0.53,67.2,0.0
+Blonay,Prélaz-sur-Blonay,R35,19.5,-0.53,50.0,0.5
+Château-d'Oex La Palaz,Les Granges-Gérignoz,PE30 R30,16.8,-0.53,80.9,0.0
+Feldbach,Uerikon,S16 S7,39.9,-0.53,,0.0
+Kreuzlingen Bernrain,Tägerwilen Dorf,S14 SN14,37.4,-0.53,51.6,0.9
+Rorschach,Rorschach Hafen,RE7 S25 S7,47.9,-0.53,52.4,0.0
+Bettlach,Selzach,S20,39.0,-0.53,78.9,0.2
+Kloten Balsberg,Opfikon,S7 SN7,39.9,-0.53,,0.0
+Les Marécottes,La Médettaz,RR85,20.6,-0.53,,0.0
+Sion,Châteauneuf-Conthey,R91,33.7,-0.53,81.0,0.2
+Mannenbach-Salenstein,Berlingen,S1,41.0,-0.53,67.2,0.0
+Wangen an der Aare,Niederbipp,S20,36.3,-0.53,71.4,0.0
+St-Saphorin,Vevey,R1 R2 R3 R4 SN,22.7,-0.53,80.6,0.4
+Aarburg-Oftringen,Zofingen,RE24 S29 SN1,40.7,-0.53,77.1,0.6
+Leimbach AG,Zetzwil,S14,65.3,-0.53,80.0,0.0
+Neuenegg,Flamatt Dorf,S2,37.7,-0.53,60.0,0.0
+Liebefeld,Köniz,S6,38.0,-0.53,61.2,0.0
+Lädeli,Heimberg,S21 S41 S42,52.6,-0.53,45.0,0.0
+Diessenhofen,Schlattingen,S1 SN3,39.6,-0.54,,0.0
+Zürich HB,Baden,IR16 IR36 NJ,38.1,-0.54,60.6,2.2
+Airolo,Ambrì-Piotta,IR26 IR46 S10,17.7,-0.54,75.0,0.0
+Courchavon,Courtemaîche,R1 R11,37.4,-0.54,,0.0
+Gerlafingen,Wiler,S41 S44 S46,39.5,-0.54,50.0,0.0
+Dinhard,Seuzach,S29,29.5,-0.54,,0.0
+Chur Wiesental,Untervaz-Trimmis,S S1 S2,29.0,-0.54,51.7,2.0
+Neuchâtel-Serrières,Auvernier,R R13 R21,46.0,-0.54,74.4,0.0
+Mezzovico,Taverne-Torricella,S10 S90,42.9,-0.54,66.7,0.2
+Warmesberg,Alter Zoll,S24,12.7,-0.54,75.0,0.0
+Wolhusen,Malters,RE7 S77,22.6,-0.54,77.5,0.4
+Hergiswil NW,Stansstad,IRLEX S4 S44,46.3,-0.54,,0.0
+Tannay,Coppet,RL1 RL2 RL3 RL4 TER,76.6,-0.54,53.6,0.1
+Ilanz,Rueun,RE5 RE7,16.9,-0.54,68.4,0.5
+Granges-Marnand,Lucens,R8,17.0,-0.54,68.3,0.0
+Wiler,Utzenstorf,S41 S44 S46,39.6,-0.54,50.0,0.2
+Courtelary,Cormoret,R41 RE,20.7,-0.54,62.5,0.0
+Lustmühle,St. Gallen Riethüsli,S21 S22,49.7,-0.54,56.7,1.2
+St. Gallen Güterbahnhof,St. Gallen Riethüsli,S21 S22,49.1,-0.54,65.9,0.0
+Liestal,Lausen,S3,40.9,-0.54,78.3,0.2
+Dornach-Arlesheim,Münchenstein,S3 S31,42.9,-0.54,,0.2
+Aarau Binzenhof,Aarau,S14,73.6,-0.54,64.4,0.0
+Würenlos,Wettingen,S6,37.0,-0.55,70.6,0.4
+Raron,Visp,R91,34.6,-0.55,74.7,0.0
+Embrach-Rorbas,Bülach,S41 SN41,38.9,-0.55,,0.0
+Maroggia-Melano,Melide,RE80 S10 S90,59.0,-0.55,74.8,0.1
+Zug Fridbach,Zug Oberwil,S2,31.9,-0.55,59.6,0.0
+Luzern,Hergiswil NW,S44 S55,8.0,-0.55,,0.0
+Eclépens,Bavois,R1 R2 SN,34.6,-0.55,71.9,0.0
+Pont de Fayot,Fayot,R72,23.4,-0.55,65.3,0.0
+Roches Grises,Col-de-Soud,R74,9.0,-0.55,,0.0
+Visp,Leuk,IR IR90 IR95,19.9,-0.55,,0.0
+Mezzovico,Rivera-Bironico,RE S10 S90,42.6,-0.55,54.5,0.4
+Elgg,Aadorf,S12 S35 SN21,40.9,-0.55,51.6,0.6
+S-chanf,Zernez,RE3,13.0,-0.55,37.5,2.4
+Ringgenberg,Niederried,PELIX R70,18.7,-0.55,,0.0
+Cavigliano,Intragna,R70 RE73,17.0,-0.55,62.2,0.6
+Basel SBB,Rheinfelden,IR36 RE36,38.0,-0.55,41.0,3.2
+Coppet,Tannay,R4 RE33 RL1 RL2 RL3 RL4,75.5,-0.55,77.8,0.0
+Nebikon,Dagmersellen,RE24 S29 SN1,41.4,-0.55,68.0,0.0
+Bossière,Grandvaux,S40 S41 SN,21.8,-0.55,72.7,0.0
+Kreuzlingen,Weinfelden,IR75 RE75 S44,27.9,-0.55,33.3,1.6
+Mühlau,Benzenschwil,S26,23.9,-0.56,60.0,0.0
+Benzenschwil,Mühlau,S26,25.1,-0.56,63.2,0.0
+Thalwil,Zürich HB,EXT IR35 IR75 REN7 S2 S24,31.4,-0.56,46.3,2.3
+Arth-Goldau,Immensee,S3,22.0,-0.56,42.9,0.0
+Bellinzona,Lugano,EC EN EXT IC IC2 IC21,33.1,-0.56,60.9,3.3
+Worb SBB,Tägertschi,S2,38.0,-0.56,73.5,0.0
+Ins,Neuchâtel,IR66,16.1,-0.56,,0.9
+Bern,Lyss,IR65,34.1,-0.56,,0.8
+Grandval,Crémines,S21,17.8,-0.56,,0.0
+Roche VD,Aigle,R1 R2 SN,33.0,-0.56,69.1,0.8
+Hochdorf Schönau,Ballwil,S9 S99,32.0,-0.56,75.8,0.0
+Zwingen,Laufen,S3 S31,43.0,-0.56,82.4,0.0
+Rougemont,Flendruz,PE30 R30,17.4,-0.56,77.4,0.6
+Murten/Morat,Münchenwiler-Courgevaux,S20 S21,37.7,-0.56,58.3,0.0
+Domdidier,Avenches,R9 S52 SN,25.6,-0.56,71.4,0.3
+Corcelles-Nord,Dompierre FR,EXT R9 S52 SN,25.6,-0.56,61.2,0.0
+Neuchâtel,Les Deurres,R23,33.0,-0.57,72.7,0.0
+Cortébert,Corgémont,R41,20.4,-0.57,69.2,0.0
+Castione-Arbedo,Bellinzona,EXT IR26 IR46 S10 S20,96.2,-0.57,61.8,1.9
+Müllheim-Wigoltingen,Märstetten,S24 S30 SN30,40.9,-0.57,75.0,0.0
+Allaman,Rolle,IR90 RE33 REN1,42.1,-0.57,67.7,0.4
+Herisau,Wattwil,IRVAE,16.0,-0.57,53.8,1.4
+Coppet,Genève,IR90 RE RE33 REN1,42.5,-0.57,76.5,1.4
+Cham Alpenblick,Zug Chollermüli,S1,67.2,-0.57,54.5,0.0
+Tenero,Minusio,RE80 S20,70.7,-0.57,79.9,0.0
+Bern Riedbach,Bern Brünnen Westside,S S5 S52,20.9,-0.57,,0.0
+Cossonay-Penthalaz,Eclépens,EXT R1 R2 SN,35.0,-0.57,75.3,2.4
+La Tour-de-Trême,Broc-Village,RE2 RE3,35.6,-0.57,50.0,0.0
+Gasel,Niederscherli,S6,38.0,-0.57,44.8,0.0
+Fontanivent,Chernex,PE30 R30 R34,33.6,-0.57,57.3,1.7
+Dottikon-Dintikon,Hendschiken,S25 S26 S42,60.9,-0.57,63.3,0.7
+Frutigen,Kandersteg,IC RE1 RE11,18.4,-0.57,54.8,0.4
+Turgi,Baden,EXT RE12 S12 S19 S23 S27,118.6,-0.58,53.3,0.5
+Wattwil,Uznach,IRVAE,18.2,-0.58,,0.4
+Bern,Münsingen,IC61 RE1 RE12,14.8,-0.58,,1.0
+Zug Chollermüli,Cham Alpenblick,S1,67.2,-0.58,62.3,0.0
+Emmenbrücke,Rothenburg Station,RE24,14.6,-0.58,,0.0
+Bubikon,Rüti ZH,S S15 S5 SN5,72.1,-0.58,73.6,0.0
+Oron,Palézieux,S40 S41,21.0,-0.58,74.1,0.4
+Samedan,Celerina,IR38 PE R15 R38 RE3 RE38,35.8,-0.58,79.2,0.2
+Oberglatt ZH,Rümlang,S15 S9 SN9,76.5,-0.58,72.3,0.0
+Seuzach,Dinhard,S29,29.9,-0.58,,0.0
+Oey-Diemtigen,Wimmis,PEGPX RE8,8.4,-0.58,,0.0
+Bätterkinden,Fraubrunnen,RE5,43.9,-0.58,90.0,0.2
+Chêne-Bourg,Genève-Eaux-Vives,EXT RE33 RL1 RL2 RL3 RL4,102.2,-0.58,81.1,0.2
+Lengnau BE,Grenchen Süd,S20,39.0,-0.58,76.6,0.2
+Weinfelden,Amriswil,IC8 IC81 S7,37.9,-0.58,66.7,1.4
+Escholzmatt,Schüpfheim,RE7 S6,37.3,-0.58,66.7,0.2
+Erlenbach ZH,Winkel am Zürichsee,S16 S6 SN7,72.1,-0.58,76.6,0.0
+Romanel-sur-Lausanne,Jouxtens-Mézery,RR20,63.3,-0.58,67.7,0.0
+Finhaut,Le Châtelard VS,RR85,19.9,-0.58,63.6,0.0
+Grandson,Yverdon-les-Bains,R R1 R2 SN,40.0,-0.58,66.7,0.4
+Aadorf,Elgg,S12 S35 SN21,40.1,-0.58,78.3,0.0
+Romont FR,Villaz-St-Pierre,R RE3 S40 S41 SN,34.7,-0.59,68.4,0.0
+Sursee,Luzern,IC IR15 IR26 IR27,35.7,-0.59,42.1,3.4
+Papiermühle,Worblaufen,S7,93.1,-0.59,,0.0
+Villars-Bozon,Montricher,RR57,16.4,-0.59,,0.0
+Luzern,Zug,IR70,17.8,-0.59,50.0,2.6
+Hedingen,Bonstetten-Wettswil,S14 S5 SN5,70.2,-0.59,40.0,0.1
+Eschlikon TG,Sirnach,S12 S35 SN21,40.9,-0.59,58.1,0.0
+Eggerberg,Lalden,RE1,10.0,-0.59,55.6,0.0
+Unterzollikofen,Steinibach,S9,49.0,-0.59,,0.0
+Gänsbrunnen,Oberdorf SO,S21,18.1,-0.59,28.6,0.4
+Morges,Nyon,EC IR15 IR90 IR95,34.4,-0.59,71.1,3.2
+Niederwangen,Bern Bümpliz Süd,S1 S2,76.0,-0.59,83.9,0.2
+Lengnau BE,Pieterlen,S20,39.0,-0.59,63.4,0.2
+Val-d'Illiez,Fayot,R72,24.1,-0.59,61.1,0.0
+Lyss Grien,Aarberg,S35,19.9,-0.59,,1.1
+Rickenbach-Attikon,Islikon,S24 S30 SN30,40.9,-0.59,53.3,0.2
+Wildpark-Höfli,Sihlau,S4 SN4,59.9,-0.59,,0.0
+Werthenstein,Schachen LU,RE7 S6,19.8,-0.59,45.7,0.0
+Chez-le-Maître-Ecoles,Le Brassus,R4,19.0,-0.59,46.2,0.0
+Langnau i.E.,Neumühle,S4,18.7,-0.59,,0.0
+Mauraz,Pampigny-Sévery,RR57,12.8,-0.59,,0.0
+Schottikon,Elgg,S12 S35 SN21,40.9,-0.59,40.0,0.6
+Spiez,Thun,EC IC IC6 IC61 IC8 IC81,66.8,-0.59,52.3,1.1
+Unterentfelden Post,Aarau Distelberg,S14,73.5,-0.6,47.6,0.0
+Schönbühl RBS,Schönbühl Shoppyland,S8,73.4,-0.6,73.3,0.0
+Aarau,Brugg AG,IR16,17.9,-0.6,60.0,1.7
+Nieder- und Oberurnen,Näfels-Mollis,S6,19.1,-0.6,63.2,0.0
+Schwäbis,Steffisburg,S42,19.9,-0.6,52.4,0.0
+Aathal,Wetzikon ZH,S S14 SN5,41.0,-0.6,62.1,0.2
+Oberwangen,Thörishaus Station,S1 S2,39.0,-0.6,71.1,0.0
+Uerikon,Stäfa,S16 S20 S7,42.8,-0.6,,0.2
+Pensier,Belfaux-Village,S20 S21,39.5,-0.6,82.6,0.0
+Celerina,Samedan,IR38 R15 R38 RE3 RE38,34.9,-0.6,29.8,1.6
+Näfels-Mollis,Nieder- und Oberurnen,S6,19.1,-0.6,21.7,0.0
+Giubiasco,Rivera-Bironico,S10 S90,42.9,-0.6,63.6,0.0
+Kehrsatz,Kehrsatz Nord,S3 S31 S44,39.7,-0.6,64.3,0.0
+Schönbühl Shoppyland,Schönbühl RBS,RE5 S8,72.5,-0.6,51.3,0.0
+Gränichen Töndler,Gränichen,S14,73.7,-0.6,,0.0
+Oberdorf SO,Gänsbrunnen,S21,18.9,-0.6,66.7,0.0
+Chamoson-St-Pierre-de-Clages,Ardon,EXT R R91,32.1,-0.6,73.1,0.6
+Blitzingen,Niederwald,R43,15.0,-0.6,75.0,0.6
+Wilen bei Wollerau,Wollerau,IRVAE S40,35.0,-0.6,32.0,0.0
+Goppenstein,Kandersteg,RE1 RE11,17.3,-0.6,70.0,0.9
+Zufikon Hammergut,Widen Heinrüti,S17,73.7,-0.6,39.3,0.0
+Münchwilen TG,Münchwilen Pflegeheim,S15,45.9,-0.6,54.1,0.0
+Bazenheid,Wil SG,S9,38.9,-0.6,41.7,0.4
+Schiers,Landquart,RE13 RE2 RE24,25.9,-0.6,88.9,1.4
+Flamatt Dorf,Flamatt,S2,37.7,-0.61,60.0,0.0
+Sonvilier,Renan BE,R41 RE,20.7,-0.61,81.8,0.0
+Flums,Walenstadt,IR35 S17,38.7,-0.61,62.5,0.0
+Aarau,Zürich HB,IC IC1 IC5 IC8 IC81 IR16,18.6,-0.61,60.0,5.8
+Ziegelbrücke,Siebnen-Wangen,IR35 S2 S25,64.6,-0.61,38.9,0.2
+Couvet,La Presta Mines d'asphalte,R21,27.6,-0.61,,0.0
+Rolle,Gland,IR90 RE33 REN1,42.1,-0.61,63.6,0.4
+Montbovon,Les Sciernes,PE30 R30 S50,22.1,-0.61,73.3,0.8
+Schalunen,Büren zum Hof,RE5 S8,38.1,-0.61,,0.2
+Baar Neufeld,Baar Lindenpark,S1,63.7,-0.61,42.6,0.0
+Ardez,Guarda,R15 R4 RE4,31.5,-0.61,,0.0
+Jouxtens-Mézery,Romanel-sur-Lausanne,RR20,63.1,-0.61,,0.0
+Couvet,Môtiers NE,EXT R21,27.3,-0.61,64.7,0.0
+Benzenschwil,Muri AG,S26,23.8,-0.61,53.8,0.7
+Winkel am Zürichsee,Erlenbach ZH,S16 S6 SN7,72.8,-0.61,61.4,0.0
+Vechigen,Boll-Utzigen,S7,69.4,-0.61,,0.0
+Zizers,Igis,S S1 S2,30.7,-0.61,54.9,0.3
+Oberbipp,Wiedlisbach,S11,36.7,-0.61,,0.0
+Gränichen Töndler,Suhr,S14,72.7,-0.61,52.6,0.1
+Tavanasa-Breil/Brigels,Waltensburg/Vuorz,R7 RE7,16.9,-0.61,,0.0
+Holderbank AG,Schinznach Bad,S29 SN1,37.8,-0.61,50.0,0.0
+Môtiers NE,Couvet,EXT R21,27.8,-0.61,,0.0
+Tüscherz,Biel/Bienne,R13 R16,24.5,-0.62,53.3,1.8
+Bargen BE,Kallnach,S35,20.0,-0.62,,0.0
+Merlischachen,Küssnacht am Rigi,S3,26.0,-0.62,61.9,0.0
+Seftigen,Uetendorf,S4 S44,39.0,-0.62,67.3,0.2
+Emmenbrücke,Emmenbrücke Gersag,RE24 S1 S9 SN1,75.4,-0.62,64.1,0.0
+Otelfingen Golfpark,Buchs-Dällikon,S6,38.0,-0.62,45.8,0.0
+Monthey-Ville,Monthey-En Place,R72,56.1,-0.62,67.3,0.1
+Bern Bümpliz Süd,Niederwangen,S1 S2,76.0,-0.62,64.6,0.0
+Münchenwiler-Courgevaux,Murten/Morat,S20 S21,37.9,-0.62,53.1,0.8
+Kradolf,Bischofszell Nord,S5,38.9,-0.62,60.7,0.0
+Olten,Gelterkinden,IC6 IR27,16.5,-0.62,72.7,0.9
+Morges,Morges-St-Jean,R8 R9 SN,20.3,-0.62,61.7,0.0
+Schlatt TG,St. Katharinental,S1 SN3,39.6,-0.62,23.0,0.4
+Bassersdorf,Kloten,S7 SN7,39.9,-0.62,72.7,0.2
+Wil SG,Winterthur,EC EXT IC IC1 IC5 IR13,38.7,-0.62,60.9,1.3
+Buchs SG,Altstätten SG,IR13 RE13,34.9,-0.62,25.8,0.9
+Rothrist,Murgenthal,S23,36.9,-0.62,53.3,0.0
+Vevey,Montreux,IR IR90 IR95 RE33 REN9,71.2,-0.62,66.7,0.4
+Grüenfeld,Samstagern,S13,38.6,-0.62,51.9,0.0
+Uzwil,Wil SG,IC IC1 IR13 IR55 RE13 S1,78.1,-0.62,62.2,0.8
+Gümligen,Rubigen,S1,37.4,-0.62,74.0,0.0
+Wimmis,Oey-Diemtigen,PEGPX RE8,8.4,-0.62,,0.0
+Giswil,Ewil Maxon,S5,38.9,-0.62,,0.4
+Sihlau,Wildpark-Höfli,S4 SN4,58.9,-0.63,39.1,0.0
+Solduno,Locarno S. Antonio,R70,16.7,-0.63,61.9,0.0
+Flawil,Gossau SG,IC1 IR13 IR55 RE13 S1 SN21,79.1,-0.63,63.3,0.7
+Zollikofen,Oberzollikofen,RE5 S8,74.1,-0.63,47.4,0.0
+Aigle,Villeneuve VD,R1 RE33,34.4,-0.63,81.3,0.4
+Gland,Rolle,RE RE33,41.3,-0.63,62.2,0.4
+Emmenbrücke Gersag,Emmenbrücke,RE24 S1 S9 SN1,76.2,-0.63,63.6,0.0
+Klingnau,Döttingen,EXT S19 S27,43.8,-0.63,53.1,0.0
+Dompierre FR,Domdidier,EXT R9 S52 SN,25.6,-0.63,58.5,0.0
+Schwendi bei Heiden,Wienacht-Tobel,S25,15.7,-0.63,,0.5
+Genève-Aéroport,Genève,IC IC1 IR IR15 IR57 IR90,82.0,-0.63,68.3,1.1
+Burglauenen,Lütschental,R61,33.0,-0.63,61.8,0.7
+Le Bémont JU,Pré-Petitjean,R36,15.1,-0.63,37.5,0.0
+Stein-Säckingen,Frick,IR36 RE36,38.0,-0.63,72.7,0.0
+St. Erhard-Knutwil,Wauwil,RE24 S29,22.0,-0.63,40.0,0.0
+Buix,Boncourt,R1 R11,37.4,-0.63,,0.2
+Bel-Air LEB,Vernand-Camarès,RR20,63.3,-0.63,58.6,0.0
+Le Châble VS,Sembrancher,R R81,8.6,-0.63,92.9,0.0
+Cressier FR,Courtepin,S20 S21,38.7,-0.63,74.4,0.2
+Dietfurt,Bütschwil,S9,38.8,-0.64,,0.0
+Langnau i.E.,Trubschachen,RE7 S6,37.3,-0.64,52.2,0.0
+Arth-Goldau,Zug,EC EXT IC IC2 IR IR46,33.7,-0.64,72.2,0.0
+Zürich Stadelhofen,Zürich HB,EXT S11 S12 S15 S16 S20,350.2,-0.64,51.9,0.2
+Zürich Flughafen,Zürich HB,EC IC5 IC8 IC81 IR75 RE13,67.1,-0.64,67.0,0.5
+Root D4,Buchrain,S1,39.7,-0.64,65.7,0.0
+Solothurn Allmend,Bellach,S20,39.0,-0.64,44.4,0.0
+Aarwangen Schloss,Bannwil,S11,34.4,-0.64,54.5,0.5
+Entlebuch,Hasle LU,RE7 S6,20.4,-0.64,68.2,0.0
+Zug,Baar Lindenpark,S1 S2,94.6,-0.64,56.2,1.0
+Les Marécottes,Salvan,RR85,20.9,-0.64,73.1,0.0
+Lütschental,Burglauenen,R61,31.9,-0.64,58.1,1.4
+Concise,Gorgier-St-Aubin,R13,18.9,-0.64,67.6,0.0
+Kerzers Papiliorama,Kerzers,S35,20.0,-0.64,,0.0
+Bern,Belp,S4 S44,34.6,-0.64,71.4,2.2
+Cham Alpenblick,Cham,S1,67.2,-0.64,59.3,0.0
+Dompierre FR,Corcelles-Nord,R9 S52 SN,25.4,-0.64,51.4,0.0
+Alp Grüm,Ospizio Bernina,PEBEX R19 RE9,14.6,-0.64,72.0,0.0
+Oberzollikofen,Zollikofen,S8,72.5,-0.64,84.4,0.0
+Kalpetran,St. Niklaus VS,R41 R42,30.9,-0.64,60.9,4.8
+Reiden,Dagmersellen,RE24 S29 SN1,42.6,-0.64,70.0,0.6
+Cery-Fleur-de-Lys,Prilly-Chasseur,RR20,63.2,-0.65,54.5,0.0
+Aigle-Parc Aventure,Verschiez,R71,18.0,-0.65,78.4,0.0
+Andelfingen,Neuhausen,S24,15.9,-0.65,80.0,0.0
+Zürich Affoltern,Zürich Seebach,S6 SN6,38.6,-0.65,49.2,0.0
+Renan BE,Sonvilier,R41,19.7,-0.65,,0.0
+Malters,Wolhusen,RE7 S77,22.9,-0.65,53.7,0.4
+Hergiswil NW,Alpnachstad,S5,39.0,-0.65,56.3,0.0
+Zollikofen,Münchenbuchsee,IR65 S3 S31,60.4,-0.65,57.1,0.1
+Schönbühl SBB,Hindelbank,S4,19.9,-0.65,56.3,0.4
+Hendschiken,Dottikon-Dintikon,S25 S26 S42,60.2,-0.65,50.8,1.2
+Walkringen,Biglen,S41 S42,37.9,-0.65,57.9,0.0
+Samedan,Bever,IR38 R15 RE3 RE38,25.9,-0.65,76.9,0.0
+Rolle,Allaman,RE RE33,40.6,-0.65,60.6,0.2
+Pontresina,Surovas,R19 RE9,13.6,-0.65,,0.0
+Thalwil,Oberrieden Dorf,S24,38.7,-0.66,44.4,0.0
+Blumenau,Schmerikon,S17 S4 S6,39.0,-0.66,45.2,0.0
+Deisswil,Stettlen,S7,69.4,-0.66,65.0,0.0
+Fayaux,Ondallaz-L'Alliaz,R35,14.8,-0.66,64.8,0.0
+Charrat-Fully,Saxon,EXT R R91,35.1,-0.66,63.8,0.3
+Zürich Altstetten,Zürich HB,IR IR35 IR36 RE RE12 RE36,100.0,-0.66,42.6,1.4
+Zürich Oerlikon,Zürich HB,EC IC IC1 IR13 IR36 IR55,205.6,-0.66,54.7,0.4
+Lupfig,Birr,S S23 S25,36.6,-0.66,63.6,0.0
+Arth-Goldau,Steinerberg,IRVAE S31,17.7,-0.66,,0.0
+Alpnachstad,Hergiswil NW,S5,39.0,-0.66,66.7,0.2
+Ardon,Chamoson-St-Pierre-de-Clages,R91,29.7,-0.66,69.4,0.0
+Thörishaus Station,Oberwangen,S1 S2,40.0,-0.66,85.7,0.0
+Rüti ZH,Bubikon,S14 S15 S5 SN5,75.1,-0.66,45.0,0.0
+Bern Bümpliz Süd,Bern Europaplatz,S1 S2,76.0,-0.66,60.0,0.0
+Brenzikofen,Oberdiessbach,S21 S42,33.9,-0.66,40.0,0.0
+Lattrigen,Mörigen,S37,47.9,-0.66,,0.0
+Brugg AG,Frick,IR36 NJ RE36 S1,38.1,-0.66,63.9,1.2
+Gelterkinden,Aarau,IR37,17.9,-0.66,41.7,0.4
+Brugg AG,Aarau,IR16,18.0,-0.66,53.8,1.7
+Wiesendangen,Oberwinterthur,S24 S30 SN30,40.1,-0.66,46.4,0.0
+Aigle-Place-du-Marché,Aigle-Château,R71,18.0,-0.67,81.7,0.0
+Luzern,Sarnen,PELIX,16.9,-0.67,,0.4
+Chur,Chur Wiesental,S S1 S2,30.7,-0.67,53.8,0.0
+Sood-Oberleimbach,Adliswil,S4 SN4,71.1,-0.67,50.0,0.0
+Basel Dreispitz,Basel SBB,S3 S31,42.9,-0.67,50.0,0.0
+Aigle-Dépôt,Fontanney,R70,23.7,-0.67,63.4,0.0
+Meggen Zentrum,Meggen,S3,26.0,-0.67,33.3,0.0
+Cazis,Rodels-Realta,RE38 S S1,21.1,-0.67,,0.7
+Rivaz,St-Saphorin,R1 R2 R3 R4 SN,22.7,-0.67,70.5,0.4
+Champéry,Champéry-Village,R72,24.1,-0.67,,0.0
+Aigle-Château,Aigle-Place-du-Marché,R71,18.0,-0.67,81.0,0.0
+Holderbank AG,Wildegg,S29 SN1,38.1,-0.67,63.4,0.0
+Otelfingen,Würenlos,S6 SN6,38.1,-0.67,77.6,0.2
+Rivera-Bironico,Mezzovico,S10 S90,42.9,-0.67,60.0,0.0
+Islikon,Rickenbach-Attikon,S24 S30 SN30,40.1,-0.67,47.6,0.0
+Veytaux-Chillon,Territet,R1 R2 SN,20.7,-0.67,70.6,0.0
+Ballwil,Hochdorf Schönau,S9 S99,32.4,-0.67,59.1,0.0
+Gränichen Oberdorf,Gränichen,S14,72.7,-0.67,53.3,0.0
+Bibenlos-Sonnenhof,Bremgarten,S17,73.2,-0.67,49.5,0.2
+Baldegg Kloster,Baldegg,S9,27.9,-0.67,81.0,0.0
+Jestetten,Lottstetten,S9 SN65,28.8,-0.67,57.1,2.5
+Buchs-Dällikon,Otelfingen Golfpark,S6,37.0,-0.67,72.5,0.2
+Rubigen,Münsingen,S1,37.4,-0.68,56.1,0.6
+Lädeli,Steffisburg,S21 S41 S42,52.6,-0.68,43.8,0.0
+Pont-de-Drapel,Fontanney,R70,23.7,-0.68,46.2,0.0
+Les Deurres,Neuchâtel,R23,33.0,-0.68,,1.5
+Sembrancher,La Douay,EXT R R82,16.3,-0.68,78.9,0.0
+Thusis,Tiefencastel,IR38 PE PEBEX R38 RE38,16.5,-0.68,63.2,1.4
+Zweilütschinen,Lauterbrunnen,R62,32.0,-0.68,69.2,0.5
+Bussy-Chardonney,Yens,RR56,28.1,-0.68,67.9,1.0
+Lüscherz,Siselen-Finsterhennen,S37,29.1,-0.68,42.9,0.3
+Siegershausen,Lengwil,S14 SN14,37.4,-0.68,53.8,0.0
+Bannwil,Aarwangen Schloss,S11,34.4,-0.68,33.3,0.5
+Visp,Raron,R91,33.9,-0.68,69.6,0.2
+Randa,Herbriggen,EXT R41 R42,31.9,-0.68,76.4,0.3
+Tägertschi,Worb SBB,S2,38.2,-0.68,81.3,0.8
+St-Saphorin,Rivaz,R1 R2 R3 R4 SN,22.6,-0.68,63.5,0.0
+Altendorf,Pfäffikon SZ,S S2 S25 S8 SN8,37.6,-0.68,51.9,1.4
+Dornach-Arlesheim,Aesch BL,S3 S31,43.0,-0.69,80.0,0.0
+Rupperswil,Lenzburg,S11 S23 S26 SN11,22.9,-0.69,57.1,0.3
+Bern Bümpliz Nord,Bern,IR66 S S5 S52,39.6,-0.69,52.9,0.7
+Baden,Brugg AG,IR16 IR36 NJ RE36,55.8,-0.69,67.6,1.1
+Marin-Epagnier,St-Blaise-Lac,S20 S21 S5 S52,34.4,-0.69,70.4,0.0
+Schmitten FR,Wünnewil,S1,39.0,-0.69,66.7,0.0
+Rümlang,Oberglatt ZH,S15 S9 SN9,76.0,-0.69,63.6,0.4
+Palézieux,Oron,S40 S41 SN,21.6,-0.69,71.4,0.4
+Uznach,Wattwil,IRVAE,17.2,-0.69,,0.4
+Les Sciernes,Montbovon,PE30 R30 S50,22.1,-0.69,60.9,0.8
+Bern Weissenbühl,Bern Europaplatz,S3 S31 S44,60.4,-0.69,37.9,0.5
+Dachsen,Marthalen,S S12 S24 S33 SN3,39.6,-0.69,40.0,0.6
+Vögelinsegg,Schwarzer Bären,S21 S22,49.9,-0.69,65.0,0.0
+Fey,Sugnens,RR20,40.3,-0.69,,0.3
+Broc-Village,La Tour-de-Trême,RE2 RE3,35.4,-0.69,68.8,0.2
+Zollikofen,Schönbühl SBB,S4,19.9,-0.69,58.6,0.0
+Moutier,Grandval,S21,17.8,-0.69,,0.0
+Ependes VD,Chavornay,R2,18.2,-0.69,47.1,0.4
+Zermatt,Täsch,EXT R40 R41 R42,83.4,-0.69,70.2,4.9
+Luzern,Rotkreuz,IR IR75 REN7,20.6,-0.69,53.8,0.7
+Aesch BL,Dornach-Arlesheim,S3 S31,42.9,-0.69,,0.0
+Münsingen,Thun,IC61 RE1 RE11 RE12,15.5,-0.69,,0.0
+Satigny,Russin,RL5 RL6,37.7,-0.7,62.7,0.0
+Creux-de-Genthod,Genthod-Bellevue,R4 RL1 RL2 RL3 RL4 SN4,75.7,-0.7,66.7,0.0
+Mühlehorn,Ziegelbrücke,S17,19.0,-0.7,,0.0
+Gorgier-St-Aubin,Concise,R13,19.0,-0.7,88.2,0.0
+La Chaux-de-Fonds Les Forges,Le Crêt-du-Locle,R20 TER,42.5,-0.7,83.3,0.0
+Boniswil,Birrwil,S9,29.1,-0.7,64.3,0.0
+La Chèvrerie-Monterêt,St-Cergue,R55,34.7,-0.7,74.0,7.3
+Birr,Lupfig,S S23 S25,36.7,-0.7,67.5,0.0
+Bossonnens,Palézieux,S50 S51,32.3,-0.7,45.5,0.0
+Zollikofen,Moosseedorf,S8,72.5,-0.7,81.8,0.0
+Bern Wankdorf,Ostermundigen,S1 S2,74.4,-0.7,67.6,0.4
+Genthod-Bellevue,Creux-de-Genthod,RE33 RL1 RL2 RL3 RL4 TER,76.8,-0.7,70.0,0.0
+Kandersteg,Goppenstein,IC RE1 RE11,18.4,-0.7,64.7,0.4
+Morges-St-Jean,Lonay-Préverenges,R8 R9 SN,20.3,-0.7,52.4,0.0
+Hünenberg Zythus,Cham,S1,67.2,-0.7,43.7,0.0
+Cressier FR,Münchenwiler-Courgevaux,S20 S21,38.9,-0.7,61.5,0.0
+Attiswil,Wiedlisbach,S11,35.7,-0.7,,0.0
+Root D4,Gisikon-Root,S1,40.6,-0.7,41.2,0.0
+Egnach,Romanshorn,RE7 S7,39.9,-0.7,45.6,0.8
+St. Gallen Haggen,Herisau,S2 S4 S81,53.6,-0.7,33.3,0.1
+Sur Roche,Grésaley,RR20,40.3,-0.7,52.4,0.0
+Lenzburg,Aarau,IC1 IC8 IR37 RE RE37 RE6,89.4,-0.7,51.9,1.6
+Oberrieden Dorf,Horgen Oberdorf,S24,38.7,-0.7,48.0,0.0
+Erlenbach im Simmental,Oey-Diemtigen,PEGPX R11 RE12 RE8,27.5,-0.7,55.6,0.0
+Chur,Domat/Ems,IR38 PE RE38 RE7 RE8 S,29.1,-0.7,38.5,0.8
+Veytaux-Chillon,Villeneuve VD,R1 R2 SN,20.9,-0.71,68.6,0.8
+Mettmenstetten,Affoltern am Albis,S5 SN5,39.1,-0.71,42.9,0.0
+La Conversion,Pully-Nord,S40 S41 SN,40.3,-0.71,65.8,0.0
+L'Asse,Trélex dépôt,R55,48.5,-0.71,36.4,7.5
+Rennaz (Leysin),La Roulaz,R70,23.7,-0.71,49.3,0.0
+Zürich Brunau,Zürich Saalsporthalle,S4 SN4,72.4,-0.71,50.0,0.0
+Siselen-Finsterhennen,Lüscherz,S37,31.2,-0.71,20.6,0.6
+Gossau SG,Flawil,IC IC1 IR13 IR55 RE13 S1,78.1,-0.71,40.7,0.1
+St-Blaise CFF,Cornaux NE,R13 R16,24.5,-0.71,64.7,0.0
+Chardonney-Château,Yens,RR56,28.1,-0.71,57.3,1.5
+Sonzier,Chamby,PE30 R30 R34,25.8,-0.71,57.0,0.0
+Bäch SZ,Freienbach SBB,S8 SN8,17.0,-0.71,58.5,0.0
+Gümmenen,Rosshäusern,S S5 S52,38.9,-0.71,68.8,0.0
+Andelfingen,Winterthur,S S24,16.6,-0.71,,1.3
+Staad SG,Rheineck,S2 S4 S5 SN22,56.5,-0.71,50.0,0.0
+Grosshöchstetten,Konolfingen,S41 S42,37.9,-0.71,50.0,0.8
+Davos Glaris,Davos Frauenkirch,R1 R11,15.6,-0.71,34.1,0.0
+Signau,Bowil,S2,32.1,-0.71,46.7,2.1
+Bern,Fribourg/Freiburg,IC IC1 IR15,37.0,-0.71,46.3,2.3
+Bretonnières,Le Day,R3 R4 SN,20.6,-0.72,66.7,0.0
+St-Léonard,Sion,R91,33.9,-0.72,64.6,0.5
+Muntelier-Löwenberg,Sugiez,S20 S21,18.6,-0.72,67.6,0.0
+Balerna,Chiasso,RE80 S S10 S40,58.2,-0.72,51.8,4.0
+Enge im Simmental,Oberwil im Simmental,R11,19.0,-0.72,62.1,0.0
+Steinibach,Worblaufen,S9,49.0,-0.72,,0.0
+Büren zum Hof,Schalunen,RE5 S8,39.3,-0.72,95.2,0.0
+Gettnau,Zell LU,S6 S7 S77,33.2,-0.72,53.4,0.3
+Baar Lindenpark,Zug,S1 S2,94.6,-0.72,49.3,0.0
+Lachen SZ,Altendorf,S S2 S25 S8 SN8,37.6,-0.72,51.7,0.2
+Moreillon,Puidoux,S40 S41 SN,21.5,-0.72,65.9,0.4
+Bretonnières,Croy-Romainmôtier,R3 R4 SN,22.0,-0.72,,0.3
+Rhäzüns,Rothenbrunnen,R38 S S1,20.3,-0.72,68.8,0.0
+Uzwil,Flawil,IC1 IR13 IR55 RE13 S1 SN21,79.1,-0.72,57.5,0.2
+Neukirch-Egnach,Steinebrunn,S1 SN72,39.6,-0.72,40.0,0.0
+Rietheim,Bad Zurzach,S27 S36,38.9,-0.72,58.8,0.0
+Amriswil,Romanshorn,IC8 IC81 RE8 S10 S23 S7,71.9,-0.72,58.7,0.2
+Genthod-Bellevue,Les Tuileries,R4 RL1 RL2 RL3 RL4 SN4,75.7,-0.72,66.7,0.0
+Rosental,Münchwilen Pflegeheim,S15,45.9,-0.72,53.7,0.0
+Vuiteboeuf,Baulmes,R12 R22,28.5,-0.73,50.0,0.3
+Frinvillier-Taubenloch,Biel/Bienne,R41 R42,20.0,-0.73,,0.0
+Sachseln,Sarnen,PE PELIX S5 S55,58.9,-0.73,88.2,0.0
+Le Trétien,Finhaut,RR85,20.6,-0.73,,0.0
+Bolligen,Ittigen bei Bern,S7,93.1,-0.73,,0.1
+Genève-Eaux-Vives,Chêne-Bourg,EXT RE33 RL1 RL2 RL3 RL4,102.2,-0.73,79.2,0.0
+Nänikon-Greifensee,Schwerzenbach ZH,S14 S9 SN9,78.0,-0.73,52.2,0.0
+Zell LU,Gettnau,S6 S7 S77,33.2,-0.73,50.0,0.3
+Zuoz,Samedan,RE3,9.9,-0.73,,0.0
+Versoix,Pont-Céard,RE33 RL1 RL2 RL3 RL4 TER,76.9,-0.73,54.3,0.1
+Genève,Coppet,RE RE33,42.0,-0.73,59.1,2.7
+Obergesteln,Ulrichen,R43,15.0,-0.73,89.2,0.0
+Sempach-Neuenkirch,Sursee,RE24,18.7,-0.73,50.0,0.0
+Wünnewil,Schmitten FR,S1,39.0,-0.73,52.9,0.0
+Bellinzona,Giubiasco,IR26 IR46 S10 S20 S30 S90,101.7,-0.73,52.3,0.7
+Lyssach,Burgdorf,S4 S44,38.9,-0.73,52.8,0.2
+Grésaley,Sur Roche,RR20,40.3,-0.73,68.8,0.0
+Puidoux,Moreillon,S40 S41 SN,21.9,-0.73,77.3,0.0
+Les Frêtes,Les Brenets,R24,11.9,-0.73,,0.0
+Felben-Wellhausen,Frauenfeld,S24 S30 SN30,40.1,-0.73,44.0,0.2
+Davos Platz,Davos Frauenkirch,R1 R11,15.6,-0.73,,0.0
+Cornaux NE,St-Blaise CFF,R13 R16,24.6,-0.73,55.6,0.0
+Biglen,Walkringen,S41 S42,37.9,-0.73,51.2,0.0
+Les Breuleux-Eglise,Les Breuleux,R37,20.3,-0.73,51.9,0.8
+Mellingen Heitersberg,Killwangen-Spreitenbach,S11 SN11,38.5,-0.73,28.2,3.9
+Domat/Ems Werk,Domat/Ems,R7 RE38 RE7 S S1 S2,37.0,-0.73,36.0,0.2
+Fayaux,Bois-de-Chexbres,R35,14.8,-0.73,46.2,0.0
+Les Tuileries,Genthod-Bellevue,RL1 RL2 RL3 RL4 TER,76.7,-0.74,69.8,0.0
+Biberbrugg,Einsiedeln,S13 S40,71.7,-0.74,44.4,0.0
+Möhlin,Stein-Säckingen,IR36 RE36 S11,40.8,-0.74,54.3,0.0
+Finhaut,Le Trétien,RR85,20.9,-0.74,83.3,0.0
+Waldibrücke,Emmenbrücke Gersag,S9,30.6,-0.74,62.2,0.9
+Niederweningen Dorf,Schöfflisdorf-Oberweningen,S15,37.7,-0.74,68.8,0.0
+St-Cergue Les Cheseaux,St-Cergue,R55,15.7,-0.74,50.0,12.1
+Sempach-Neuenkirch,Rothenburg Station,RE24 S1,60.3,-0.74,56.3,0.3
+Zofingen,Olten,IR IR27 RE24,31.0,-0.74,60.6,0.5
+Satigny,Zimeysa,RL5 TER,44.3,-0.74,70.3,0.0
+Horgen Oberdorf,Baar,S24,38.7,-0.74,48.3,0.7
+Bonaduz,Reichenau-Tamins,RE38 S S1 S2,35.3,-0.74,20.0,0.4
+Le Marais,Vufflens-le-Château,RR56,28.1,-0.74,54.2,0.0
+Renens VD,Lausanne,EXT IC IC1 IC5 IC51 IR90,163.9,-0.74,61.7,1.1
+Schöfflisdorf-Oberweningen,Niederweningen Dorf,S15,38.6,-0.74,57.1,0.0
+Spiez,Interlaken West,IC61 IC81 ICE PEGPX RE8 RE9,38.2,-0.74,45.6,4.6
+Dotzigen,Büren an der Aare,S36,23.3,-0.74,72.7,0.0
+Brittnau-Wikon,Reiden,RE24 S29 SN1,23.6,-0.74,58.9,0.4
+Däniken SO,Dulliken,S23 S26 S29 SN11,40.1,-0.74,55.6,0.0
+Diesbach-Betschwanden,Luchsingen-Hätzingen,S25 S6,20.1,-0.75,,0.0
+Rekingen AG,Mellikon,S36,18.7,-0.75,52.4,0.0
+Baulmes,Vuiteboeuf,R12 R22,28.4,-0.75,42.9,0.0
+Bendlehn,Gfeld,S21 S22,52.1,-0.75,67.3,0.0
+Siggenthal-Würenlingen,Döttingen,S19 S27,41.6,-0.75,39.5,1.4
+Schwende,Weissbad,S23,24.7,-0.75,,0.0
+Ilanz,Valendas-Sagogn,RE5,13.0,-0.75,,1.7
+Genève,Genève-Sécheron,RL1 RL2 RL3 RL4 TER,76.8,-0.75,62.5,0.1
+Chambésy,Genève-Sécheron,R4 RL1 RL2 RL3 RL4 SN4,75.6,-0.75,69.7,0.1
+Obermuhen,Hirschthal,S14,72.9,-0.75,60.0,0.0
+Oberrieden,Horgen,S8 SN8,40.0,-0.75,42.3,0.2
+Düdingen,Schmitten FR,IC1 RE3 S1,52.6,-0.75,80.0,0.3
+Marthalen,Dachsen,S S12 S33 SN3,39.7,-0.75,51.6,0.0
+Kehrsatz Nord,Kehrsatz,S3 S31 S4 S44,39.7,-0.75,56.0,0.0
+Altstätten SG,Oberriet SG,S13 S4,19.9,-0.75,56.8,0.0
+Bussigny,Renens VD,R1 R2 R3 R4 SN,80.8,-0.75,61.4,0.2
+Courtemaîche,Courchavon,R1 R11 RE,37.4,-0.75,50.0,0.0
+Villars-sur-Ollon,Roches Grises,R74,9.0,-0.75,,0.0
+Bovernier,Martigny-Croix,R R81 R82,17.9,-0.75,87.9,0.0
+Baldegg,Gelfingen,S9,27.9,-0.75,72.1,0.0
+Villaz-St-Pierre,Chénens,RE3 S40 S41 SN,34.0,-0.76,60.0,0.2
+Thörishaus Dorf,Flamatt,S1 S2,76.0,-0.76,51.5,0.0
+Serocca,Agno,S60,58.3,-0.76,69.3,0.0
+Stammheim,Etzwilen,S29,29.9,-0.76,,0.7
+Stoss AR,Kreuzstrasse,S24,12.7,-0.76,61.0,0.0
+Zürich HB,Basel SBB,EC IC IC3 ICE IR37 NJ,32.1,-0.76,47.4,6.3
+Worblaufen,Papiermühle,S7,94.9,-0.76,71.4,0.0
+Winterthur,Frauenfeld,AG IC8 IC81 IR75 RE75 RE8,39.2,-0.76,60.0,0.6
+Oberriet SG,Altstätten SG,S4,20.0,-0.76,44.0,0.0
+Güttingen,Kesswil,S1 SN71,40.6,-0.76,38.6,0.0
+Eclépens,Cossonay-Penthalaz,EXT R1 R2 SN,35.0,-0.76,66.7,1.8
+Lausanne,Vevey,IR IR90 IR95 R3 RE33 REN9,71.7,-0.76,62.5,2.2
+Puidoux,Grandvaux,S40 S41 SN,40.4,-0.76,61.3,0.4
+Chénens,Villaz-St-Pierre,S40 S41,33.7,-0.77,59.6,0.2
+Sonceboz-Sombeval,Biel/Bienne,R42 RE4,17.9,-0.77,56.8,0.5
+Luzern Littau,Luzern,RE7 S6 S77,24.8,-0.77,42.1,1.5
+Meggen Zentrum,Küssnacht am Rigi,IRVAE,13.0,-0.77,,0.0
+Bulle,Romont FR,R RE2 RE3,38.6,-0.77,,1.1
+Wettingen,Würenlos,S6,38.0,-0.77,47.1,0.0
+Lamone-Cadempino,Taverne-Torricella,RE S10 S90,42.6,-0.77,62.7,0.0
+Tusinge,Les Chevalleyres,R35,19.5,-0.77,57.0,1.1
+Bremgarten Obertor,Bremgarten,S17,74.6,-0.77,53.1,0.0
+Kehrsatz,Belp Steinbach,S3 S31 S4 S44,39.7,-0.77,59.6,0.0
+Les Emibois,Le Noirmont,R36,25.4,-0.77,,1.0
+Puidoux,Lausanne,R8 R9,36.8,-0.77,54.5,1.6
+Vernayaz,Evionnaz,R R91,33.7,-0.77,56.3,0.0
+Wiedlisbach,Attiswil,S11,35.7,-0.77,,0.0
+Freienbach SBB,Bäch SZ,S S8 SN8,17.0,-0.77,54.5,0.0
+Agno,Serocca,S60,58.3,-0.77,63.0,0.0
+Les Tuileries,Chambésy,R4 RL1 RL2 RL3 RL4 SN4,75.6,-0.78,53.1,0.0
+Küsnacht Goldbach,Küsnacht ZH,S16 S6 SN7,77.1,-0.78,62.9,0.0
+Unterterzen,Ziegelbrücke,IR35,19.7,-0.78,54.5,0.8
+Hendschiken,Othmarsingen,S S11 S25 S42,30.2,-0.78,57.1,0.3
+Basel SBB,Zürich HB,EC IC IC3 ICE NJ TGV,33.7,-0.78,54.7,12.8
+Altendorf,Lachen SZ,S2 S25 S8 SN8,40.9,-0.78,58.0,0.5
+Genève-Champel,Lancy-Bachet,EXT RE33 RL1 RL2 RL3 RL4,102.3,-0.78,61.2,0.1
+Oberkirch LU,Sursee,RE24 S1 SN1,41.6,-0.78,58.6,0.2
+Zäziwil,Konolfingen,S2 S22,32.7,-0.78,58.1,0.5
+Grosshöchstetten,Biglen,S41 S42,37.9,-0.78,57.1,0.0
+Gibswil,Wald ZH,S26,30.0,-0.78,50.0,0.0
+Schönbühl SBB,Zollikofen,S4 S46,20.6,-0.78,45.5,0.0
+Mumpé Tujetsch,Segnas,R45,14.1,-0.78,,0.0
+Bovernier,Sembrancher,EXT R R81,17.9,-0.78,84.3,1.3
+Felben-Wellhausen,Hüttlingen-Mettendorf,S24 S30 SN30,40.9,-0.78,50.0,0.0
+St-Ursanne,Glovelier,R R1 R2 RE,41.5,-0.79,50.0,0.0
+Neyruz FR,Avry-Matran,RE3 S40 S41 SN,34.0,-0.79,61.6,0.0
+Zug,Luzern,IR70,18.2,-0.79,48.8,0.9
+La Tour-de-Peilz,Burier,R1 R2 SN,40.6,-0.79,67.5,0.0
+Jona,Rapperswil SG,S15 S5,22.6,-0.79,63.8,0.7
+Dieni,Tschamut-Selva,R45,14.0,-0.79,71.4,0.0
+Münsterlingen Spital,Münsterlingen-Scherzingen,S1 SN71,41.3,-0.79,22.2,0.0
+La Cibourg,La Chaux-de-Fonds-Est,R36,20.4,-0.79,95.6,0.0
+Hergiswil Matt,Hergiswil NW,S4 S5,79.0,-0.79,47.6,0.0
+Stein-Säckingen,Möhlin,IR36 NJ RE36 S11,38.4,-0.79,69.0,0.2
+Ballens-Froideville,Apples,RR56,28.1,-0.79,,0.5
+Leysin-Feydey,Versmont,R70,23.7,-0.79,,0.0
+Villeret,St-Imier,R41 RE,20.7,-0.79,68.8,0.0
+Stettlen,Deisswil,S7,69.4,-0.79,,0.0
+Toffen,Kaufdorf,S4 S44,37.4,-0.79,64.7,0.2
+Les Ripes,Cheseaux,RR20,64.6,-0.79,66.7,0.0
+Zürich Saalsporthalle,Zürich Giesshübel,S4 SN4,59.7,-0.79,31.8,0.1
+Bex,St-Maurice,IR95 R1 R2 RE33 REN9 SN,39.7,-0.79,63.6,1.0
+Malans GR,Landquart,R2 R24 RE13 RE2 RE24 RE3,34.7,-0.79,53.6,0.2
+Corbier,Collombey-Village,R72,31.6,-0.8,65.4,0.0
+Solduno S. Martino,Tegna,R70,15.7,-0.8,33.3,2.2
+Flums,Mels,S17,19.7,-0.8,,0.0
+Corcelles-Sud,Payerne,S30,31.1,-0.8,63.3,0.0
+Solothurn Allmend,Solothurn West,S20,39.0,-0.8,71.4,0.0
+Gland,Nyon,IR15 IR57 IR90 RE33 REN1,47.1,-0.8,61.1,0.0
+Chemex,Croix-du-Nant,R72,24.1,-0.8,61.9,1.0
+Castione-Arbedo,Biasca,IR26 IR46 S10 S20 S90,54.4,-0.8,60.0,1.0
+Vuadens-Sud,Bulle,S50 S51,31.7,-0.8,18.5,0.0
+Balerna,Mendrisio,RE80 S S10 S40,56.9,-0.8,66.4,2.2
+Zernez,Susch,R15 RE3,18.9,-0.8,65.0,0.0
+Nottwil,Oberkirch LU,RE24 S1 SN1,41.6,-0.81,43.2,0.0
+Cheyres,Estavayer-le-Lac,EXT S30,38.4,-0.81,62.1,0.0
+Beinwil am See,Birrwil,S9,28.6,-0.81,66.7,0.0
+Grandvaux,Puidoux,S40 S41 SN,40.6,-0.81,59.0,0.6
+Baldegg,Baldegg Kloster,S9,27.9,-0.81,78.4,0.0
+Nyon,Gland,IR57 IR90 IR95 RE RE33,46.6,-0.81,61.0,0.0
+Uerikon,Feldbach,S16 S7,40.0,-0.81,52.6,0.0
+Bubikon,Wetzikon ZH,S14 S15 S5 SN5,75.2,-0.81,42.5,0.1
+Grüsch,Schiers,R2 RE1 RE13 RE2 RE24 RE4,34.8,-0.81,61.4,0.0
+Hallwil,Seon,S9,28.6,-0.81,65.6,0.0
+Biberist RBS,Solothurn,RE5 S8,62.8,-0.81,70.0,0.0
+Collombey-Village,Corbier,R72,32.0,-0.81,60.7,0.0
+Boswil-Bünzen,Muri AG,S26 S42,48.1,-0.81,63.3,0.0
+Sisikon,Flüelen,S2 S3,20.9,-0.81,56.9,0.0
+Pensier,Courtepin,S20 S21,38.6,-0.81,52.6,0.0
+Renens VD,Prilly-Malley,R1 R2 R3 R4 R8 R9,82.1,-0.81,60.2,0.7
+Pont-Céard,Versoix,R4 RL1 RL2 RL3 RL4 SN4,75.6,-0.82,52.6,0.1
+Nieder- und Oberurnen,Ziegelbrücke,S6,19.1,-0.82,17.6,0.4
+Münchenwiler-Courgevaux,Cressier FR,S20 S21,38.7,-0.82,59.2,0.0
+Hüswil,Zell LU,S6 S7,19.7,-0.82,54.7,0.0
+Küblis,Jenaz,RE13 RE2 RE24 RE3,14.7,-0.82,60.0,0.0
+Bouveret,St-Gingolph (Suisse),EXT91 R81 R90 R91,19.1,-0.82,51.6,0.0
+Zürich HB,Zug,EC IC IC2 IR46 IR70,50.2,-0.82,20.0,1.7
+Hedingen,Affoltern am Albis,S14 S5 SN5,71.5,-0.82,52.2,0.1
+Sood-Oberleimbach,Zürich Leimbach,S4 SN4,72.2,-0.82,37.5,0.1
+Zürich Giesshübel,Zürich Saalsporthalle,S4 SN4,58.8,-0.82,,0.0
+Yvonand,Cheyres,EXT S30,38.4,-0.82,63.2,0.0
+Zufikon,Zufikon Hammergut,S17,73.7,-0.82,33.1,0.0
+Winterthur,Zürich Flughafen,EC IC IC1 IC5 IC8 IC81,104.2,-0.82,69.5,1.2
+Châtillens,Ecublens-Rue,R8 R9 SN,36.3,-0.82,81.8,0.0
+Broc-Village,Broc-Chocolaterie,RE2 RE3,35.5,-0.82,48.1,0.0
+Aefligen,Kirchberg-Alchenflüh,S41 S44 S46,40.3,-0.82,40.0,0.0
+Fiesch,Fürgangen-Bellwald Talstation,R43,15.0,-0.82,79.5,1.5
+Jenaz,Küblis,RE2 RE24 RE4,14.0,-0.82,39.1,0.0
+Muriaux,Les Emibois,R36,25.4,-0.82,33.3,0.0
+Häggenschwil-Winden,Muolen,S1 SN72,39.8,-0.83,24.3,0.0
+Duggingen,Grellingen,S3,40.9,-0.83,75.0,0.4
+Leuk,Visp,IR90 IR95 R91,22.1,-0.83,65.6,3.6
+Zimeysa,Meyrin,RL5 TER,44.3,-0.83,58.3,0.0
+Charrat-Fully,Martigny,R91,33.7,-0.83,58.6,0.0
+Gelfingen,Hitzkirch,S9,27.9,-0.83,72.5,0.0
+Puidoux,Palézieux,EXT R7 R8 R9 S40,71.3,-0.83,65.3,0.2
+Sagliains,Lavin,R15 R4 RE4,29.4,-0.83,70.0,0.0
+Sissach,Gelterkinden,IR27 IR37 S3,75.4,-0.83,57.4,0.1
+Fraubrunnen,Grafenried,RE5 S8,38.2,-0.83,,0.0
+Mühlau,Sins,S26,25.1,-0.83,62.9,0.0
+Schwyz,Arth-Goldau,EXT IR26 IR46,16.5,-0.83,71.4,1.0
+Schachen LU,Werthenstein,RE7 S6,20.2,-0.83,21.4,0.0
+Lausanne,Renens VD,EC EXT IC IC1 IC5 IC51,164.9,-0.83,62.0,0.8
+Dagmersellen,Nebikon,RE24 S29 SN1,42.6,-0.83,56.8,0.2
+Chur,Trin,RE5,13.0,-0.83,,1.7
+Môtiers NE,Fleurier,EXT R21,27.3,-0.83,51.6,0.0
+Ewil Maxon,Sachseln,S5,38.9,-0.83,,0.0
+Brienz,Brienz West,PELIX R70,19.7,-0.83,50.0,0.0
+Chur Altstadt,Chur,R16 RE6,18.1,-0.83,58.7,6.4
+Meggen Zentrum,Luzern Verkehrshaus,IRVAE S3,38.0,-0.83,28.6,0.0
+Buckten,Läufelfingen,S9,17.1,-0.84,,0.0
+Frick,Stein-Säckingen,IR36 NJ RE36,37.0,-0.84,53.8,0.2
+Thun,Münsingen,IC61 RE1 RE11 RE12 S11,16.6,-0.84,77.8,0.0
+St-Léonard,Sierre/Siders,EXT R R91,35.9,-0.84,72.6,0.5
+Zizers,Untervaz-Trimmis,RE7 S1 S2,32.1,-0.84,40.5,0.2
+Wauwil,St. Erhard-Knutwil,S29,22.0,-0.84,78.6,0.0
+Wetzikon ZH,Bubikon,S S15 S5 SN5,72.1,-0.84,61.2,0.0
+Immensee,Arth-Goldau,S3,24.0,-0.84,30.8,0.3
+Bettwiesen,Bronschhofen AMP,S10,30.7,-0.84,34.1,0.0
+St. Urban,St. Urban Ziegelei,S12,19.0,-0.84,50.0,0.0
+Cappella-Agnuzzo,Bioggio Molinazzo,S60,58.3,-0.84,70.3,0.0
+Basel SBB,Liestal,EC IC IC21 IC6 IC61 ICE,55.9,-0.84,65.5,0.6
+Zürich Leimbach,Sood-Oberleimbach,S4 SN4,71.1,-0.84,30.0,0.0
+Winkel am Zürichsee,Herrliberg-Feldmeilen,S16 S6 SN7,72.1,-0.84,61.7,0.0
+Courtemaîche,Buix,R1 R11,37.4,-0.85,50.0,0.0
+Emmenbrücke Kapf,Rothenburg Station,RE24 S1 SN1,41.9,-0.85,69.6,0.4
+St. Peter-Molinis,Peist,R16,17.3,-0.85,68.3,0.0
+Le Day,Vallorbe,R3 R4 SN,37.6,-0.85,76.0,0.4
+Mels,Flums,S17,19.0,-0.85,17.6,0.0
+Courtételle,Delémont,R R1 R2 RE,41.5,-0.85,,0.0
+Givrins,Genolier,R55,48.6,-0.85,63.6,0.0
+Lugano,Giubiasco,RE S10,36.7,-0.85,59.7,0.7
+Andelfingen,Marthalen,S S12 S33 SN3,39.7,-0.85,50.0,0.2
+Scuol-Tarasp,Ardez,RE4,13.2,-0.85,,0.0
+Combe-Tabeillon,Bollement,R36,15.1,-0.85,,0.0
+Prilly-Malley,Renens VD,R1 R2 R3 R4 R8 R9,82.1,-0.85,57.1,0.6
+Altdorf UR,Flüelen,EXT IR26 IR46 S2,37.4,-0.85,51.2,0.0
+Islikon,Frauenfeld,S24 S30 SN30,40.9,-0.85,56.0,0.0
+Liestal,Frenkendorf-Füllinsdorf,S3 S33,68.7,-0.85,61.5,0.2
+Eiken,Frick,S1,22.2,-0.85,43.8,0.0
+Möhlin,Rheinfelden,IR36 NJ RE36 S1 S11,79.6,-0.85,69.7,0.0
+Steg,Fischenthal,S26,30.0,-0.85,,0.0
+Ostermundigen,Gümligen,IC61 RE11 S1 S2,75.0,-0.85,60.8,0.2
+La Brinaz,Yverdon William Barbey,R12,8.3,-0.85,20.0,0.0
+Tobel-Affeltrangen,Märwil,S10,31.4,-0.86,31.8,0.3
+Ins,Ins Dorf,S37,30.1,-0.86,,0.3
+Rüschlikon,Thalwil,S24 S8 SN8,78.5,-0.86,35.3,0.8
+Lausanne,Morges,IR IR15 IR95,18.9,-0.86,72.7,1.2
+Bettmeralp Talstation,Grengiols,R42 R43,25.0,-0.86,77.0,0.0
+Dietlikon,Effretikon,S19 S3 S8 SN1 SN6 SN8,100.1,-0.86,38.9,0.9
+Jakobstal,Matzingen,S15,39.4,-0.86,45.5,0.0
+Oberaach,Amriswil,RE8 S10 SN30,31.6,-0.86,57.6,0.0
+La Tour-de-Trême Ronclina,Bulle,S50 S51,34.8,-0.86,52.5,0.9
+Reutlingen,Winterthur Wallrüti,S11 S29,57.0,-0.86,,0.0
+Fontanivent,Montreux,PE30 R30,12.3,-0.86,35.0,0.7
+Bürglen TG,Sulgen,S10 S5 SN30,70.5,-0.86,43.8,0.1
+Benken SG,Schänis,S17 S6,38.6,-0.87,26.9,0.0
+Weissenburg,Oberwil im Simmental,R11,19.0,-0.87,33.3,0.0
+Lamone-Cadempino,Lugano,S10 S90,42.9,-0.87,48.3,0.2
+Magliaso Paese,Magliaso,S60,58.3,-0.87,58.3,2.6
+St-Ursanne,Courgenay,R1 R2 RE,42.2,-0.87,37.5,0.0
+Monthey-Hôpital,Monthey-En Place,R72,24.9,-0.87,40.8,0.0
+Monthey-En Place,Monthey-Hôpital,R72,24.1,-0.87,87.5,0.0
+Busswil BE,Lyss,S3 S36,61.3,-0.87,46.3,0.4
+Bever,Samedan,IR38 PE R15 R38 RE3 RE38,27.4,-0.87,76.0,0.3
+Zürich HB,Sargans,IC IC3 ICE,30.4,-0.87,30.4,10.4
+Genolier Sus-Châtel,Genolier,R55,32.6,-0.87,58.2,0.4
+Grafenried,Fraubrunnen,RE5 S8,39.1,-0.87,70.6,0.0
+Muttenz,Pratteln,S1 S11 S3 S33,113.4,-0.87,54.8,0.9
+Lucens,Henniez,R9 SN,20.3,-0.87,50.0,0.0
+Châteauneuf-Conthey,Ardon,R R91,29.8,-0.87,62.2,0.8
+Worblaufen,Bern Tiefenau,S9,48.9,-0.87,,0.0
+Aigle,Montreux,EC IR IR90 IR95 REN9,34.9,-0.87,46.3,1.8
+Gluringen,Biel (Goms),R43,15.0,-0.87,70.8,0.0
+Freienbach SOB,Pfäffikon SZ,IRVAE S40,33.9,-0.87,20.0,0.5
+Les Planches (Aigle),Le Sépey,R71,19.0,-0.88,31.6,0.0
+Oberzollikofen,Worblaufen,RE5 S8,74.1,-0.88,32.8,0.2
+St-Maurice,Bex,IR IR95 R1 R2 RE33 REN9,41.4,-0.88,64.7,0.4
+Gossau SG,St. Gallen,IC1 IC5 IR13 IR55 RE13,40.0,-0.88,50.0,0.8
+Heerbrugg,St. Margrethen SG,IR13 RE13,34.9,-0.88,16.3,1.6
+Schmerikon,Blumenau,IRVAE S17 S4 S6,40.0,-0.88,39.6,0.0
+Disentis/Mustér,Sumvitg-Cumpadials,R7 RE7,16.9,-0.88,,0.4
+Aarburg-Oftringen,Olten,RE24 S23 S29 SN1,81.2,-0.88,36.7,0.5
+Rorschach Stadt,Rorschach,S2 S4 S5 SN22,57.9,-0.88,52.4,0.0
+Mels,Sargans,S17,19.7,-0.88,,0.0
+Sierre/Siders,Leuk,IR90 IR95 R91,22.1,-0.88,62.8,0.0
+Zufikon Belvédère,Berikon-Widen,S17,73.7,-0.88,29.4,0.0
+Bevaix,Gorgier-St-Aubin,R13,19.0,-0.88,83.3,0.0
+Mörschwil,Goldach,S2 S4 SN22,39.9,-0.88,50.0,0.0
+Gelterkinden,Tecknau,S3,40.3,-0.88,50.0,0.2
+Lustmühle,Niederteufen,S21 S22,49.7,-0.88,50.4,0.0
+Steinhausen Rigiblick,Steinhausen,S5,38.1,-0.88,28.8,0.0
+La Neuveville,Le Landeron,R13 R16,24.6,-0.88,55.9,0.0
+Buttes,Fleurier,R21,31.8,-0.88,,0.0
+Le Manège,Pampigny-Sévery,RR57,12.8,-0.88,63.6,0.0
+Flamatt Dorf,Neuenegg,S2,37.3,-0.88,53.6,0.0
+Visp,Sierre/Siders,EC IR90,15.9,-0.89,61.5,1.4
+Twann,La Neuveville,R13 R16,24.6,-0.89,51.4,0.0
+Goldach,St. Gallen St. Fiden,S5,18.0,-0.89,,0.0
+Niederglatt ZH,Oberglatt ZH,S9 SN9,39.6,-0.89,28.8,0.2
+Spiez,Wimmis,PEGPX RE8,8.4,-0.89,,1.7
+Chavornay,Bavois,R1 R2 SN,34.6,-0.89,52.9,0.0
+Tusinge,Prélaz-sur-Blonay,R35,18.9,-0.89,57.1,0.0
+Colombier NE Les Chézards,Areuse Littorail,R15,49.1,-0.89,40.3,0.0
+Moudon,Lucens,R8 R9 SN,36.3,-0.89,53.6,0.0
+St-Imier,Villeret,R41,20.4,-0.89,80.0,0.0
+La Large-Journée,Les Bois,R36,20.4,-0.89,67.4,0.0
+Tann-Dürnten,Wald ZH,S26,30.0,-0.89,60.0,0.0
+St. Gallen,Herisau,IRVAE RE1 SN72,40.9,-0.89,54.5,0.5
+Cully,Vevey,R1 R2 R3 R4,53.9,-0.89,51.0,1.2
+Pontresina,Punt Muragl,R15,17.7,-0.9,,0.0
+Laufen,Zwingen,S3 S31,42.9,-0.9,51.7,0.0
+Grüsch,Seewis-Pardisla,R2 R24 RE13 RE2 RE24 RE3,21.7,-0.9,53.6,0.0
+Salgesch,Sierre/Siders,R91,33.9,-0.9,44.6,0.5
+Tann-Dürnten,Rüti ZH,S26,30.0,-0.9,50.0,0.0
+Oberrieden,Thalwil,S S8 SN8,40.0,-0.9,35.6,0.2
+Pontresina,Punt Muragl Staz,R19 RE9,13.9,-0.9,70.0,0.0
+Gorgier-St-Aubin,Bevaix,R13,18.9,-0.9,45.9,0.0
+Luterbach-Attisholz,Solothurn,S20,38.3,-0.9,54.2,1.0
+Neuhausen,Schaffhausen,S S12 S24 S33 S65 S9,95.2,-0.9,46.6,0.3
+Küssnacht am Rigi,Arth-Goldau,IRVAE,13.0,-0.9,,1.1
+Guarda,Ardez,R15 R4 RE4,31.5,-0.9,47.4,0.0
+Bernina Lagalb,Bernina Diavolezza,R19 RE9,13.6,-0.9,47.6,0.0
+Bôle,Champ-du-Moulin,R21,26.9,-0.9,84.0,0.0
+Reichenau-Tamins,Bonaduz,R38 S1 S2,33.7,-0.9,42.9,0.7
+Bavois,Chavornay,R1 R2 SN,34.6,-0.9,54.5,0.0
+Koblenz Dorf,Koblenz,EXT S27 S36,37.9,-0.9,31.1,0.0
+Aathal,Uster,S14 SN5,40.1,-0.9,41.4,0.2
+Kallnach,Fräschels,S35,20.0,-0.9,,0.0
+Märstetten,Weinfelden,S24 S30 SN30,40.9,-0.9,55.6,0.0
+Arnex,La Sarraz,R3 R4 SN,40.4,-0.91,47.6,0.4
+Mendrisio,Chiasso,IC2 IC21 RE80,32.6,-0.91,48.5,1.5
+Buix,Courtemaîche,R1 R11 RE,37.4,-0.91,72.7,0.0
+Schmitten FR,Düdingen,RE3 S1,52.6,-0.91,39.5,0.2
+Gerolfingen,Täuffelen,S37,47.9,-0.91,20.0,0.0
+Landschlacht,Altnau,S1 SN71,40.5,-0.91,40.7,0.0
+Basel SBB,Olten,EC IC IC21 IC6 IC61 ICE,32.9,-0.91,55.6,2.1
+Celerina,St. Moritz,IR38 PE R15 R38 RE3 RE38,35.8,-0.91,40.4,0.7
+Moutier,Grenchen Nord,IC51 IR56 RE RE56,37.2,-0.91,41.7,0.2
+Wauwil,Nebikon,RE24 S29 SN1,41.4,-0.91,40.0,0.5
+Oberwinterthur,Winterthur,S S11 S24 S29 S30 SN30,97.8,-0.91,26.0,0.5
+Montreux,Vevey,EC IR IR90 IR95 RE33 REN9,66.7,-0.91,66.7,1.0
+Birrwil,Beinwil am See,S9,29.1,-0.91,53.3,0.0
+Cully,Lutry,R1 R2 R3,42.9,-0.92,71.1,0.2
+Cugy FR,Estavayer-le-Lac,S30,39.6,-0.92,60.8,0.5
+Realp,Hospental,R43 R44,24.3,-0.92,60.6,0.0
+Ballwil,Eschenbach LU,S9 S99,32.0,-0.92,63.6,0.0
+Rietli,Stoss AR,S24,12.7,-0.92,43.5,0.8
+Meyrin,Zimeysa,RL5 RL6,42.4,-0.92,54.8,0.0
+Oensingen,Solothurn,IC5 IR55 RE55,15.5,-0.92,52.6,0.0
+Altdorf UR,Arth-Goldau,IC IC2,9.2,-0.92,50.0,2.5
+Bellinzona,Castione-Arbedo,IR26 IR46 S10 S20 S90,92.2,-0.92,52.2,0.6
+Gruben,Schönried,PE30 R30,16.2,-0.92,75.0,0.6
+Cressier NE,Le Landeron,R13 R16,24.5,-0.92,54.5,0.0
+Moosseedorf,Zollikofen,S8,73.5,-0.92,45.2,0.0
+Epesses,Rivaz,R1 R2 R3 R4 SN,22.0,-0.92,51.6,0.0
+Moos,Köniz,S6,38.0,-0.92,37.5,0.0
+Le Sépey,Les Planches (Aigle),R71,18.0,-0.93,80.7,0.0
+Emmenbrücke Kapf,Emmenbrücke Gersag,S1 SN1,41.7,-0.93,33.8,0.2
+La Heutte,Reuchenette-Péry,R41 R42,20.7,-0.93,,0.0
+Aareschlucht Ost (Bahn),Aareschlucht West,R71,26.7,-0.93,50.0,0.0
+St-Légier-Village,St-Légier-Gare,R35,41.6,-0.93,44.7,0.0
+Neuchâtel Serrières Ruau,Auvernier Littorail,R15,48.8,-0.93,39.3,0.0
+Lavin,Guarda,R15 R4 RE4,31.5,-0.93,55.6,0.0
+Montreux,Aigle,IR IR90 IR95 REN9,38.4,-0.93,54.1,1.9
+La Large-Journée,La Chaux-d'Abel,R36,20.4,-0.93,83.6,0.0
+Erdmannlistein,Wohlen Oberdorf,S17,39.7,-0.93,35.3,0.0
+Wilen bei Wollerau,Freienbach SOB,IRVAE S40,34.0,-0.93,22.9,0.0
+Stettlen,Boll-Utzigen,S7,69.4,-0.93,52.9,0.0
+Les Cases,Allières,PE30 R30,20.0,-0.93,43.9,0.0
+La Sarraz,Cossonay-Penthalaz,R3 R4 SN,33.4,-0.93,40.0,1.5
+Gontenschwil,Zetzwil,S14,66.3,-0.93,45.7,0.0
+Kehrsatz Nord,Wabern bei Bern,S3 S31 S44,39.7,-0.93,46.2,0.0
+Worblaufen,Oberzollikofen,S8,72.5,-0.94,83.3,0.0
+Schiers,Grüsch,R2 R24 RE13 RE2 RE24 RE3,34.7,-0.94,52.6,0.4
+Lancy-Pont-Rouge,Lancy-Bachet,RE33 RL1 RL2 RL3 RL4 RL7,101.6,-0.94,59.2,0.0
+Arnex,Croy-Romainmôtier,R3 R4 SN,40.3,-0.94,59.2,0.0
+Thörishaus Dorf,Niederwangen,S1,36.0,-0.94,50.0,0.0
+Rebstein-Marbach,Heerbrugg,S2 S4,40.0,-0.94,41.3,0.0
+Morges,Lonay-Préverenges,R8 RE,19.6,-0.94,59.4,0.0
+Agno,Magliaso Paese,S60,58.3,-0.94,57.8,0.5
+Grafenried,Jegenstorf,RE5 S8,38.2,-0.94,,0.0
+Brenzikofen,Heimberg,S21 S41 S42,34.6,-0.94,39.5,0.0
+Vallorbe,Le Day,R3 R4 SN,38.4,-0.95,25.9,0.0
+Luzern Verkehrshaus,Luzern,IRVAE S3,38.0,-0.95,30.3,1.4
+Lutry,Pully,R1 R2 R3 R4 SN,78.2,-0.95,65.3,0.0
+Etagnières,Assens,RR20,64.4,-0.95,40.7,0.0
+Cheyres,Yvonand,S30,39.6,-0.95,55.8,0.0
+Moutier,Delémont,IC51 IR56 RE RE56,37.3,-0.95,48.0,0.2
+Ollon VD,Aigle,R72,32.0,-0.95,62.5,0.0
+Bätterkinden,Lohn-Lüterkofen,RE5 S8,62.9,-0.95,69.7,0.0
+Zufikon,Bibenlos-Sonnenhof,S17,73.2,-0.95,43.9,0.0
+Chamoson-St-Pierre-de-Clages,Riddes,R91,29.7,-0.95,54.9,0.8
+Buchrain,Ebikon,S1,39.7,-0.95,41.1,0.0
+La Brinaz,Valeyres-sous-Montagny,R12,9.1,-0.95,,0.0
+Herisau Wilen,Waldstatt,S23,33.7,-0.95,31.9,0.0
+Grünenmatt,Ramsei,S44 S45,36.6,-0.95,,0.0
+Sierre/Siders,St-Léonard,R91,33.9,-0.95,50.9,0.5
+Mittelmuhen,Obermuhen,S14,72.9,-0.95,37.5,0.0
+Russin,Satigny,RL5 TER,40.3,-0.96,59.6,0.0
+Schinznach Bad,Brugg AG,S29 SN1,37.8,-0.96,38.6,0.0
+Salvan,Les Marécottes,RR85,20.6,-0.96,33.3,0.0
+Bremgarten Isenlauf,Bremgarten West,S17,74.8,-0.96,31.7,0.2
+Eschenz,Stein am Rhein,S1,41.0,-0.96,46.2,0.0
+Saanenmöser,Oeschseite,PE30 R30,16.2,-0.96,61.9,0.0
+Courfaivre,Courtételle,R R1 R2 RE,41.5,-0.96,54.5,0.0
+Solothurn,Oensingen,IC5 IR55,18.3,-0.96,30.8,0.4
+Sammelplatz,Gais,S20 S21 S22,39.7,-0.96,40.9,0.0
+Assens,Echallens,RR20,64.4,-0.96,40.0,0.4
+Nidau Beunden,Nidau,S37,48.6,-0.96,80.0,0.2
+Rothenbrunnen,Rhäzüns,RE38 S S1,21.1,-0.96,,0.0
+Cazis,Thusis,R38 S S1,20.3,-0.96,35.7,0.0
+Sorengo,Lugano FLP,S60,58.3,-0.97,70.0,0.0
+Zürich Wipkingen,Zürich HB,S24,40.0,-0.97,39.6,0.6
+Salvan,Vernayaz MC,RR85,20.9,-0.97,55.6,0.0
+Steinach,Horn,S7,39.9,-0.97,29.5,0.0
+Lyssach,Hindelbank,S4 S44 S46,39.6,-0.97,41.2,0.0
+Fiesch Feriendorf,Lax,R42 R43,25.9,-0.97,62.5,0.0
+Aadorf,Guntershausen,S12 S35 SN21,40.9,-0.97,48.3,0.0
+Rüti GL,Diesbach-Betschwanden,S25 S6,20.1,-0.97,,0.0
+Winterthur Hegi,Räterschen,S12 S35 SN21,40.9,-0.97,44.4,0.0
+Pully-Nord,Lausanne,S40 S41 SN,40.3,-0.97,57.3,0.6
+Kiesen,Wichtrach,S1,36.9,-0.97,50.0,0.0
+Sursee,Zofingen,IC IR IR15 IR27,34.2,-0.97,53.1,0.4
+Bonaduz,Rhäzüns,R38 RE8 S S1 S2,47.4,-0.97,43.1,0.0
+Zug,Zürich HB,EC IC IC2 IR IR46 IR70,51.4,-0.98,34.2,3.2
+Andermatt,Nätschen,R45,14.0,-0.98,,0.0
+Moudon,Ecublens-Rue,R8 R9 SN,37.3,-0.98,43.4,0.0
+Bassins,Le Muids,R55,32.6,-0.98,47.8,1.4
+Givrins,Trélex,R55,46.5,-0.98,60.9,0.0
+Emmenmatt,Signau,S2,32.1,-0.98,31.3,0.0
+Lützelflüh-Goldbach,Hasle-Rüegsau,S4 S44,39.8,-0.98,43.8,0.4
+Oey-Diemtigen,Erlenbach im Simmental,PEGPX R11 RE12 RE8,27.6,-0.98,30.4,0.0
+Martigny,St-Maurice,EC IR IR90 IR95 RE33 REN9,37.8,-0.98,60.7,1.1
+Schindellegi-Feusisberg,Samstagern,IRVAE S13 S40,72.0,-0.98,21.4,0.0
+Altstätten SG,Buchs SG,IR13 RE13,35.0,-0.98,32.7,0.2
+Hägendorf,Wangen bei Olten,S20,38.8,-0.99,34.1,0.0
+Monthey-En Place,Monthey-Ville,R72,56.4,-0.99,48.0,1.3
+Belfaux CFF,Givisiez,EXT S30,32.5,-0.99,57.3,0.0
+Sierre/Siders,Visp,IR90,15.9,-0.99,65.2,1.0
+Pieterlen,Lengnau BE,S20,39.0,-0.99,58.2,0.0
+Champ-du-Moulin,Noiraigue,R21,26.9,-0.99,34.4,0.3
+Aarau,Olten,IC IC1 IC5 IC8 IC81 IR16,93.1,-0.99,40.2,0.7
+La Gottaz,Morges,RR56,28.1,-0.99,34.4,16.1
+Jegenstorf,Grafenried,RE5 S8,39.1,-0.99,66.7,0.0
+Litzirüti,Langwies GR,R16 RE6,18.1,-0.99,55.0,0.0
+Lessoc,Montbovon,S50,21.9,-0.99,65.6,0.0
+Bern Bümpliz Nord,Bern Brünnen Westside,S5 S52,38.7,-0.99,62.5,0.0
+Basel SBB,Laufen,IC51 IR56,34.9,-0.99,54.5,1.7
+Bern Brünnen Westside,Rosshäusern,S5,18.0,-0.99,47.1,0.0
+Schlieren,Zürich Altstetten,RE12 S11 S12 SN1 SN11,79.5,-0.99,29.1,0.8
+Aigle,St-Maurice,IR90 IR95,18.3,-0.99,61.9,2.6
+Les Hauts-Geneveys,La Chaux-de-Fonds,IR66 RE6,35.4,-0.99,35.7,0.4
+Roggwil Buchägerten,Roggwil Dorf,S12,19.4,-0.99,,0.4
+Tüscherz,Twann,R13 R16,24.6,-1.0,56.3,0.6
+St. Gallen Haggen,St. Gallen,RE1 S2 S4 S81,59.6,-1.0,25.0,0.0
+Zürich Manegg,Zürich Brunau,S4 SN4,72.4,-1.0,17.6,0.0
+Oensingen,Olten,IC5 IR55,18.3,-1.0,26.9,2.6
+Martigny,Charrat-Fully,EXT R R91,35.1,-1.0,59.4,0.3
+Zürich Wollishofen,Zürich Enge,S S2 S24 S8 SN8,77.1,-1.0,36.7,0.0
+Reichenbach im Kandertal,Frutigen,R12 RE1 RE11,25.0,-1.0,53.6,0.0
+Neumühle,Zollbrück,S4,18.7,-1.0,31.0,0.0
+Lonay-Préverenges,Renens VD,R9,16.7,-1.0,43.1,0.6
+Saanen,Gstaad,PE30 R30,16.6,-1.0,57.9,0.0
+Lucens,Moudon,R8 R9 SN,37.3,-1.0,47.1,0.0
+Lucens,Granges-Marnand,R8,15.9,-1.0,43.3,0.8
+Valendas-Sagogn,Trin,RE5,13.0,-1.0,11.1,2.4
+Ringlikon,Uitikon Waldegg,S10,56.0,-1.0,,0.0
+Rivaz,Epesses,R1 R2 R3 R4 SN,21.9,-1.01,51.9,0.0
+Stansstad,Luzern,IRLEX,17.9,-1.01,,0.4
+Buchli,Oberbipp,S11,36.7,-1.01,,0.0
+Trubschachen,Langnau i.E.,AG RE7 S6,38.4,-1.01,52.4,0.5
+Ondallaz-L'Alliaz,Lally,R35,14.8,-1.01,53.4,0.8
+Leuk,Sierre/Siders,IR IR90 IR95,19.9,-1.01,,0.0
+Roggwil-Berg,Häggenschwil-Winden,S1 SN72,39.9,-1.01,25.0,0.0
+Krummenau,Nesslau-Neu St. Johann,S2,17.0,-1.01,,0.0
+Lancy-Pont-Rouge,Genève,EXT RE33 RL1 RL2 RL3 RL4,99.4,-1.01,53.4,1.8
+Toffen,Belp,S4 S44,37.4,-1.01,57.9,0.0
+Richterswil,Wädenswil,IR35 S S2 S8 SN8,52.6,-1.01,58.1,0.0
+Olten,Liestal,EC IC IC21 IC6 IC61 ICE,22.2,-1.01,51.0,2.3
+Uetliberg,Ringlikon,S10,52.0,-1.01,,0.0
+Roggwil Schmitten,Roggwil Dorf,S12,35.7,-1.01,32.3,0.0
+Birr,Othmarsingen,S S23 S25,36.6,-1.02,47.4,0.8
+Baar,Zug,IR IR70 IR75 REN7 S24,60.9,-1.02,34.0,0.3
+Dulliken,Olten,S23 S26 S29 SN11,40.1,-1.02,46.3,0.6
+Solothurn Baseltor,Solothurn Sternen,S11,35.7,-1.02,,0.0
+Romont FR,Oron,S40 S41,18.8,-1.02,56.5,0.4
+Bern Wankdorf,Hindelbank,S44,19.0,-1.02,75.0,0.8
+Les Arnoux,Villy,R72,31.6,-1.02,52.9,0.0
+Zürich Flughafen,Winterthur,EC IC1 IC5 IC8 IC81 IR13,102.7,-1.02,35.5,2.7
+Berlingen,Steckborn,S1,41.0,-1.02,29.2,0.0
+Zofingen,Aarburg-Oftringen,RE24 S29 SN1,43.4,-1.02,30.6,0.2
+Sirnach,Wil SG,S12 S35 SN21,40.9,-1.02,25.9,0.0
+Creux-de-Genthod,Versoix,RL1 RL2 RL3 RL4 TER,76.7,-1.03,53.5,0.0
+Reinach AG Mitte,Reinach AG Nord,S14,95.1,-1.03,,0.0
+Zihlbrücke,Gampelen,S20 S5,16.8,-1.03,27.8,0.0
+Bern Wankdorf,Bern,IC S1 S11 S2 S22 S3,176.4,-1.03,50.5,0.8
+Unterterzen,Walenstadt,IR35 S17,39.0,-1.03,61.5,0.0
+Les Echenards,Les Planches (Aigle),R71,18.0,-1.03,27.8,0.0
+Glattfelden,Bülach,S9 SN65,38.8,-1.03,30.0,0.0
+Schlieren,Glanzenberg,S11 S12 SN1 SN11,79.6,-1.03,46.5,0.0
+Davos Frauenkirch,Davos Glaris,R1 R11,15.6,-1.03,13.3,0.0
+Vernayaz,Martigny,R91,33.4,-1.03,53.6,0.5
+Marin-Epagnier,Neuchâtel,S20 S21,14.9,-1.03,,1.0
+Kreuzstrasse,Stoss AR,S24,12.7,-1.03,31.3,0.0
+Genève,Nyon,IC IR IR15 IR57 IR90 IR95,40.1,-1.03,52.0,2.7
+Ins Dorf,Ins,S37,28.9,-1.03,21.4,0.0
+Bettlach,Grenchen Süd,S20,39.0,-1.03,61.9,0.0
+Lohn-Lüterkofen,Bätterkinden,RE5 S8,62.9,-1.03,81.8,0.1
+Ebligen,Oberried am Brienzersee,PELIX R70,19.7,-1.03,36.4,0.0
+Waltensburg/Vuorz,Tavanasa-Breil/Brigels,RE7,14.9,-1.03,55.6,0.0
+Evionnaz,St-Maurice,R R91,33.7,-1.03,58.8,0.3
+Grengiols,Bettmeralp Talstation,R42 R43,25.9,-1.03,62.7,0.0
+Ilanz,Castrisch,R7 RE7,18.3,-1.03,50.0,0.0
+Rueras,Dieni,R45,14.0,-1.04,,1.1
+Frick,Brugg AG,IR36 RE36 S1,39.1,-1.04,57.1,1.3
+Caslano,Magliaso,S60,58.3,-1.04,58.8,0.0
+Jona,Rüti ZH,S14 S15 S5,24.4,-1.04,54.5,0.0
+Tägerschen,Tobel-Affeltrangen,S10,31.4,-1.04,39.0,0.0
+Entlebuch,Wolhusen,RE7 S6,37.3,-1.04,46.9,1.3
+Saxon,Charrat-Fully,R91,33.7,-1.04,52.4,0.0
+Hirschberg,Appenzell,S20 S21 S22,41.1,-1.04,36.9,0.2
+Niederbipp,Oensingen,S20,36.3,-1.04,36.1,0.0
+Oberburg,Hasle-Rüegsau,S4 S41 S42 S44,60.1,-1.04,31.0,0.3
+Zug,Rotkreuz,IR IR75 REN7,20.7,-1.04,51.6,2.2
+Pully,Lutry,R1 R2 R3 R4 SN,77.2,-1.05,47.4,0.0
+Altdorf UR,Bellinzona,IC2,8.0,-1.05,37.1,7.8
+Madulain,La Punt Chamues-ch,R15 RE3,22.4,-1.05,61.3,0.0
+Solothurn West,Solothurn,S20 S21,68.1,-1.05,48.8,0.0
+Kemptthal,Effretikon,S S24 S7 SN1,39.1,-1.05,41.4,0.8
+St. Gallen Birnbäumen,St. Gallen Schülerhaus,S21 S22,49.9,-1.05,39.0,0.0
+Boltigen,Erlenbach im Simmental,PEGPX RE8,7.7,-1.05,50.0,1.0
+Zürich Schweighof,Zürich Triemli,S10,57.9,-1.05,,0.0
+Dotzigen,Busswil BE,S36,23.3,-1.05,,0.0
+Thurnen,Burgistein,S4 S44,37.5,-1.05,48.1,0.0
+St. Gallen Winkeln,Gossau SG,IC1 RE13 S1 S5 SN21 SN22,76.5,-1.06,40.0,0.0
+Sion,Martigny,EC IR IR90 IR95 REN9,38.8,-1.06,35.3,3.1
+Merlischachen,Meggen,S3,22.0,-1.06,29.5,0.0
+Lichtensteig,Dietfurt,S9,38.8,-1.06,29.4,0.0
+Zernez,Cinuos-chel-Brail,R15 RE3,16.9,-1.06,43.5,1.4
+Geschinen,Münster VS,R43,15.0,-1.06,72.3,0.0
+Zürich Brunau,Zürich Manegg,S4 SN4,71.4,-1.06,,0.0
+Büren zum Hof,Fraubrunnen,RE5 S8,38.2,-1.06,,0.0
+Oberried am Brienzersee,Niederried,PELIX R70,19.7,-1.06,19.4,0.0
+Martigny,Vernayaz,R R91,33.7,-1.06,40.7,0.0
+Richterswil,Pfäffikon SZ,IR35 S2,36.3,-1.06,49.0,0.5
+Matten i.S.,St. Stephan,R31 R32,22.1,-1.06,,0.0
+Sarnen Nord,Sarnen,S5 S55,41.9,-1.07,24.1,0.0
+Etagnières,Les Ripes,RR20,64.6,-1.07,37.0,0.0
+Eglisau,Bülach,S36,18.7,-1.07,20.0,0.0
+Olten,Basel SBB,EC IC21 IC6 IC61 IR26 IR27,30.8,-1.07,47.1,2.0
+La Sagne-Eglise,La Sagne,R22,16.6,-1.07,8.3,1.1
+Courgenay,Porrentruy,R1 R2 RE,42.2,-1.07,41.7,0.0
+St. Gallen,Rorschach,IC5 IR13 RE13,49.0,-1.07,25.0,0.2
+Killwangen-Spreitenbach,Mellingen Heitersberg,S11 SN11,36.7,-1.07,37.3,0.5
+Oberwald,Obergesteln,R43,15.0,-1.07,66.7,0.6
+Eglisau,Hüntwangen-Wil,S65 S9 SN65,39.6,-1.07,37.5,0.0
+Steigbach,Bühler,S21 S22,39.7,-1.07,42.6,0.0
+Renens VD,Lonay-Préverenges,R9,16.9,-1.07,50.0,0.5
+Aarwangen Vorstadt,Aarwangen,S11,34.4,-1.07,21.4,0.0
+Hasle LU,Schüpfheim,RE7 S6,20.4,-1.07,50.0,0.0
+Morges,Lausanne,IC IR IR15 IR95,19.3,-1.07,50.0,0.8
+Giswil,Sachseln,PELIX,16.9,-1.07,,0.0
+Müllheim-Wigoltingen,Hüttlingen-Mettendorf,S24 S30 SN30,40.1,-1.07,37.9,0.0
+Thun,Spiez,EC EXT IC IC6 IC61 IC8,67.6,-1.07,54.8,0.5
+Poschiavo,Li Curt,R19,8.0,-1.08,40.0,1.2
+Neuchâtel-Serrières,Neuchâtel,R R13 R21 TER,46.7,-1.08,50.0,0.5
+Brünig-Hasliberg,Meiringen,IRLIX PE PELIX,19.0,-1.08,43.1,0.5
+Hergiswil NW,Hergiswil Matt,S4 S5,79.0,-1.08,45.2,0.0
+Salgesch,Leuk,R91,34.6,-1.08,62.0,0.0
+Baar Neufeld,Baar,S1,63.7,-1.08,31.2,0.0
+Les Combes,Flendruz,PE30 R30,16.8,-1.08,48.8,1.3
+Pully,Lausanne,R1 R2 R3 R4 SN,78.2,-1.08,54.4,0.5
+Bussigny,Cossonay-Penthalaz,R3 R4 SN,40.2,-1.08,63.4,1.3
+Netstal,Näfels-Mollis,S25 S6,34.9,-1.09,17.0,0.0
+Zürich Oerlikon,Bülach,RE48 S9,19.3,-1.09,45.5,1.2
+Neuenegg,Laupen BE,S2,37.3,-1.09,61.1,0.0
+Taverne-Torricella,Lamone-Cadempino,S10 S90,42.9,-1.09,31.3,0.0
+Sumvitg-Cumpadials,Rabius-Surrein,R7 RE7,16.9,-1.09,,0.0
+Villy,Les Arnoux,R72,32.0,-1.09,37.9,0.0
+St-Prex,Morges,R8 R9 RE RE33 SN,37.9,-1.09,47.7,0.0
+Murgenthal,Rothrist,S23,37.9,-1.09,52.6,0.2
+Leysin-Feydey,Leysin-Grand-Hôtel,R70,22.4,-1.09,42.9,0.0
+Guntershausen,Aadorf,S12 S35 SN21,40.1,-1.09,61.3,0.0
+Rorschach Stadt,Goldach,S2 S4 S5 SN22,58.3,-1.09,33.7,0.0
+Delémont,Laufen,IC51 IR56 S3,38.0,-1.09,78.6,1.5
+Neuhausen,Andelfingen,S24,15.8,-1.09,,0.5
+Fribourg/Freiburg,Lausanne,IC IC1,17.0,-1.09,20.0,4.6
+Rueun,Waltensburg/Vuorz,RE7,14.9,-1.09,50.0,0.0
+Brügg BE,Biel/Bienne,S3,38.7,-1.1,32.4,1.8
+Worblaufen,Bern,RE5 S7 S8,133.1,-1.1,31.7,0.5
+Davos Wiesen,Filisur,R1 R11,15.6,-1.1,38.1,1.1
+Lachen SZ,Siebnen-Wangen,IR35 S2 S25 S8,55.4,-1.1,42.3,0.0
+Schübelbach-Buttikon,Siebnen-Wangen,S S2 S27 S8,11.8,-1.1,35.7,0.0
+Luzern Allmend/Messe,Kriens Mattenhof,S4 S41 S5,86.1,-1.1,20.0,0.0
+Walchwil Hörndli,Zug Oberwil,S2,31.9,-1.1,36.5,0.0
+Zürich HB,Thalwil,IR35 IR70 IR75 REN7 S24 S8,30.6,-1.1,41.4,1.9
+Les Deurres,Corcelles-Peseux,R23,33.0,-1.1,50.0,0.0
+Liestal,Olten,EC IC IC21 IC6 IC61 ICE,20.0,-1.1,44.7,1.3
+Nyon,Morges,IC IR IR15 IR95,34.8,-1.1,41.7,3.2
+Grenchen Süd,Solothurn,IC5 IR55,22.9,-1.1,40.4,0.0
+St. Gallen Notkersegg,Schwarzer Bären,S21 S22,49.9,-1.1,46.3,0.0
+Steinibach,Unterzollikofen,S9,48.2,-1.1,70.0,0.0
+Genève-Champel,Genève-Eaux-Vives,EXT RE33 RL1 RL2 RL3 RL4,102.3,-1.1,51.8,0.0
+Grésaley,Sugnens,RR20,40.3,-1.1,50.0,0.0
+Pont du Rhône,Corbier,R72,31.6,-1.1,51.5,0.0
+St. Niklaus VS,Kalpetran,R41 R42,31.8,-1.1,60.0,0.0
+Rupperswil,Aarau,S11 S23 S26 S29 SN1 SN11,59.6,-1.1,40.0,0.0
+Romont FR,Fribourg/Freiburg,IC IC1 IR15 RE2 RE3 REN1,53.8,-1.1,48.6,3.9
+Landquart,Chur,IC IC3 ICE IR13 IR35 S12,103.4,-1.1,46.5,0.7
+Lavorgo,Bodio TI,EXT IR26 IR46 S10,17.9,-1.11,50.0,0.4
+Münsingen,Bern,EXT IC61 RE1 RE12,14.9,-1.11,40.0,3.3
+Massongex,Monthey,R R90 R91,35.4,-1.11,46.1,0.0
+Eyholz,Visp,R42 R43,35.0,-1.11,61.4,0.2
+Riazzino,Cadenazzo,RE RE80 RE84 S20,72.9,-1.11,23.9,1.0
+Utzenstorf,Wiler,S41 S44,39.6,-1.11,21.1,0.0
+Uster,Wetzikon ZH,S15 S5,73.9,-1.11,61.9,0.4
+Oberalppass,Nätschen,R45,13.9,-1.11,35.0,0.6
+Peist,Langwies GR,R16,17.3,-1.11,70.5,0.6
+Steinen,Arth-Goldau,IR26 IR46 S2 S3,43.7,-1.11,29.6,0.2
+Pratteln Salina Raurica,Pratteln,S1,41.1,-1.11,49.2,0.0
+Morges,Renens VD,IR90 IR95 RE33,56.6,-1.11,47.7,1.2
+Flawil,Uzwil,IC IC1 IR13 IR55 RE13 S1,78.1,-1.11,36.6,0.7
+Gontenschwil,Oberkulm,S14,65.3,-1.11,61.5,0.2
+Ossingen,Stammheim,S29,29.9,-1.11,,0.0
+Paradiso,Mendrisio,RE RE80 RE84,29.7,-1.11,52.5,1.1
+Ardez,Scuol-Tarasp,RE4,13.2,-1.12,,0.6
+Nottwil,Sempach-Neuenkirch,RE24 S1 SN1,41.5,-1.12,20.7,0.4
+Cinuos-chel-Brail,S-chanf,R15 RE3,16.9,-1.12,58.3,0.0
+Rheinfelden,Möhlin,IR36 RE36 S1 S11,82.2,-1.12,40.0,0.0
+Bassersdorf,Zürich Flughafen,S S24,40.7,-1.12,30.6,0.4
+Männedorf,Stäfa,S16 S20 S7 SN7,43.3,-1.12,50.7,0.0
+Trin,Valendas-Sagogn,RE5 RE7,13.9,-1.12,10.0,1.1
+Grengiols,Lax,R42 R43,25.0,-1.12,58.0,0.0
+Thalwil,Baar,IR70 IR75 REN7,19.9,-1.12,33.3,2.5
+Arnegg,Hauptwil,S5,36.3,-1.12,7.1,0.0
+Ittigen bei Bern,Papiermühle,S7,93.1,-1.12,,0.0
+Bodio TI,Lavorgo,IR26 IR46 S10,16.7,-1.12,41.2,1.8
+Thun,Bern,EC IC IC6 IC61 IC8 IC81,51.2,-1.13,36.6,2.7
+Fehraltorf,Pfäffikon ZH,S19 S3 SN8,46.1,-1.13,43.6,0.0
+Davos Frauenkirch,Davos Platz,R1 R11,15.6,-1.13,32.2,0.6
+Chambrelien,Neuchâtel,IR66 RE6,37.9,-1.13,33.3,1.2
+Martigny,Aigle,IR95,15.4,-1.13,28.6,0.5
+Rosshäusern,Bern Brünnen Westside,S5,18.0,-1.13,50.0,0.0
+Mettmenstetten,Knonau,S5 SN5,40.1,-1.13,57.1,0.0
+Gordola,Tenero,RE80 S20,70.9,-1.13,40.0,0.0
+Erlen,Sulgen,S10 SN30,31.9,-1.13,57.1,0.0
+Uetendorf Allmend,Thun,S4 S44,39.0,-1.13,52.3,0.0
+Oberdiessbach,Heimberg,S41,18.0,-1.13,41.7,0.0
+Pfäffikon SZ,Rapperswil SG,IR35 IRVAE S40 S5 S8,54.0,-1.14,26.0,0.3
+St. Gallen Marktplatz,St. Gallen Spisertor,S21 S22,49.5,-1.14,42.2,0.0
+Rodels-Realta,Rothenbrunnen,RE38 S S1,21.1,-1.14,30.0,0.7
+Rosshäusern,Gümmenen,S5 S52,38.7,-1.14,40.0,0.0
+Bever,La Punt Chamues-ch,R15 RE3,22.8,-1.14,60.0,0.0
+S-chanf,Cinuos-chel-Brail,R15 RE3,16.9,-1.14,60.0,0.5
+Bossière,La Conversion,S40 S41 SN,21.5,-1.14,59.6,0.0
+Steinegg,Appenzell,S23,24.7,-1.14,,0.0
+Kerzers,Bern Brünnen Westside,IR66,17.0,-1.14,,0.0
+Urdorf,Zürich Altstetten,S14 S5 SN5,70.0,-1.14,33.0,0.2
+Saas im Prättigau,Küblis,R2 R24 RE13 RE2 RE24 RE3,20.7,-1.14,44.8,0.4
+Rodels-Realta,Cazis,R38 S S1,20.3,-1.14,33.3,0.0
+Riedholz,Flumenthal,S11,35.7,-1.14,38.5,0.0
+Rapperswil SG,Pfäffikon SZ,IRVAE S40 S5 S8,53.5,-1.14,30.6,0.0
+Neuhausen Rheinfall,Jestetten,S65 S9 SN65,38.8,-1.14,42.6,0.0
+Rheineck,St. Margrethen SG,S2 S4 S5 SN22,56.5,-1.15,47.5,0.1
+Geschinen,Ulrichen,R43,15.0,-1.15,94.1,0.0
+Gonten,Jakobsbad,S23,33.7,-1.15,22.2,0.0
+Reppischhof,Rudolfstetten,S17,72.9,-1.15,21.6,0.0
+Brügg BE,Studen BE,S3,38.0,-1.15,46.3,0.0
+Burgistein,Thurnen,S4 S44,37.5,-1.15,31.3,0.0
+Ependes VD,Yverdon-les-Bains,R1 R2 SN,24.0,-1.15,40.0,5.9
+Mitlödi,Schwanden GL,S25 S6,35.1,-1.16,11.1,0.0
+Palézieux-Village,Palézieux,R8 R9 SN,37.3,-1.16,35.7,0.0
+Im Holz,Oberdorf SO,S21,19.4,-1.16,29.3,0.0
+Brienz,Brienzwiler,PELIX R70,18.7,-1.16,36.8,0.0
+Ennenda,Mitlödi,S25 S6,35.1,-1.16,13.9,0.0
+Genève,Genève-Aéroport,IC IC1 IR IR15 IR57 IR90,84.1,-1.16,58.5,0.3
+Au ZH,Wädenswil,S2 S8 SN8,40.1,-1.16,36.4,0.4
+Schalunen,Bätterkinden,RE5 S8,39.3,-1.16,85.7,0.0
+Oberdiessbach,Konolfingen,S41,18.7,-1.16,6.3,0.0
+Bern Wankdorf,Zollikofen,S3 S31 S4,80.1,-1.16,36.8,0.1
+Versam-Safien,Castrisch,RE7,12.0,-1.16,53.3,0.0
+Exergillod,Plambuit,R71,18.0,-1.17,69.3,0.0
+Solothurn,Olten,IC5 IR55,19.6,-1.17,38.3,1.4
+Wartensee,Wienacht-Tobel,S25,15.7,-1.17,17.0,0.0
+Genolier Sus-Châtel,Genolier clinique/campus,R55,34.8,-1.17,40.7,0.0
+Oberrüti,Sins,S26,36.6,-1.17,29.7,0.0
+Bleien Liebegg,Teufenthal AG,S14,66.3,-1.17,27.1,0.0
+St. Niklaus VS,Herbriggen,R41 R42,30.9,-1.17,51.2,6.9
+Immensee,Küssnacht am Rigi,S3,22.0,-1.18,28.3,0.0
+Fribourg/Freiburg,Bern,IC IC1 IR15,36.8,-1.18,48.9,1.1
+Mägenwil,Othmarsingen,S11 SN11,39.3,-1.18,39.3,0.4
+Chiasso,Lugano,EC EXT IC2,15.1,-1.18,78.6,3.1
+Deisswil,Bolligen,S7,69.4,-1.18,,0.0
+Aarau,Wildegg,RE12,19.0,-1.18,54.5,0.8
+Suberg-Grossaffoltern,Lyss,IR65 S3,39.0,-1.18,44.0,0.0
+Turtmann,Leuk,R91,33.9,-1.18,31.0,0.0
+Illnau,Effretikon,EXT S19 S3 SN8,46.4,-1.18,23.8,0.2
+Zug,Arth-Goldau,EC IC IC2 IR46,31.9,-1.18,37.4,1.4
+Eschenbach LU,Waldibrücke,S9 S99,32.0,-1.18,62.6,0.0
+Faoug,Avenches,R9 S5 S52 SN,40.0,-1.18,48.4,0.0
+Acla da Fontauna,Segnas,R45,14.0,-1.18,66.7,0.0
+Uetendorf,Uetendorf Allmend,S4 S44,39.0,-1.18,58.0,0.0
+Ringoldingen,Därstetten,R11,19.0,-1.18,39.6,0.0
+Urdorf Weihermatt,Birmensdorf ZH,S14 S5 SN5,71.2,-1.18,51.9,0.1
+Renens VD,Yverdon-les-Bains,IC5 IC51 REN5,34.2,-1.18,39.0,3.6
+Granges-Marnand,Payerne,R8 R9 SN,36.2,-1.19,34.3,0.0
+Fribourg/Freiburg,Romont FR,IC IR15 RE2 RE3 REN1 SN,53.9,-1.19,43.1,1.0
+Langwiesen,Feuerthalen,S1 SN3,40.6,-1.19,50.0,0.0
+Rorschach Hafen,Rorschach,S25 S7,47.9,-1.19,20.0,0.2
+Bonstetten-Wettswil,Hedingen,S14 S5 SN5,71.5,-1.19,47.0,0.0
+Rothenthurm,Biberbrugg,IRVAE,16.7,-1.19,40.0,0.0
+Segnas,Mumpé Tujetsch,R45,14.0,-1.19,50.0,0.0
+Yverdon-les-Bains,Grandson,R1 R13 R2 SN,39.9,-1.19,45.4,0.2
+Croy-Romainmôtier,Le Day,R4,19.7,-1.2,59.1,0.0
+Arth-Goldau,Küssnacht am Rigi,IRVAE S3,14.0,-1.2,29.4,0.0
+Sachseln,Giswil,PELIX,16.9,-1.2,81.8,0.0
+Cheseaux,Les Ripes,RR20,64.4,-1.2,47.8,0.0
+Romont FR,Palézieux,IC IR15 REN1 SN,19.9,-1.2,65.4,0.4
+Tschamut-Selva,Oberalppass,R45,13.8,-1.2,45.9,0.6
+Burgholz,Wimmis,R11,19.0,-1.2,50.0,0.0
+Jegenstorf,Bätterkinden,RE5,16.7,-1.2,,0.4
+Niederweningen Dorf,Niederweningen,S15,38.6,-1.2,47.3,0.0
+Sembrancher,Etiez,R R81,18.4,-1.2,69.1,0.9
+Trin,Chur,RE5,13.0,-1.2,30.8,2.6
+Rotkreuz,Luzern,IR IR75 REN7,20.7,-1.21,40.4,1.5
+Hergiswil Matt,Horw,S4 S5,79.0,-1.21,33.3,0.0
+Müntschemier,Ins,IR66 S S5 S52,29.4,-1.21,55.0,0.3
+Glovelier,Bassecourt,R R1 R2 RE,41.5,-1.21,,0.0
+Bellach,Selzach,S20,39.0,-1.21,35.5,0.2
+Denges-Echandens,Lonay-Préverenges,R8 R9 SN,23.0,-1.21,49.0,0.0
+Trélex dépôt,Trélex,R55,48.7,-1.21,39.9,0.2
+Killwangen-Spreitenbach,Dietikon,RE12 S11 S12 SN1 SN11,79.6,-1.21,30.3,0.9
+Schwarzwasserbrücke,Mittelhäusern,S6,38.0,-1.22,50.0,0.0
+Tuilerie,Montricher,RR57,12.8,-1.22,48.9,0.0
+La Tine,Rossinière,PE30 R30,16.6,-1.22,66.7,0.0
+Walchwil Hörndli,Walchwil,S2,31.9,-1.22,26.7,0.0
+Vufflens-le-Château,Chigny,RR56,28.1,-1.22,39.8,0.4
+Zürich Hardbrücke,Zürich Oerlikon,S15 S16 S21 S3 S6 S7,200.7,-1.22,30.2,0.3
+Sargans,Flums,IR35,19.7,-1.22,42.9,0.0
+Grüenfeld,Burghalden,S13,39.4,-1.22,17.1,0.0
+Urtenen,Schönbühl RBS,S8,73.4,-1.22,52.6,0.0
+Biberist RBS,Lohn-Lüterkofen,RE5 S8,62.8,-1.22,,0.1
+Henggart,Andelfingen,S12 S24 S33 SN3,39.1,-1.22,23.5,0.0
+Itingen,Sissach,S3 S33,44.4,-1.22,43.9,0.0
+Melide,Maroggia-Melano,RE80 S10 S90,60.4,-1.22,40.3,0.3
+Zollbrück,Ramsei,S4,18.7,-1.22,,0.0
+Rheinfelden Augarten,Rheinfelden,S1,41.4,-1.22,30.9,0.0
+Essert-Pittet,Yverdon-les-Bains,R1,15.9,-1.22,27.8,0.6
+La Presta Mines d'asphalte,Couvet,EXT R21,27.2,-1.22,50.0,0.0
+Ringgenberg,Interlaken Ost,R70,18.7,-1.22,22.7,0.0
+Glattfelden,Eglisau,S65 S9 SN65,39.6,-1.23,36.0,0.0
+Olten,Bern,EC IC IC1 IC6 IC61 IC8,57.4,-1.23,37.0,4.3
+Mumpf,Stein-Säckingen,S1,41.4,-1.23,38.2,0.0
+Walterswil-Striegel,Safenwil,S28,36.7,-1.23,30.8,0.0
+Paradiso,Lugano,RE RE80 S10 S90,90.5,-1.23,51.0,0.6
+Rheinfelden,Basel SBB,IR36 NJ RE36,36.0,-1.23,36.8,1.2
+Sisikon,Brunnen,IR26 IR46 S2,20.9,-1.23,50.0,0.0
+Stein-Säckingen,Mumpf,S1,41.1,-1.23,52.8,0.2
+Bussigny,Vufflens-la-Ville,R1 R2 SN,40.5,-1.23,42.1,1.2
+Sugiez,Ins,S20 S21,37.6,-1.23,55.6,0.0
+Courfaivre,Bassecourt,R1 R2 RE,42.2,-1.23,35.0,0.0
+Corgémont,Cortébert,R41 RE,20.7,-1.23,76.5,0.0
+Wiesengrund,Wängi,S15,39.4,-1.23,37.3,0.0
+Thurnen,Kaufdorf,S4 S44,37.4,-1.23,24.4,0.0
+Zernez,Klosters Platz,RE3,11.1,-1.23,,2.7
+Freienbach SBB,Pfäffikon SZ,S8 SN8,17.0,-1.23,33.3,0.0
+Rhäzüns,Thusis,RE8,13.0,-1.23,21.1,0.0
+Six-Fontaines,Baulmes,R12 R22,28.2,-1.24,28.2,0.0
+Malans GR,Seewis-Pardisla,R2 RE1 RE13 RE2 RE4 S,21.7,-1.24,42.5,0.8
+St-Blaise CFF,Neuchâtel,R13 R16,24.6,-1.24,56.3,0.0
+Zollikon,Zürich Tiefenbrunnen,S16 S6 SN7,73.8,-1.24,32.9,0.0
+Gampelen,Ins,S20 S21 S5,17.7,-1.24,34.8,0.4
+Corcelles BE,Crémines,S21,17.9,-1.24,41.7,0.0
+St-Maurice,Aigle,EC IR90,17.2,-1.24,48.1,0.5
+Zweisimmen,Saanenmöser,PEGPX R32,8.4,-1.24,,2.8
+Massongex,St-Maurice,R91,35.6,-1.24,44.6,1.0
+Renan BE,La Chaux-de-Fonds,R41 RE,20.7,-1.24,50.0,0.0
+Boltigen,Zweisimmen,PEGPX R11 RE8,23.4,-1.24,47.1,0.6
+Bonaduz,Domat/Ems,PEBEX RE8,13.0,-1.24,,0.0
+Rotkreuz,Zug,IR75 REN7,19.3,-1.25,33.3,0.4
+Olten Hammer,Olten,S20,38.6,-1.25,23.5,0.0
+Bad Ragaz,Sargans,IR13 IR35 S12,73.6,-1.25,40.5,0.1
+Thusis,Reichenau-Tamins,IR38,12.9,-1.25,,0.0
+Vernand-Camarès,Bel-Air LEB,RR20,63.1,-1.25,45.2,0.0
+Bilten,Ziegelbrücke,S2 S27 S8,11.1,-1.26,17.4,0.0
+Roggwil-Wynau,Langenthal,S23,36.9,-1.26,48.8,0.2
+Klosters Dorf,Saas im Prättigau,R2 R24 RE13 RE2 RE24 RE3,8.7,-1.26,37.5,0.0
+Herbriggen,Randa,R41 R42,30.9,-1.26,57.9,0.4
+Lohn-Lüterkofen,Biberist RBS,RE5 S8,62.8,-1.26,51.6,0.0
+En Charnet,Val-d'Illiez,R72,24.1,-1.26,20.0,0.0
+Dübendorf,Stettbach,S9 SN9,38.9,-1.26,11.8,0.4
+Interlaken West,Spiez,IC61 IC81 ICE PEGPX RE8 RE9,39.4,-1.26,21.9,0.8
+Muhen Nord,Oberentfelden Engelplatz,S14,113.9,-1.27,11.1,0.2
+Kölliken Oberdorf,Safenwil,S28,36.6,-1.27,20.2,0.0
+Giubiasco,Bellinzona,IR26 IR46 RE S10 S20 S30,101.6,-1.27,41.8,0.9
+Union-Prilly,Lausanne-Chauderon,RR20,63.2,-1.27,41.7,0.0
+Ballens,Bière,RR56,28.1,-1.27,48.0,2.5
+Oberentfelden,Suhr,S28,35.4,-1.27,50.0,0.0
+Oberrüti,Rotkreuz,S26,37.9,-1.27,38.0,0.4
+Klingnau,Koblenz,S19 S27,41.6,-1.27,25.8,0.2
+Lütschental,Zweilütschinen,R61,32.0,-1.27,39.7,0.5
+Sierre/Siders,Sion,EC IR IR90 IR95,35.8,-1.28,60.0,0.6
+Essert-sous-Champvent,Vuiteboeuf,R12,9.3,-1.28,20.0,0.0
+Neuchâtel,Biel/Bienne,IC5 IC51 REN5,31.8,-1.28,52.9,2.7
+Caslano,Ponte Tresa,S60,58.3,-1.28,51.0,0.0
+Bern Europaplatz,Bern,S1 S2 S3 S31 S44 S6,174.4,-1.28,30.0,0.6
+Emmenmatt,Langnau i.E.,S2,32.1,-1.28,41.3,0.3
+Sion,Sierre/Siders,IR90 IR95,37.4,-1.28,67.1,0.2
+Courchavon,Porrentruy,R1 R11 RE,37.4,-1.28,,0.0
+Lonay-Préverenges,Morges,R8,19.6,-1.28,48.5,0.4
+Au SG,Heerbrugg,S13 S2 S4 SN22,40.2,-1.28,28.2,0.0
+Bioggio Molinazzo,Bioggio,S60,58.3,-1.28,61.3,0.6
+Waltensburg/Vuorz,Rueun,R7 RE7,16.9,-1.28,,0.0
+Domat/Ems,Bonaduz,RE8,13.0,-1.28,,0.0
+Siebnen-Wangen,Ziegelbrücke,IR35 S2 S25,61.8,-1.29,28.7,0.3
+Zwingen,Grellingen,S3 S31,42.9,-1.29,50.0,0.0
+Kölliken Oberdorf,Kölliken,S28,36.8,-1.29,21.7,0.2
+Zug Schutzengel,Zug,S1,65.1,-1.29,28.0,0.0
+S. Antonino,Cadenazzo,RE80 S20 S30,80.0,-1.29,37.4,0.4
+Zürich Stadelhofen,Meilen,S7,38.0,-1.29,34.3,1.9
+Nidfurn-Haslen,Leuggelbach,S25 S6,19.4,-1.29,,0.0
+Peist,St. Peter-Molinis,R16,17.3,-1.29,47.4,0.0
+Brig,Iselle di Trasquera,EC RE1,11.5,-1.29,,0.0
+Bazenheid,Lütisburg,S9,37.9,-1.29,14.9,0.0
+Klosters Platz,Zernez,RE3,11.0,-1.29,,0.7
+Sendy-Sollard,Chamby,PE30 R30 R34,24.5,-1.29,35.6,0.0
+Lottstetten,Rafz,S9 SN65,28.8,-1.29,34.5,0.0
+Vevey,Lausanne,EC IR IR90 IR95 RE33 REN9,70.2,-1.29,45.6,2.2
+Felsberg,Chur West,R7 S S1 S2,32.1,-1.29,25.0,0.0
+Châteauneuf-Conthey,Sion,EXT R R91,35.8,-1.3,57.9,0.3
+Neuhausen Rheinfall,Neuhausen,S65 S9,39.7,-1.3,27.3,0.0
+Zürich Hardbrücke,Zürich HB,S S11 S12 S15 S16 S20,354.5,-1.3,26.9,0.4
+Zürich Tiefenbrunnen,Zürich Stadelhofen,S16 S6 S7 SN7,78.8,-1.3,26.5,0.2
+Morges-St-Jean,Morges,R8 R9 SN,20.2,-1.3,47.2,0.0
+Mörel,Bettmeralp Talstation,R42 R43,25.0,-1.3,72.4,0.0
+Boll-Utzigen,Stettlen,S7,69.4,-1.31,38.5,0.0
+Baar,Zürich HB,IC2 IR75,10.3,-1.31,40.5,0.9
+Henggart,Hettlingen,S12 S33 SN3,38.8,-1.31,29.6,0.0
+Nyon,Genève,EC IR15 IR57 IR90 IR95,39.5,-1.31,38.2,3.5
+Gümmenen,Kerzers,S5 S52,38.7,-1.31,,0.0
+S. Antonino,Giubiasco,S20 S30,42.3,-1.31,28.7,0.2
+Belp Steinbach,Kehrsatz,S3 S31 S44,39.7,-1.31,33.3,0.0
+Fürgangen-Bellwald Talstation,Niederwald,R43,15.0,-1.31,62.0,0.0
+Reinach AG,Menziken,S14,66.2,-1.31,41.9,0.0
+Lachen SZ,Pfäffikon SZ,S25,14.9,-1.31,,0.5
+Cormoret,Courtelary,R41,20.4,-1.31,,0.0
+Bern Weissenbühl,Wabern bei Bern,S3 S31 S4 S44,60.4,-1.31,42.2,0.1
+Stöckli,St. Stephan,R31 R32,22.1,-1.31,17.7,0.4
+Turgi,Brugg AG,RE12 S12 S23 S29 SN1,111.4,-1.32,31.9,0.1
+Liestal,Basel SBB,EC IC IC21 IC6 IC61 ICE,58.8,-1.32,51.2,1.2
+Schönbühl RBS,Urtenen,RE5 S8,72.5,-1.32,30.2,0.0
+Schüpfen,Münchenbuchsee,S3 S31,40.9,-1.32,38.5,0.0
+Jakobsbad,Urnäsch,S23,33.7,-1.32,21.2,0.0
+St. Erhard-Knutwil,Sursee,S29,22.0,-1.32,59.1,0.0
+Schindellegi-Feusisberg,Biberbrugg,IRVAE S13 S40,72.7,-1.32,19.0,0.0
+Versam-Safien,Reichenau-Tamins,RE7,12.0,-1.32,18.2,1.4
+Kilchberg ZH,Zürich Wollishofen,S S2 S24 S8 SN8,77.1,-1.33,29.2,0.1
+Neuenhof,Wettingen,S12 SN1,40.1,-1.33,36.6,0.0
+Prilly-Chasseur,Union-Prilly,RR20,63.2,-1.33,31.4,0.0
+Zürich Wipkingen,Zürich Oerlikon,S S24,39.6,-1.33,41.4,0.0
+Blankenburg,Zweisimmen,R31 R32,22.1,-1.33,21.4,1.2
+La Roulaz,Leysin-Village,R70,23.7,-1.34,31.4,0.0
+Cugy FR,Payerne,EXT S30,38.4,-1.34,47.0,0.7
+Oberalppass,Tschamut-Selva,R45,13.8,-1.34,,0.0
+Steinmaur,Dielsdorf,S15,37.9,-1.34,44.4,0.0
+Lütisburg,Bazenheid,S9,38.9,-1.34,25.0,0.0
+Bernina Suot,Bernina Diavolezza,R19 RE9,13.6,-1.34,23.5,0.0
+Zürich Hardbrücke,Zürich Altstetten,S11 S12 S5 SN1 SN11 SN5,118.5,-1.34,34.2,0.3
+Zürich Wollishofen,Kilchberg ZH,S24 S8 SN8,78.5,-1.35,22.8,0.0
+Palézieux-Village,Châtillens,R8 R9 SN,36.3,-1.35,44.4,0.0
+Sihlau,Langnau-Gattikon,S4,7.8,-1.35,,0.0
+Wolhusen Weid,Menznau,S6 S7,37.6,-1.35,36.4,0.0
+Biberegg,Rothenthurm,IRVAE S31,17.7,-1.35,23.5,0.0
+Minusio,Tenero,RE RE80 RE84 S20,72.8,-1.35,20.0,0.0
+Villars-sur-Glâne,Avry-Matran,R S40 S41,34.4,-1.36,40.0,0.0
+Arth-Goldau,Bellinzona,EC EXT IC IC2 IC21,23.4,-1.36,29.2,3.6
+Muttenz,Basel SBB,IR36 S1 S11 S3 S32 S33,112.9,-1.36,29.1,0.8
+Biel (Goms),Blitzingen,R43,15.0,-1.36,64.7,0.0
+Nätschen,Oberalppass,R45,14.0,-1.36,54.5,0.0
+La Combe,Bollement,R36,15.1,-1.36,15.6,0.0
+Winterthur,Andelfingen,S S24,16.6,-1.36,60.0,0.0
+Schönried,Saanenmöser,PE30 PEGPX R30 R32,25.4,-1.36,56.3,0.0
+Sur Roche,Echallens,RR20,40.3,-1.36,58.8,0.0
+St-Blaise-Lac,Marin-Epagnier,S20 S5,32.6,-1.36,24.2,0.2
+Le Pont,Le Day,R4,19.0,-1.37,26.7,2.0
+Otelfingen Golfpark,Otelfingen,S6,37.0,-1.37,40.9,0.0
+Biel Mett,Biel/Bienne,S20,39.0,-1.37,33.3,1.7
+Emmenbrücke,Luzern,RE24 S1 S9 S99 SN1,93.6,-1.37,45.7,0.7
+Ospizio Bernina,Bernina Lagalb,R19 RE9,13.6,-1.37,50.0,0.0
+Minusio,Locarno,RE80 S20,70.4,-1.37,35.8,0.0
+Rämismühle-Zell,Turbenthal,S11 S26,45.6,-1.37,8.3,0.0
+Reutlingen,Seuzach,S11 S29,57.7,-1.37,26.1,0.0
+Sennhof-Kyburg,Winterthur Seen,S11 S26,57.9,-1.37,7.1,0.0
+Kaltbrunn,Wattwil,IRVAE S4,20.1,-1.37,45.5,0.0
+Rivera-Bironico,Giubiasco,RE S10 S90,42.5,-1.37,36.8,0.4
+Erlenbach im Simmental,Boltigen,PEGPX RE8,8.4,-1.37,,3.6
+Steinhausen,Knonau,S5,38.3,-1.37,10.2,0.0
+Mörigen,Lattrigen,S37,50.1,-1.37,54.5,0.0
+La Givrine,La Cure,R55,15.8,-1.37,51.3,0.0
+Hunzenschwil,Suhr,S28,35.2,-1.37,28.0,0.4
+Hochdorf Schönau,Hochdorf,S9 S99,32.4,-1.37,47.6,0.0
+Winterthur Wallrüti,Oberwinterthur,S11 S29,57.0,-1.37,24.4,0.0
+Morteratsch,Bernina Suot,R19 RE9,13.6,-1.37,20.0,0.0
+Horw,Kriens Mattenhof,S4 S41 S5,86.1,-1.38,28.9,0.0
+Filisur,Bergün/Bravuogn,IR38 PE PEBEX R38 RE38,17.5,-1.38,41.2,0.5
+Rueun,Ilanz,R7 RE7,16.9,-1.38,,0.0
+Hospental,Realp,R43 R44,24.0,-1.38,69.8,0.0
+Frauenfeld,Weinfelden,AG IC8 IC81 IR75 RE75 RE8,39.2,-1.38,29.9,1.1
+Hagneck,Täuffelen,S37,31.2,-1.39,36.4,0.3
+Murg,Unterterzen,S17,19.7,-1.39,10.0,0.0
+Sattel,Steinerberg,IRVAE S31,19.7,-1.39,36.0,0.0
+Biberist Ost,Solothurn,S41 S44,39.4,-1.39,12.9,0.4
+Schachen (Herisau),Degersheim,S2 S4 SN72,36.1,-1.39,12.5,0.4
+Erlenbach ZH,Küsnacht ZH,S16 S6 SN7,72.8,-1.4,32.4,0.0
+Luzern Allmend/Messe,Luzern,EXT PELIX S4 S41 S5,86.4,-1.4,29.0,0.1
+Winterthur Hegi,Winterthur Grüze,S12 S35,39.0,-1.4,34.0,0.0
+Rorschach,St. Gallen,EXT IC5 IR13 RE13,49.9,-1.4,26.0,0.3
+Lausanne-Chauderon,Union-Prilly,RR20,63.1,-1.4,,0.0
+Leysin-Village,Versmont,R70,23.7,-1.4,24.6,0.0
+Lichtensteig,Wattwil,S2 S4 S9,73.0,-1.4,22.2,0.0
+Luzern Littau,Malters,RE7 S6 S77,25.2,-1.4,10.8,0.0
+Samedan,Zuoz,RE3,10.0,-1.4,,1.4
+Rosental,Wängi,S15,45.9,-1.4,23.3,0.0
+Belfaux-Village,Givisiez,S20 S21,39.4,-1.41,70.8,0.4
+Grüsch,Malans GR,S1,13.0,-1.41,,0.0
+Steinhausen Rigiblick,Zug,S5,38.9,-1.41,27.3,0.0
+Lyss Grien,Lyss,S35,17.9,-1.41,31.8,0.0
+Bassersdorf,Effretikon,S S24 S7,75.6,-1.41,33.1,0.7
+Schönried,Gstaad,PEGPX R32,8.4,-1.41,53.8,0.0
+Bowil,Signau,S2 S22,32.7,-1.41,45.1,0.0
+Domat/Ems,Reichenau-Tamins,IR38 PE RE38 RE7,15.4,-1.41,27.8,0.0
+Ringlikon,Uetliberg,S10,52.0,-1.41,,0.0
+Yvonand,Yverdon-les-Bains,S30,39.6,-1.41,42.9,0.6
+Altdorf UR,Erstfeld,IR26 IR46 S2 S3,37.9,-1.42,38.2,0.0
+Chur Altstadt,Lüen-Castiel,R16,17.3,-1.42,35.9,6.0
+Bel-Air LEB,Cheseaux,RR20,63.1,-1.42,38.5,0.0
+Glanzenberg,Dietikon,S11 S12 SN1 SN11,79.6,-1.42,33.0,0.0
+La Chaux-de-Fonds Les Forges,La Chaux-de-Fonds,R20 TER,43.9,-1.42,60.0,0.0
+Nidau,Biel/Bienne,S37,48.7,-1.43,27.3,0.0
+Staad SG,Rorschach,S2 S4 S5 SN22,58.5,-1.43,21.6,0.3
+Altmatt,Biberbrugg,IRVAE S31,17.7,-1.43,26.7,0.0
+Bonstetten-Wettswil,Birmensdorf ZH,S14 S5 SN5,70.3,-1.43,22.7,0.2
+Kradolf,Sulgen,S5,39.0,-1.43,17.5,0.0
+St. Gallen St. Fiden,St. Gallen,S1 S2 S4 S5 S82 SN22,105.6,-1.44,30.0,0.8
+Reckingen VS,Münster VS,R43,15.0,-1.44,64.3,0.0
+Bischofszell Nord,Kradolf,S5,39.0,-1.44,14.3,0.0
+Gluringen,Reckingen VS,R43,15.0,-1.44,65.8,0.0
+Reichenau-Tamins,Domat/Ems,IR38 RE38 RE7,14.1,-1.44,24.0,0.0
+Lutry,Cully,R1 R2 R3,42.9,-1.45,39.8,0.0
+Klosters Platz,Klosters Dorf,R2 R24 RE13 RE2 RE24 RE3,21.7,-1.45,43.3,0.0
+Eggerberg,Ausserberg,RE1 RE11,17.3,-1.45,39.1,0.0
+Olten,Solothurn,IC IC5 IR55,19.6,-1.45,23.1,2.0
+Cinuos-chel-Brail,Zernez,R15 RE3,16.9,-1.45,30.0,0.0
+Bei den Weihern,Feldbrunnen,S11,35.7,-1.46,7.7,0.0
+Gelterkinden,Olten,IR27,16.6,-1.46,33.3,0.0
+Flendruz,Rougemont,PE30 R30,16.8,-1.46,44.1,0.0
+Münster VS,Reckingen VS,R43,15.0,-1.46,57.6,0.0
+Dietlikon,Stettbach,EXT S12 S3 SN1 SN11 SN6,40.4,-1.46,21.3,0.4
+Boden,Lenk im Simmental,R31 R32,22.1,-1.46,31.9,0.0
+Schänis,Ziegelbrücke,S17 S6,38.6,-1.47,18.8,0.4
+Etzwilen,Stein am Rhein,S1 S29 SN3,69.4,-1.47,50.0,0.0
+Wildpark-Höfli,Langnau-Gattikon,S4 SN4,58.9,-1.47,36.0,0.0
+Le Locle Le Chalet,Le Locle,R24,11.9,-1.47,,0.0
+Bendlehn,Speicher,S21 S22,52.2,-1.47,32.1,0.0
+Nidfurn-Haslen,Schwanden GL,S25 S6,20.1,-1.48,,0.0
+Niederwald,Blitzingen,R43,15.0,-1.48,73.5,0.0
+Rueras,Sedrun,R45,14.1,-1.48,,0.0
+Maienfeld,Bad Ragaz,IR13 IR35 S12,73.6,-1.48,18.4,0.0
+Winterthur Grüze,Winterthur,S11 S12 S26 S35,96.9,-1.48,25.8,0.3
+Baar,Thalwil,IR IR75 REN7,10.9,-1.49,24.3,0.0
+Renens VD,Morges,EC IR15 IR90 IR95 RE33 REN1,58.4,-1.49,39.6,1.3
+Zell LU,Huttwil,S7,13.1,-1.49,14.3,0.8
+Chur West,Felsberg,R38 RE7 S1 S2,33.4,-1.49,23.3,0.0
+La Punt Chamues-ch,Bever,R15 RE3,22.4,-1.49,42.9,0.0
+Weissenburg,Därstetten,R11,19.0,-1.49,37.5,0.0
+Kriens Mattenhof,Luzern Allmend/Messe,S4 S41 S5,86.1,-1.49,23.8,0.0
+Münchenstein,Dornach-Arlesheim,S3 S31,43.0,-1.49,52.0,0.0
+Maienfeld,Landquart,IC3 IR13 IR35 S12,74.2,-1.49,39.4,0.1
+Zug Oberwil,Walchwil Hörndli,S2,31.9,-1.49,22.6,0.0
+Vauderens,Romont FR,S40 S41 SN,20.6,-1.5,41.9,0.0
+Aarwangen Schloss,Aarwangen,S11,34.4,-1.5,8.1,0.2
+La Tour-de-Trême,Bulle,RE2 RE3,35.4,-1.5,36.8,0.0
+Corcelles-Nord,Payerne,R9 S52 SN,25.4,-1.51,23.9,0.3
+S. Antonino,Lugano,RE RE80 RE84,36.8,-1.51,34.5,0.8
+Col-de-Bretaye,Bouquetins,R74,9.0,-1.51,,0.0
+Walkringen,Hasle-Rüegsau,S42,17.3,-1.51,46.2,0.0
+Etoy,Allaman,R8 R9 RE33 SN,37.6,-1.51,34.6,0.3
+Baldegg Kloster,Hochdorf,S9,27.9,-1.51,60.8,0.0
+Buchs AG,Aarau,S14,29.1,-1.51,,0.0
+Würenlos,Otelfingen,S6 SN6,39.1,-1.52,13.9,0.0
+Niederglatt ZH,Bülach,S9 SN9,39.1,-1.52,27.3,0.2
+Siggenthal-Würenlingen,Turgi,EXT S19 S27,44.1,-1.52,7.8,0.0
+Ramsei,Zollbrück,S4,18.8,-1.52,,0.0
+Rebstein-Marbach,Altstätten SG,S13 S2 S4,39.7,-1.52,28.2,0.0
+Sirnach,Eschlikon TG,S12 S35 SN21,40.1,-1.52,45.5,0.0
+Lally,Les Pléiades,R35,13.4,-1.52,30.0,0.8
+Aarau Torfeld,Aarau,S14,43.6,-1.52,46.2,0.2
+Martigny,Sion,IR IR90 IR95 REN9,39.2,-1.53,51.0,3.3
+Lüen-Castiel,St. Peter-Molinis,R16,17.3,-1.53,47.9,0.7
+Weberei Matzingen,Matzingen,S15,39.4,-1.53,29.7,0.0
+Olten,Oensingen,IC5 IR55 RE55,15.5,-1.53,28.6,0.5
+Cery-Fleur-de-Lys,Jouxtens-Mézery,RR20,63.1,-1.53,28.6,0.0
+Mendrisio S. Martino,Mendrisio,RE80 S10 S90,60.5,-1.53,33.6,0.0
+Kloten Balsberg,Kloten,S7 SN7,39.1,-1.54,22.0,0.0
+La Combe,Pré-Petitjean,R36,15.1,-1.54,17.6,0.0
+Chambésy,Les Tuileries,RE33 RL1 RL2 RL3 RL4 TER,76.8,-1.54,55.7,0.0
+Arnegg,Gossau SG,S5,36.2,-1.55,11.1,0.2
+Faoug,Murten/Morat,R9 S5 SN,39.4,-1.55,46.8,0.2
+Landquart,Sargans,IC IC3 ICE,29.5,-1.55,25.0,0.3
+Riedmatt SZ,Wollerau,IRVAE S40,34.0,-1.55,9.8,0.0
+Ossingen,Thalheim-Altikon,S29,29.5,-1.56,,0.0
+Surovas,Morteratsch,R19 RE9,13.6,-1.56,0.0,1.1
+Gettnau,Willisau,S6 S7 S77,33.2,-1.56,17.4,0.0
+Rämismühle-Zell,Rikon,S11 S26,47.4,-1.57,7.7,0.0
+Riedmatt SZ,Samstagern,IRVAE S40,35.0,-1.57,14.3,0.0
+Corgémont,Sonceboz-Sombeval,R41,20.4,-1.58,54.5,0.0
+Cavaglia,Alp Grüm,R19 RE9,13.6,-1.58,57.6,0.8
+Murg,Mühlehorn,S17,19.0,-1.58,,0.8
+Sutz,Lattrigen,S37,47.9,-1.58,6.7,0.0
+Sissach,Liestal,IC6 IR27 IR37,36.6,-1.58,36.4,0.0
+Gelterkinden,Sissach,IC6 IR27 IR37 S3,77.1,-1.58,33.3,0.1
+Route de Morgins,Troistorrents,R72,24.1,-1.58,26.0,0.0
+Tegna,Solduno S. Martino,R70 RE73,15.0,-1.58,30.9,0.7
+Grandval,Moutier,S21,17.8,-1.59,13.3,0.0
+La Chaudanne-Les Moulins,Château-d'Oex,PE30 R30,16.6,-1.59,58.3,2.5
+Zürich Wiedikon,Zürich HB,S S2 S24 S8 SN8,111.9,-1.59,21.7,0.9
+Schlattingen,Diessenhofen,S1 SN3,40.6,-1.59,,0.0
+Lugano,Bellinzona,EC EN IC IC2 IC21 PE,35.0,-1.59,59.3,1.8
+Château-d'Hauteville,St-Légier-Gare,R35,41.6,-1.59,18.3,0.0
+Werthenstein,Wolhusen,RE7 S6,20.2,-1.59,18.2,0.0
+Genève-Sécheron,Genève,R4 RE33 RL1 RL2 RL3 RL4,75.7,-1.59,47.1,1.4
+Feuerthalen,Schaffhausen,S1 SN3,40.6,-1.59,,0.5
+Oberkulm,Gontenschwil,S14,66.3,-1.59,24.4,0.0
+Uttigen,Thun,S1,36.9,-1.59,32.4,0.4
+Interlaken West,Interlaken Ost,IC61 IC81 ICE PEGPX RE8 RE9,37.4,-1.59,36.2,0.0
+Chur Wiesental,Chur,RE7 S1 S2,32.1,-1.59,23.7,0.0
+Zimeysa,Satigny,RL5 RL6,42.4,-1.6,33.9,0.0
+Frenkendorf-Füllinsdorf,Liestal,S3 S33,69.1,-1.6,50.0,0.1
+Crémines-Zoo,Gänsbrunnen,S21,17.9,-1.6,8.3,0.0
+Wattwil,Herisau,IRVAE,17.0,-1.6,17.6,0.0
+St. Gallen St. Fiden,Wittenbach,S1 S82 SN72,47.6,-1.6,14.3,0.2
+Salez-Sennwald,Buchs SG,S13 S4,19.9,-1.6,29.5,0.0
+Ennenda,Glarus,S25 S6,34.9,-1.61,,0.0
+Lausanne,Puidoux,EXT R8 R9,35.9,-1.61,34.9,1.4
+Vernayaz MC,Salvan,RR85,20.6,-1.61,17.9,0.0
+Ins,Kerzers,IR66,16.3,-1.61,,0.0
+Müntschemier,Kerzers,IR66 S S5 S52,30.9,-1.61,12.2,0.6
+Luzern,Arth-Goldau,EC IC IC21 IR26,18.1,-1.61,16.0,2.6
+Stalden-Saas,Kalpetran,R41 R42,30.9,-1.61,38.5,0.0
+Gossau SG,Herisau,S23,33.9,-1.61,,0.0
+Bigenthal,Walkringen,S41 S42,21.4,-1.61,3.2,0.0
+Tenero,Cadenazzo,IR26 IR46,13.9,-1.62,25.0,0.6
+Bugnei,Sedrun,R45,14.0,-1.62,41.2,0.0
+Thalwil,Wädenswil,IR35,10.3,-1.62,41.9,0.0
+Oeschseite,Zweisimmen,PE30 R30,16.2,-1.62,17.7,1.5
+Galmiz,Kerzers,S5 S52,39.6,-1.63,25.0,0.0
+Ospizio Bernina,Alp Grüm,PEBEX R19 RE9,15.6,-1.63,48.0,0.9
+Illnau,Fehraltorf,S19 S3 SN8,46.1,-1.63,23.0,0.0
+Airolo,Göschenen,EXT IR26 IR46,15.9,-1.63,64.0,0.5
+Kalpetran,Stalden-Saas,R41 R42,31.8,-1.64,49.3,0.0
+Bern Felsenau,Bern,S9,48.9,-1.64,72.7,0.6
+Reichenau-Tamins,Domat/Ems Werk,R7 RE38 RE7 S S1 S2,37.0,-1.64,12.0,0.0
+Visp,Brig,EC IC IC6 IC8 ICE IR90,98.9,-1.64,53.0,0.3
+Winterthur Töss,Winterthur,S41 SN41,39.7,-1.64,22.7,0.6
+Bern Brünnen Westside,Bern,IR66,17.0,-1.65,,0.9
+Bergün/Bravuogn,Filisur,IR38 PEBEX RE38,17.2,-1.65,5.0,0.0
+Oberrieden Dorf,Thalwil,S24,38.0,-1.65,19.7,0.0
+Belp Steinbach,Belp,S3 S31 S4 S44,39.7,-1.65,28.8,0.0
+Denges-Echandens,Renens VD,R8 R9 RE SN,23.1,-1.65,43.1,0.4
+Menznau,Willisau,S6 S7 S77,43.4,-1.65,22.2,0.0
+Wädenswil,Pfäffikon SZ,IR35 S25,24.9,-1.65,31.1,0.0
+Tschamut-Selva,Dieni,R45,14.1,-1.66,,0.0
+Seewis-Pardisla,Grüsch,R2 RE1 RE13 RE2 RE4 S,21.7,-1.66,41.4,0.0
+Lax,Grengiols,R42 R43,25.9,-1.66,50.6,3.3
+Zürich Friesenberg,Zürich Binz,S10,55.9,-1.66,,0.0
+Schachen (Herisau),Herisau,S2 S4,37.6,-1.66,16.1,0.0
+Amriswil,Weinfelden,IC8 IC81 S7,36.9,-1.66,16.0,0.9
+Reverolle,Apples,RR56,28.1,-1.67,42.9,0.0
+Château-de-Blonay,Blonay,R35,41.6,-1.67,16.7,3.3
+Chur,Chur Altstadt,R16 RE6,18.1,-1.67,34.1,0.0
+Rüthi SG,Oberriet SG,S4,20.0,-1.67,20.6,0.0
+Etzwilen,Stammheim,S29,29.5,-1.67,,0.0
+Romanshorn,Kreuzlingen Hafen,RE1,16.0,-1.67,20.0,0.5
+Tiefencastel,Filisur,IR38 PE PEBEX PEGEX,15.1,-1.68,31.4,0.6
+Champéry-Village,Champéry,R72,23.4,-1.68,38.5,0.0
+Preda,Bergün/Bravuogn,IR38 RE38,15.2,-1.68,,0.0
+Rothenthurm,Arth-Goldau,IRVAE,15.0,-1.68,19.0,2.6
+Burghalden,Wädenswil,S13,39.4,-1.68,13.5,0.2
+Lausen,Liestal,S3,40.6,-1.68,30.2,0.0
+Croix-du-Nant,Chemex,R72,24.9,-1.68,11.5,2.4
+Aarau,Gelterkinden,IR37,20.1,-1.69,18.2,1.2
+Hünenberg Chämleten,Rotkreuz,S1,36.7,-1.69,38.0,0.0
+Steckborn,Berlingen,S1,40.0,-1.69,17.6,0.0
+Locarno S. Antonio,Locarno FART,R70,16.7,-1.69,25.0,0.0
+Felsberg,Domat/Ems,R38 RE7 S1 S2,33.4,-1.69,26.2,0.0
+Rabius-Surrein,Sumvitg-Cumpadials,RE5 RE7,16.9,-1.7,78.9,0.0
+Cadera,Cavaglia,R19,8.6,-1.7,43.8,1.0
+Schloss Laufen am Rheinfall,Neuhausen,S12 S33 SN3,38.9,-1.71,12.0,0.0
+Andermatt,Hospental,R43 R44,24.0,-1.71,56.0,1.9
+Ermensee,Hitzkirch,S9,28.2,-1.71,41.8,0.0
+Alpnach Dorf,Sarnen Nord,S5 S55,41.9,-1.71,10.3,0.0
+Litzirüti,Arosa,R16 RE6,18.1,-1.71,60.0,0.5
+Fey,Bercher,RR20,40.3,-1.71,52.9,0.0
+Belfaux CFF,Grolley,S30,31.9,-1.71,34.4,0.0
+Mogelsberg,Degersheim,S2 S4,37.6,-1.71,15.7,0.0
+Kaltbrunn,Uznach,IRVAE S4,21.8,-1.72,38.1,0.0
+Täsch,Randa,EXT R41 R42,31.9,-1.72,50.0,0.3
+Chur,Reichenau-Tamins,IR38 RE7,10.6,-1.72,,0.0
+Scuol-Tarasp,Ftan Baraigla,R15 R4 RE4,18.3,-1.72,,0.0
+Hünenberg Zythus,Rotkreuz,S1,30.5,-1.72,25.0,0.0
+Dietikon Schöneggstrasse,Dietikon,S17,72.9,-1.72,11.5,0.1
+Brunnadern-Neckertal,Lichtensteig,S2 S4 SN72,36.1,-1.72,8.8,0.0
+Hunzenschwil,Lenzburg,S28,31.6,-1.73,23.1,0.5
+Hendschiken,Lenzburg,S26,38.9,-1.73,25.9,0.2
+Six-Fontaines,Ste-Croix,R12 R22,28.5,-1.73,18.2,0.0
+Bern Tiefenau,Worblaufen,S9,47.4,-1.73,46.7,0.0
+Niederhasli,Dielsdorf,S15,38.6,-1.73,33.3,0.0
+Mörel,Bitsch,R42 R43,25.9,-1.73,44.4,0.0
+Rekingen AG,Bad Zurzach,S27 S36,18.7,-1.73,15.4,0.0
+Givisiez,Fribourg/Freiburg,EXT S20 S21 S30,71.6,-1.73,58.5,0.1
+Güttingen,Altnau,S1 SN71,41.3,-1.74,12.5,0.0
+Lausanne,Palézieux,IC IR15 REN1,19.6,-1.74,24.0,1.2
+Le Bémont JU,Saignelégier,R36,15.1,-1.74,,0.8
+Sumvitg-Cumpadials,Disentis/Mustér,RE5 RE7,16.9,-1.74,77.8,0.0
+Sendy-Sollard,Les Avants,PE30 R30 R34,24.8,-1.75,32.6,0.0
+Leimbach AG,Reinach AG Nord,S14,36.4,-1.75,40.0,0.0
+Zweidlen,Kaiserstuhl AG,S36,17.0,-1.75,13.6,0.0
+Le Creux-des-Biches,Le Noirmont,R36,20.8,-1.75,28.2,1.5
+Blumenau,Rapperswil SG,IRVAE S17 S4 S6,40.0,-1.76,17.9,0.0
+St-Imier,Sonvilier,R41 RE,20.7,-1.76,38.5,0.0
+Ittigen bei Bern,Bolligen,S7,94.9,-1.76,41.9,0.0
+Rubigen,Gümligen,S1 S11,38.1,-1.76,15.6,0.5
+Linthal Braunwaldbahn,Linthal,S25 S6,20.3,-1.77,0.0,0.0
+Biel/Bienne,Neuchâtel,IC5 IC51 REN5,31.9,-1.77,34.5,0.5
+St. Margrethen SG,Heerbrugg,IR13 RE13 S4,35.1,-1.77,26.7,0.0
+La Punt Chamues-ch,Madulain,R15 RE3,22.8,-1.77,28.6,0.0
+Steinen,Schwyz,S2 S3,41.4,-1.78,31.8,0.0
+Sorengo Laghetto,Cappella-Agnuzzo,S60,58.3,-1.78,45.6,0.3
+Guarda,Lavin,R15 R4 RE4,31.5,-1.78,,0.0
+Niederhasli,Oberglatt ZH,S15,37.6,-1.78,20.7,0.0
+Ringoldingen,Erlenbach im Simmental,R11,19.0,-1.78,30.3,0.0
+Samedan,Punt Muragl,R15,17.8,-1.79,50.0,0.0
+Bernina Diavolezza,Bernina Lagalb,R19 RE9,13.6,-1.79,33.3,0.0
+Ambrì-Piotta,Airolo,EXT IR26 IR46 S10,17.5,-1.8,40.5,2.0
+Niederbipp Industrie,Oensingen,S11,69.3,-1.81,15.0,0.0
+Liestal,Sissach,IC IC61 IR27 IR37,35.9,-1.81,48.1,0.0
+Matten b. Interlaken,Interlaken Ost,R61 R62,70.4,-1.81,26.0,0.0
+Mittelmuhen,Muhen,S14,73.5,-1.82,,0.0
+Laufen,Basel SBB,IC51 IR56,34.9,-1.82,32.0,1.1
+Märwil,Tobel-Affeltrangen,S10,30.7,-1.82,17.1,0.0
+Gfeld,Trogen,S21 S22,52.1,-1.82,31.0,0.0
+Brienzwiler,Meiringen,PELIX R70,18.7,-1.82,31.4,0.0
+Neuchâtel,Yverdon-les-Bains,IC5 IC51 IR57 REN5,41.6,-1.82,47.8,1.9
+Visp,Spiez,EC IC IC6 IC8 ICE,25.2,-1.82,38.1,2.1
+Duggingen,Aesch BL,S3,40.8,-1.83,35.0,0.0
+Yverdon-les-Bains,Neuchâtel,IC5 IC51 IR57 REN5,41.2,-1.83,31.3,1.0
+Bernina Suot,Morteratsch,R19 RE9,13.6,-1.83,28.6,0.0
+Schützengarten,Speicher,S21 S22,49.8,-1.83,28.7,0.0
+Bergün/Bravuogn,Preda,IR38 PE R38 RE38,15.5,-1.84,37.1,1.1
+Fayot,Val-d'Illiez,R72,23.4,-1.84,19.1,0.0
+Villars-sur-Glâne,Fribourg/Freiburg,R RE3 S40 S41 SN,34.7,-1.84,29.5,1.2
+Sagliains,Susch,R15,15.1,-1.84,46.7,0.0
+Ulrichen,Geschinen,R43,15.0,-1.85,59.6,0.0
+Zürchersmühle,Urnäsch,S23,33.7,-1.85,10.4,0.0
+Hohtenn,Goppenstein,RE1 RE11,17.3,-1.85,31.3,0.5
+Wohlen Oberdorf,Wohlen AG,S17,39.7,-1.85,33.3,0.0
+Castrisch,Ilanz,RE7,18.6,-1.86,37.8,0.0
+Nänikon-Greifensee,Uster,S S14 S9 SN9,78.9,-1.86,26.9,0.1
+Netstal,Glarus,S25 S6,35.1,-1.87,11.1,0.0
+Nätschen,Andermatt,R45,14.0,-1.87,33.3,1.8
+Au SG,St. Margrethen SG,S2 S4 SN22,40.5,-1.87,10.6,0.0
+Miralago,Brusio,R19 RE9,13.0,-1.87,39.3,0.0
+Palézieux,Romont FR,IC IR15 REN1,19.6,-1.87,32.1,0.0
+Eyholz,Brig Bahnhofplatz,EXT R42 R43,36.9,-1.87,55.8,0.9
+St. Gallen St. Fiden,Goldach,S5,18.0,-1.88,13.9,0.0
+Burgdorf Steinhof,Burgdorf,S4 S41 S42 S44,60.9,-1.88,18.1,0.9
+Spiez,Visp,EC IC IC6 IC8 ICE,25.2,-1.89,43.5,1.1
+Hohtenn,Ausserberg,RE1 RE11,19.0,-1.89,20.7,0.0
+Steigbach,Teufen AR,S21 S22,39.7,-1.89,20.8,0.0
+Teufen AR Stofel,Teufen AR,S21 S22,49.7,-1.89,17.8,0.2
+Küngoldingen,Zofingen,S28,36.6,-1.89,17.4,0.0
+Seewis-Pardisla,Malans GR,R2 R24 RE13 RE2 RE24 RE3,21.7,-1.9,29.0,0.0
+Kriens Mattenhof,Horw,IRLEX S4 S41 S5,87.1,-1.9,0.0,0.0
+Punt Muragl Staz,Pontresina,R19 RE9,14.6,-1.9,13.4,0.0
+Palézieux,Lausanne,IC IR15 REN1 SN,19.9,-1.9,41.7,0.8
+Lanzenhäusern,Schwarzenburg,S6,37.9,-1.9,16.4,0.0
+Küblis,Saas im Prättigau,R2 RE1 RE13 RE2 RE24 RE4,22.6,-1.91,34.6,0.0
+St-Blaise-Lac,Neuchâtel,S20 S21 S5 S52,34.2,-1.91,27.3,0.2
+Poschiavo,Cadera,R19,8.6,-1.91,12.5,0.0
+Ebligen,Brienz West,PELIX R70,18.7,-1.91,20.6,0.0
+Surovas,Pontresina,R19 RE9,13.6,-1.92,71.4,0.0
+Bischofszell Stadt,Hauptwil,S5,36.2,-1.92,13.2,0.0
+Genève,Renens VD,IC IC1 IR90,31.7,-1.92,26.5,2.4
+Urtenen,Jegenstorf,RE5 S8,72.5,-1.92,31.1,0.0
+Magliaso Paese,Agno,S60,58.3,-1.94,34.4,0.2
+Les Plantaz,Nyon,R55,46.2,-1.94,26.4,1.0
+Brig Bahnhofplatz,Bitsch,R42 R43,25.0,-1.94,43.9,0.3
+Zürich Wiedikon,Zürich Enge,S2 S24 S8 SN8,114.5,-1.94,14.9,0.0
+Niederried,Ringgenberg,R70,18.7,-1.95,16.1,0.0
+Strahlholz,Bühler,S21 S22,39.7,-1.95,18.8,0.0
+Diepflingen,Sissach,S9,17.8,-1.95,17.2,0.0
+Fribourg/Freiburg Poya,Fribourg/Freiburg,S1,39.0,-1.95,23.4,0.2
+Vuiteboeuf,Yverdon-les-Bains,R22,20.0,-1.95,23.8,0.0
+Reuchenette-Péry,Frinvillier-Taubenloch,R41 R42,20.0,-1.96,,0.0
+Malans GR,Grüsch,S1,13.0,-1.96,7.8,1.5
+Frauenfeld Marktplatz,Frauenfeld,S15,39.4,-1.96,13.8,0.0
+Muriaux,Saignelégier,R36,24.6,-1.96,36.5,0.0
+Randa,Täsch,R41 R42,30.9,-1.96,49.5,0.0
+Jor,Les Avants,PE30 R30,20.0,-1.97,31.0,0.0
+Schmitten GR Landwasserviadukt,Filisur,R28,10.0,-1.97,0.0,0.0
+Saas im Prättigau,Klosters Dorf,R2 RE1 RE13 RE2 RE24 RE4,9.6,-1.97,13.3,0.8
+Trimbach,Olten,S9,16.1,-1.97,13.3,0.0
+Sarnen,Luzern,IRLIX PE PELIX,18.9,-1.98,,0.4
+Vauderens,Palézieux,S40,18.8,-1.98,23.8,0.5
+Stalden i.E.,Konolfingen,S21 S42,33.9,-1.98,7.5,0.0
+Les Arnoux,Ollon VD,R72,32.0,-1.98,26.0,0.0
+Pont de Fayot,Troistorrents,R72,24.1,-1.98,22.2,0.0
+Lausanne,Fribourg/Freiburg,IC IC1,17.0,-1.98,42.3,2.4
+Seon Nord,Lenzburg,S9,28.6,-1.99,37.1,0.9
+Hüswil,Huttwil,S6,18.6,-1.99,7.5,0.0
+Pfäffikon SZ,Biberbrugg,IRVAE,15.0,-1.99,10.0,1.2
+Les Evouettes,Bouveret,EXT91 R81 R90 R91,19.1,-2.0,50.7,0.0
+Wila,Saland,S26,39.3,-2.0,3.1,0.0
+Niederried,Oberried am Brienzersee,PELIX R70,18.7,-2.0,33.3,0.0
+Bussnang,Weinfelden,S10,31.4,-2.0,9.8,0.0
+Klosters Platz,Saas im Prättigau,RE13,12.0,-2.01,27.3,0.0
+Wolhusen Weid,Wolhusen,S6 S7,37.4,-2.01,30.4,0.0
+Cavaglia,Cadera,R19,8.6,-2.01,23.1,2.1
+Laufen,Delémont,IC51 IR56 S3,38.0,-2.02,17.9,0.8
+Tägerwilen Dorf,Kreuzlingen,S14 SN14,37.4,-2.03,12.5,0.2
+Alp Grüm,Cavaglia,R19 RE9,13.6,-2.03,44.4,1.3
+Zweibrücken,Gais,S21 S22,40.4,-2.04,18.6,0.0
+Mosen,Beinwil am See,S9,28.1,-2.04,46.3,0.0
+Niederscherli,Mittelhäusern,S6,38.0,-2.05,17.1,0.2
+Château-d'Oex La Palaz,Château-d'Oex,PE30 R30,17.4,-2.05,37.5,0.0
+Enge im Simmental,Boltigen,R11,19.0,-2.05,20.4,0.0
+La Roulaz,Rennaz (Leysin),R70,23.7,-2.06,,0.0
+Zihlbrücke,Marin-Epagnier,S21 S5 S52,17.6,-2.06,21.2,0.5
+Aigle-Place-du-Marché,Aigle-Dépôt,R70,23.7,-2.07,11.5,0.0
+Steg,Bauma,S26,30.0,-2.07,12.5,0.0
+Bouquetins,Col-de-Bretaye,R74,9.0,-2.07,,0.0
+St. Gallen Bruggen,St. Gallen,S1 S5 SN21 SN22,75.4,-2.08,17.1,0.4
+Wohlen AG,Muri AG,RE6 S25,17.4,-2.09,17.6,0.0
+Avry-Matran,Villars-sur-Glâne,R RE3 S40 S41 SN,34.7,-2.1,23.4,0.0
+Solothurn Baseltor,Solothurn,S11,35.7,-2.11,0.0,0.0
+Steinerberg,Arth-Goldau,IRVAE S31,19.7,-2.11,21.4,0.0
+Schafhausen i.E.,Hasle-Rüegsau,S41 S42,20.6,-2.11,13.3,0.0
+Buchli,Niederbipp,S11,36.7,-2.11,10.5,0.0
+Brünig-Hasliberg,Lungern,PELIX,17.0,-2.12,12.8,2.0
+Bellinzona,Arth-Goldau,EC IC IC2 IC21,25.1,-2.13,63.1,3.7
+Kurzrickenbach Seepark,Kreuzlingen Hafen,S1 SN71,41.3,-2.13,5.0,0.0
+Chexbres-Village,Vevey,R7,16.4,-2.15,15.2,1.0
+St-Imier,La Chaux-de-Fonds,RE4,13.8,-2.15,18.8,0.0
+Schwäbis,Thun,S41 S42,20.9,-2.15,14.8,0.0
+Bettmeralp Talstation,Mörel,R42 R43,25.9,-2.16,38.6,0.4
+Eifeld,Wimmis,R11,19.0,-2.16,14.8,0.0
+Sihlwald,Langnau-Gattikon,AG S4,14.1,-2.16,,0.0
+Villars-sur-Ollon Golf,Col-de-Soud,R74,9.0,-2.19,,0.0
+Brusio,Miralago,R19 RE9,13.0,-2.2,23.1,0.0
+Concise,Yverdon-les-Bains,R13,19.0,-2.21,64.7,0.0
+Erstfeld,Göschenen,IR26 IR46,16.0,-2.23,9.1,0.0
+Roggwil-Berg,Wittenbach,S1 SN72,39.6,-2.25,10.2,0.2
+Fraubrunnen,Bätterkinden,RE5,42.7,-2.26,50.0,0.3
+Klosters Dorf,Klosters Platz,R2 RE1 RE13 RE2 RE24 RE4,21.6,-2.27,26.7,0.0
+Klosters Dorf,Küblis,RE2 RE24,13.0,-2.27,27.3,0.0
+Saanenmöser,Zweisimmen,PEGPX R32,9.1,-2.27,39.5,1.2
+La Médettaz,Le Trétien,RR85,20.6,-2.28,9.1,0.0
+Fürgangen-Bellwald Talstation,Fiesch,R43,15.0,-2.28,40.0,0.0
+Versmont,Leysin-Feydey,R70,23.7,-2.28,13.7,0.0
+Bürglen TG,Weinfelden,S10 S5 SN30,70.9,-2.28,7.8,0.1
+Li Curt,Le Prese,R19,8.0,-2.28,34.5,3.6
+Fischenthal,Steg,S26,30.0,-2.29,7.2,0.0
+Hergiswil NW,Luzern,S44 S55,8.1,-2.29,,0.0
+Neukirch-Egnach,Romanshorn,S1 SN72,39.9,-2.29,3.0,0.4
+Bernina Diavolezza,Bernina Suot,R19 RE9,13.6,-2.3,28.3,0.0
+Worbboden,Worb Dorf,S7,69.4,-2.31,8.3,0.0
+Vevey Vignerons,Vevey,R35,41.6,-2.32,13.7,0.4
+Schachen LU,Malters,RE7 S6,19.8,-2.33,17.9,0.0
+Bitsch,Brig Bahnhofplatz,R42 R43,25.9,-2.34,43.6,0.0
+Cadera,Poschiavo,R19,8.6,-2.36,20.0,1.0
+Erdmannlistein,Bremgarten West,S17,40.4,-2.37,3.4,0.0
+Spinas,Preda,IR38 RE38,9.3,-2.37,15.0,0.0
+Allières,Les Sciernes,PE30 R30 S50,22.1,-2.38,40.9,0.0
+Bitsch,Mörel,R42 R43,25.0,-2.38,29.7,0.0
+Herbriggen,St. Niklaus VS,EXT R41 R42,31.9,-2.39,29.0,3.1
+Göschenen,Andermatt,R44,34.0,-2.4,64.7,0.7
+Lugano,Chiasso,EC IC2,15.0,-2.4,35.7,4.9
+Les Breuleux-Eglise,Le Noirmont,R37,20.3,-2.43,29.8,0.0
+Roches Grises,Villars-sur-Ollon,R74,9.0,-2.44,,0.0
+Lausanne-Chauderon,Lausanne-Flon,RR20,63.2,-2.46,41.7,0.0
+Zuoz,Madulain,R15 RE3,22.4,-2.46,34.5,0.0
+Aigle-Place-du-Marché,Aigle,R70 R71,41.7,-2.47,35.8,0.0
+Kehlhof,Weinfelden,S14 SN14,37.9,-2.47,10.6,0.0
+Küblis,Klosters Dorf,RE24,12.0,-2.48,18.4,0.8
+Alpnach Dorf,Alpnachstad,S5,39.0,-2.48,6.7,0.0
+Ardez,Ftan Baraigla,R15 R4 RE4,18.3,-2.48,20.0,0.0
+Yverdon William Barbey,Yverdon-les-Bains,R12,8.3,-2.52,,0.0
+Li Curt,Poschiavo,R19 RE9,9.0,-2.53,29.4,2.7
+Herisau Wilen,Herisau,S23,33.7,-2.56,19.3,0.0
+Bioggio Molinazzo,Cappella-Agnuzzo,S60,58.3,-2.57,28.1,0.0
+Kempraten,Rapperswil SG,S16 S7,40.0,-2.57,11.1,0.0
+Domat/Ems Werk,Reichenau-Tamins,IR38 R38 RE7 S1 S2,34.4,-2.61,14.1,0.0
+Uttwil,Romanshorn,S1 SN71,40.6,-2.62,8.8,0.0
+Gruben,Gstaad,PE30 R30,16.6,-2.63,25.0,0.0
+Le Pâquier-Montbarry,La Tour-de-Trême Ronclina,S50 S51,34.8,-2.64,8.8,0.0
+Münchwilen TG,Wil SG,S15,45.9,-2.64,17.9,0.0
+La Tine,Montbovon,PE30 R30,16.6,-2.65,14.1,0.0
+Muhen Nord,Muhen,S14,32.6,-2.66,3.0,0.0
+St. Moritz,Celerina Staz,R19 RE9,14.6,-2.67,,0.0
+Campocologno,Campascio,R19,8.0,-2.67,8.3,0.0
+Tägerwilen-Gottlieben,Kreuzlingen,S1,40.0,-2.68,7.7,0.0
+Saas im Prättigau,Klosters Platz,RE13,13.0,-2.68,50.0,0.0
+Villars-sur-Ollon Golf,Bouquetins,R74,9.0,-2.7,5.3,0.0
+Burgdorf Buchmatt,Burgdorf,S41 S44 S46,40.3,-2.7,10.1,0.0
+Lattigen bei Spiez,Spiez,R11,19.0,-2.71,11.8,0.0
+Neumühle,Langnau i.E.,S4,18.8,-2.72,4.0,0.0
+Landquart Ried,Igis,RE7 S1 S2,32.1,-2.72,5.3,0.0
+Hurden,Rapperswil SG,S40 SN5,35.1,-2.74,5.4,0.0
+Benken SG,Uznach,S17 S6,37.9,-2.74,1.3,0.0
+Mülenen,Spiez,R12 RE1 RE11,24.0,-2.75,12.8,0.0
+Fraubrunnen,Jegenstorf,RE5,44.6,-2.77,50.0,0.0
+Iselle di Trasquera,Brig,RE1,12.1,-2.78,17.9,0.0
+Schmitten GR Landwasserviadukt,Alvaneu,R28,10.0,-2.79,2.4,0.0
+Eggerberg,Brig,RE1 RE11,9.0,-2.81,13.0,0.0
+Hospental,Andermatt,R43 R44,24.3,-2.82,26.3,0.8
+Ewil Maxon,Giswil,S5,38.9,-2.83,20.0,0.0
+Fontanney,Aigle-Dépôt,R70,23.7,-2.83,4.9,0.0
+Bätterkinden,Jegenstorf,RE5,16.7,-2.85,,0.0
+Oeschseite,Saanenmöser,PE30 R30,16.6,-2.87,39.8,2.1
+Zug Postplatz,Zug,S2,31.9,-2.9,6.2,0.0
+Meiringen Alpbach,Meiringen,R71,26.7,-2.9,9.7,0.0
+Montreux-Collège,Montreux,PE30 R30 R34,21.8,-2.9,21.1,0.0
+Alter Zoll,Altstätten Stadt,S24,12.7,-2.9,15.7,0.0
+Le Prese,Poschiavo,PEBEX RE9,9.0,-2.94,22.9,3.3
+Schwendi bei Heiden,Heiden,S25,15.7,-2.95,2.0,0.0
+Innertkirchen Grimseltor,Innertkirchen Kraftwerk (Bahn),R71,24.1,-2.96,5.9,0.0
+Sonvilier,St-Imier,R41,19.7,-3.0,8.9,0.0
+Sevelen,Sargans,S13 S4,20.6,-3.02,4.4,0.0
+Versmont,Leysin-Village,R70,23.7,-3.07,,0.0
+Ftan Baraigla,Ardez,R15 R4 RE4,18.3,-3.09,0.0,0.0
+Sonceboz-Sombeval,La Heutte,R41 R42,20.7,-3.1,,0.0
+Grindelwald Terminal,Grindelwald,R61,31.9,-3.2,6.5,0.0
+St. Gallen Marktplatz,St. Gallen,S21 S22,49.5,-3.22,7.2,0.0
+St. Katharinental,Diessenhofen,S1 SN3,39.6,-3.27,2.0,
+Langenthal Gaswerk,Langenthal,S11 S12,70.1,-3.29,0.0,0.0
+Acla da Fontauna,Disentis/Mustér,R45,14.1,-3.29,,0.0
+Prélaz-sur-Blonay,Blonay,R35,18.9,-3.43,19.2,0.0
+Punt Muragl,Samedan,R15,17.7,-3.44,1.9,0.0
+Pont-de-Drapel,Rennaz (Leysin),R70,23.7,-3.49,4.4,0.0
+Igis,Landquart Ried,S S1 S2,30.7,-3.58,4.4,0.0
+Schwende,Wasserauen,S23,24.7,-3.62,5.9,0.0
+Bronschhofen,Wil SG,S10,30.7,-3.62,1.1,0.0
+St. Gallen Güterbahnhof,St. Gallen,S21 S22,49.1,-3.64,4.4,0.0
+Ftan Baraigla,Scuol-Tarasp,R15 R4 RE4,18.3,-3.74,6.3,0.0
+Campascio,Campocologno,R19,8.0,-3.79,15.6,0.0
+Sagliains,Klosters Platz,R4 RE4,15.9,-3.8,,0.9
+La Tour-de-Trême Ronclina,Le Pâquier-Montbarry,S50 S51,33.4,-3.81,3.2,
+Miralago,Le Prese,R19 RE9,13.0,-3.82,12.9,0.0
+Combe-Tabeillon,Glovelier,R36,15.1,-3.85,0.0,0.0
+Celerina Staz,St. Moritz,R19 RE9,13.9,-3.9,6.3,0.0
+Punt Muragl,Pontresina,R15,17.8,-3.96,8.4,0.0
+Obergesteln,Oberwald,R43,15.0,-3.96,39.0,0.0
+Davos Glaris,Davos Monstein,R1 R11,15.6,-4.03,,0.0
+Fräschels,Kerzers Papiliorama,S35,20.0,-4.04,2.9,
+Valendas-Sagogn,Ilanz,RE5,13.0,-4.07,4.5,0.6
+Seon Nord,Seon,S9,29.0,-4.09,4.5,
+Le Prese,Li Curt,R19 RE9,9.0,-4.15,18.5,0.0
+Gontenbad,Appenzell,S23,33.7,-4.23,1.7,0.0
+Seebleiche,Rorschach,S25,15.7,-4.33,0.0,0.0
+Villeret,Cormoret,R41,20.4,-4.47,2.8,
+Diessenhofen,St. Katharinental,S1 SN3,40.6,-4.52,2.0,0.0
+Hebrig,Gais,S24,12.7,-4.55,7.1,0.0
+La Chaux-de-Fonds-Est,La Chaux-de-Fonds,R36,20.4,-4.55,16.1,0.0
+Biberegg,Sattel,IRVAE S31,19.7,-4.66,5.8,
+Le Prese,Miralago,R19 RE9,13.0,-4.74,28.6,
+Davos Monstein,Davos Glaris,R1 R11,15.6,-4.8,12.8,
+Bellach,Solothurn Allmend,S20,39.0,-5.06,2.7,0.0
+Davos Wiesen,Davos Monstein,R1 R11,15.6,-5.16,8.7,0.0
+Kerzers Papiliorama,Fräschels,S35,18.0,-5.38,1.2,
+Brusio,Campascio,R19,8.0,-5.42,4.8,0.0
+Andermatt,Göschenen,R44,34.0,-5.42,5.9,0.0
+Lalden,Brig,RE1,9.9,-5.45,0.0,0.0
+Campascio,Brusio,R19,8.0,-5.54,1.8,
+Davos Monstein,Davos Wiesen,R1 R11,15.6,-5.97,6.4,
+Albeuve,Lessoc,S50,21.9,-6.31,5.9,
+Albeuve,Neirivue,S50,21.9,-6.57,2.3,
+Lessoc,Albeuve,S50,21.9,-7.15,2.9,
+Neirivue,Albeuve,S50,21.9,-8.15,7.2,
+Celerina Staz,Punt Muragl Staz,R19 RE9,14.6,-10.22,1.0,
+Punt Muragl Staz,Celerina Staz,R19 RE9,13.9,-11.16,1.5,

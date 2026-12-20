@@ -1,0 +1,11 @@
+measure,value
+vertices,1614.0
+edges (directed),4138.0
+density E / (V (V-1)),0.001589
+mean neighbours,2.61
+median neighbours,2.0
+max neighbours,25.0
+stations with 1 neighbour (end of a service),70.0
+stations with 2 neighbours,1133.0
+stations with >= 3 neighbours (junction or express stop),411.0
+triangles,292.0

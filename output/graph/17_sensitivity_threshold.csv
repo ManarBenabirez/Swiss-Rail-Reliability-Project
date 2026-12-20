@@ -1,0 +1,4 @@
+min_trains_per_day,vertices,edges,components,largest_component,top10_same_as_final,spearman_pagerank_vs_final
+0.0,1632,4487,9,1535,10,0.99
+1.0,1614,4138,9,1517,10,1.0
+5.0,1592,3856,9,1501,10,0.989

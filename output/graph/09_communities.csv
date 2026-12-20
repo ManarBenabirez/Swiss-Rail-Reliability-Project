@@ -1,0 +1,199 @@
+community,stations,main_canton,purity_pct,most_central_station
+8500010,127,AG,50.4,Zürich HB
+8500218,93,BE,40.9,Luzern
+8503003,53,ZH,62.3,Zürich Stadelhofen
+8503000,50,ZH,42.0,Zürich Oerlikon
+8501120,46,FR,50.0,Lausanne
+8501008,43,VD,93.0,Vevey
+8507000,40,BE,97.5,Bern
+8509000,38,GR,100.0,Chur
+8506000,38,TG,50.0,Winterthur
+8501300,32,VD,62.5,Montreux
+8500159,29,BE,79.3,Lyss
+8501400,26,VS,73.1,Aigle
+8501509,23,VS,60.9,Visp
+8501037,21,VD,76.2,Renens VD
+8505213,19,TI,100.0,Lugano
+8504200,18,NE,72.2,Yverdon-les-Bains
+8503116,18,SG,66.7,Herisau
+8505004,15,TI,53.3,Arth-Goldau
+8506100,14,TG,100.0,Frauenfeld
+8506302,14,SG,64.3,St. Gallen
+8502206,14,ZH,78.6,Thalwil
+8507492,14,BE,100.0,Interlaken Ost
+8500207,14,SO,64.3,Solothurn
+8501007,14,GE,78.6,Lancy-Pont-Rouge
+8506105,13,TG,100.0,Weinfelden
+8501605,13,BE,53.8,Täsch
+8502204,13,SZ,46.2,Zug
+8502202,12,ZG,91.7,Rotkreuz
+8503006,12,ZH,100.0,Oberglatt ZH
+8501030,12,VD,100.0,Reverolle
+8501500,12,VS,100.0,Martigny
+8500202,12,SO,58.3,Biberist RBS
+8503110,12,SG,41.7,Ziegelbrücke
+8504300,11,BE,90.9,Biel/Bienne
+8504106,11,BE,100.0,Thörishaus Dorf
+8504014,10,FR,60.0,Palézieux
+8501506,10,VS,90.0,Brig
+8503209,10,SZ,100.0,Pfäffikon SZ
+8505000,10,OW,50.0,Wolhusen
+8500184,10,NE,80.0,La Chaux-de-Fonds Les Forges
+8503119,9,GL,77.8,Mitlödi
+8501229,9,VS,77.8,Monthey-En Place
+8505165,9,GR,77.8,Andermatt
+8506276,9,AR,77.8,Gais
+8509198,9,GR,100.0,Samedan
+8505119,9,GR,88.9,Disentis/Mustér
+8506278,9,SG,88.9,St. Margrethen SG
+8503429,9,ZH,44.4,Stein am Rhein
+8509197,8,GR,100.0,St. Moritz
+8500167,8,JU,50.0,Les Breuleux-Eglise
+8503428,8,TG,62.5,Etzwilen
+8504100,8,FR,75.0,Fribourg/Freiburg
+8503424,8,SH,62.5,Schaffhausen
+8509255,8,GR,100.0,Le Prese
+8500105,8,SO,37.5,Solothurn West
+8500109,8,SO,37.5,Delémont
+8501162,7,VD,100.0,Assens
+8503051,7,ZH,100.0,Uitikon Waldegg
+8503052,7,ZH,100.0,Ringlikon
+8509060,7,GR,100.0,Schiers
+8505300,7,TI,100.0,Mendrisio
+8506121,7,TG,57.1,Romanshorn
+8501198,7,VD,71.4,Schönried
+8504410,7,BE,100.0,Zollikofen
+8505393,6,TI,100.0,Sorengo
+8507271,6,BE,100.0,Zweisimmen
+8504325,6,NE,100.0,Neuchâtel Evole
+8505390,6,TI,100.0,Caslano
+8500210,6,BE,100.0,Langenthal Gaswerk
+8505494,6,TI,100.0,Intragna
+8504398,6,NE,100.0,Boudry Tuilière
+8506377,6,AR,66.7,Alter Zoll
+8504221,6,NE,83.3,Neuchâtel
+8500123,6,JU,100.0,Glovelier
+8501448,6,VS,100.0,La Cour
+8500122,6,JU,100.0,Le Noirmont
+8501104,6,VD,100.0,Le Day
+8501160,6,VD,100.0,Lausanne-Chauderon
+8501394,6,VD,50.0,Saanenmöser
+8501661,6,VS,83.3,Hospental
+8508081,5,BE,100.0,Hasle-Rüegsau
+8507380,5,BE,100.0,Wilderswil
+8501179,5,VD,100.0,Versmont
+8507272,5,BE,100.0,Boltigen
+8501281,5,VD,100.0,Blonay
+8500301,5,AG,100.0,Stein-Säckingen
+8501662,5,VS,80.0,Reckingen VS
+8505470,5,TI,100.0,Cavigliano
+8503121,5,ZH,100.0,Wila
+8503089,5,ZH,100.0,Adliswil
+8504188,5,BE,80.0,Marin-Epagnier
+8504122,5,FR,60.0,Cheyres
+8500126,4,JU,100.0,Porrentruy
+8500125,4,JU,100.0,Buix
+8505226,4,BE,100.0,Matten b. Interlaken
+8500211,4,BE,100.0,Niederbipp
+8501636,4,VS,100.0,Lax
+8508080,4,BE,100.0,Grünenmatt
+8503120,4,ZH,100.0,Turbenthal
+8500309,4,AG,100.0,Koblenz Dorf
+8506109,4,TG,100.0,Arbon
+8509002,4,GR,100.0,Grüsch
+8502187,4,AG,100.0,Bremgarten Obertor
+8501057,4,VD,100.0,La Chèvrerie-Monterêt
+8501100,4,VD,100.0,Chez-le-Maître-Ecoles
+8501266,4,VD,100.0,Lally
+8504103,4,BE,75.0,Flamatt
+8509065,4,GR,100.0,Guarda
+8506286,4,AI,100.0,Appenzell
+8509068,4,GR,100.0,S-chanf
+8500201,4,BE,50.0,Bellach
+8504128,4,BE,75.0,Lüscherz
+8500329,4,ZH,75.0,Hüntwangen-Wil
+8500169,4,JU,50.0,Le Boéchet
+8504307,4,NE,100.0,Le Crêt-du-Locle
+8501055,3,VD,100.0,St-Cergue
+8501446,3,VD,100.0,Roches Grises
+8502105,3,AG,100.0,Berikon-Widen
+8501471,3,VD,100.0,Les Bovets
+8501083,3,VD,100.0,Ballens-Froideville
+8501495,3,VD,100.0,Bouquetins
+8504016,3,VD,100.0,Lucens
+8505214,3,TI,100.0,Ranzo-S. Abbondio
+8505467,3,TI,100.0,Verscio
+8501001,3,GE,100.0,Satigny
+8501000,3,GE,100.0,Russin
+8509265,3,GR,100.0,Ardez
+8500212,3,SO,100.0,Oensingen
+8508210,3,LU,100.0,Schüpfheim
+8502102,3,AG,100.0,Gontenschwil
+8501088,3,VD,100.0,Villars-Bozon
+8501084,3,VD,100.0,Montricher
+8502161,3,AG,100.0,Reinach AG Mitte
+8506271,3,AI,100.0,Hirschberg
+8503225,3,GL,100.0,Schwanden GL
+8500027,3,AG,100.0,Mittelmuhen
+8508151,3,BE,100.0,Roggwil Dorf
+8508100,3,BE,100.0,Roggwil Buchägerten
+8501632,3,FR,100.0,Cottens FR
+8506200,3,AI,66.7,Gontenbad
+8504108,3,BE,100.0,Lanzenhäusern
+8504315,3,NE,100.0,Le Locle Le Chalet
+8500164,3,BE,66.7,Tramelan-Chalet
+8508187,3,LU,66.7,Zell LU
+8500016,3,SO,33.3,Grellingen
+8502201,3,LU,66.7,Gisikon-Root
+8500220,2,BE,100.0,Studen BE
+8509361,2,GR,100.0,Tirano
+8506373,2,AR,100.0,Teufen AR Stofel
+8509364,2,GR,100.0,Brusio
+8503134,2,ZH,100.0,Winterthur Seen
+8504316,2,NE,100.0,Le Locle
+8500305,2,AG,100.0,Rietheim
+8507378,2,BE,100.0,Grütschalp
+8502103,2,AG,100.0,Zetzwil
+8502017,2,LU,100.0,Hitzkirch
+8501503,2,VS,100.0,Riddes
+8502113,2,AG,100.0,Obermuhen
+8502179,2,AG,100.0,Hirschthal
+8502185,2,AG,100.0,Bremgarten
+8502200,2,LU,100.0,Root D4
+8501082,2,VD,100.0,Apples
+8503135,2,ZH,100.0,Rikon
+8504314,2,NE,100.0,Le Stand
+8503402,2,ZH,50.0,Eglisau
+8505001,2,SZ,50.0,Küssnacht am Rigi
+8501454,1,VS,100.0,Champéry-Village
+8501453,1,VS,100.0,Monthey-Hôpital
+8507560,1,BE,100.0,Winteregg
+8508202,1,BE,100.0,Trubschachen
+8501166,1,VD,100.0,Sugnens
+8501168,1,VD,100.0,Fey
+8508308,1,BE,100.0,Innertkirchen Kraftwerk (Bahn)
+8501165,1,VD,100.0,Grésaley
+8501053,1,VD,100.0,Arzier
+8502163,1,AG,100.0,Reinach AG
+8502160,1,AG,100.0,Reinach AG Nord
+8502177,1,AG,100.0,Schöftland Nordweg
+8501474,1,VD,100.0,Les Diablerets
+8501470,1,VD,100.0,Vers-l'Eglise
+8501164,1,VD,100.0,Sur Roche
+8501163,1,VD,100.0,Echallens
+8501457,1,VS,100.0,Monthey-Ville
+8501468,1,VD,100.0,Les Nicolets
+8503230,1,GL,100.0,Linthal
+8501472,1,VD,100.0,La Faverge
+8503228,1,GL,100.0,Linthal Braunwaldbahn
+8503227,1,GL,100.0,Rüti GL
+8503112,1,SG,100.0,Blumenau
+8501170,1,VD,100.0,Bercher
+8504381,1,NE,100.0,Les Ponts-de-Martel
+8504209,1,NE,100.0,Buttes
+8504023,1,FR,100.0,Broc-Chocolaterie
+8506270,1,AR,100.0,Gfeld
+8506016,1,ZH,100.0,Rickenbach-Attikon
+8506358,1,AR,100.0,Trogen
+8509095,1,GR,100.0,Klosters Selfranga
+8511261,1,GR,100.0,Sagliains Autoverlad

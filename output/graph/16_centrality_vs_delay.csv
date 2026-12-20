@@ -1,0 +1,7 @@
+x,y,spearman
+weighted PageRank,total delay per day,0.246
+weighted PageRank,average delay,-0.147
+weighted PageRank,punctuality,0.031
+weighted PageRank,trains per day,0.51
+unweighted PageRank,average delay,-0.112
+weighted PageRank,unweighted PageRank,0.687

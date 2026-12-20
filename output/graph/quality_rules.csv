@@ -1,0 +1,4 @@
+rule,pattern => consequence,violations,repaired,repair
+R1 same place = same station,"(a)-[e]->(b), distance(a,b) < 50 m, a.id != b.id  =>  a.id = b.id",0,0,merge vertices: the one with fewer stops into the other
+R2 canton from neighbours,"(a)-[e]-(b), a.canton missing, b.canton known  =>  a.canton = b.canton",21,8,change property value when all neighbours have the same canton; else left missing (border between cantons)
+R3 coordinates fit the travel time,"(a)-[e]->(b), distance(a,b) / e.travel_min > 250 km/h  =>  violation",0,0,change property value: coordinates set to NULL when ALL the edges of the station are impossible

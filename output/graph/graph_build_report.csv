@@ -1,0 +1,12 @@
+step,unit,before,after,removed,modified,reason
+0. train runs -> consecutive stop pairs,records,2191221,2191221,0,0,one row per train from a stop to its next stop
+1. self-loops removed,records,2191221,2191221,0,0,next stop = same station (a 9-digit platform ID that is the same station once normalised): no movement in the network
+2. dangling edges removed,records,2191221,1976905,214316,0,source or destination is not a vertex: foreign station (international trains) or a station outside the Part 1 table
+3. negative travel time removed,records,1976905,1976904,1,0,arrival at B before departure from A: stops of the run in the wrong order
+3b. no travel time removed,records,1976904,1976784,120,0,"A has no planned departure (the run ends at A) or B has no planned arrival (a run starts at B): two runs share a trip ID, no train goes from A to B"
+"4. parallel records -> one edge per (A, B)",edges,1976784,4487,1972297,0,all the trains from A to B in 14 days aggregated; weight = trains per day
+5a. R1: vertices merged,vertices,1645,1645,0,0,"same place (< 50 m, linked by an edge) = same station"
+5b. R1: edges rebuilt after the merge,edges,4487,4487,0,0,the edge between two merged stations disappears; their edges are combined
+6. weak edges removed,edges,4487,4138,349,0,"fewer than 1 train a day on average: diversions, special and empty runs, not the regular network (sensitivity: see 05_graph_analyze.py)"
+7. isolated vertices removed,vertices,1645,1614,31,0,no edge left: stations only on weak edges or only reached from abroad
+8. 3 small components (< 10 stations) kept,vertices,1614,1614,0,0,9 components; 3 small ones = separate networks (e.g. a line with its own station IDs); kept and analysed

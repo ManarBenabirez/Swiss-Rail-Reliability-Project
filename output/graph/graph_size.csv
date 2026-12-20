@@ -1,0 +1,10 @@
+measure,value
+days,14
+vertices,1614
+edges (directed),4138
+density E / (V (V-1)),0.001589
+components,9
+largest component (vertices),1517
+mean stops per train run (Swiss part),10.92
+train records behind the edges,1975245
+vertices with unique IDs,True
